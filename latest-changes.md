@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/sympy/sympy">SymPy</a></b> (🥇49 ·  ⭐ 15K · 📈) - A computer algebra system written in pure Python. <code>❗Unlicensed</code>
-- <b><a href="https://github.com/ludwig-ai/ludwig">Ludwig</a></b> (🥉35 ·  ⭐ 12K · 📈) - Low-code framework for building custom LLMs, neural networks,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/pmorissette/bt">bt</a></b> (🥇35 ·  ⭐ 3.1K · 📈) - bt - flexible backtesting for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/lucidrains/vit-pytorch">vit-pytorch</a></b> (🥈32 ·  ⭐ 26K · 📈) - Implementation of Vision Transformer, a simple way to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/stared/livelossplot">livelossplot</a></b> (🥉27 ·  ⭐ 1.3K · 📈) - Live training loss plot in Jupyter Notebook for Keras,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/tensorflow/tensorflow">Tensorflow</a></b> (🥇56 ·  ⭐ 200K · 📈) - An Open Source Machine Learning Framework for Everyone. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cupy/cupy">CuPy</a></b> (🥇41 ·  ⭐ 12K · 📈) - NumPy & SciPy for GPU. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/rapidfuzz/RapidFuzz">RapidFuzz</a></b> (🥈40 ·  ⭐ 4.3K · 📈) - Rapid fuzzy string matching in Python using various string metrics. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/hpcaitech/ColossalAI">ColossalAI</a></b> (🥈38 ·  ⭐ 41K · 📈) - Making large AI models cheaper, faster and more accessible. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/man-group/dtale">D-Tale</a></b> (🥉30 ·  ⭐ 5.3K · 📈) - Visualizer for pandas data structures. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/nltk/nltk">nltk</a></b> (🥇48 ·  ⭐ 15K · 📉) - NLTK Source. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/streamlit/streamlit">Streamlit</a></b> (🥇47 ·  ⭐ 47K · 📉) - Streamlit The agent-native framework for data apps and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/optuna/optuna">Optuna</a></b> (🥇43 ·  ⭐ 15K · 📉) - A hyperparameter optimization framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/alteryx/featuretools">featuretools</a></b> (🥉26 ·  ⭐ 7.7K · 📉) - No longer maintained. An open source python library for.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="{}">Tensorflow</a></b> (🥉13 ·  ⭐ 2.9K · 📉) - TensorFlow is an end-to-end open source platform for.. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a></b> (🥈41 ·  ⭐ 95K · 📉) - Turn any PDF or image document into structured data for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1M" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/stanfordnlp/dspy">dspy</a></b> (🥉41 ·  ⭐ 40K · 📉) - DSPy: The framework for programmingnot promptinglanguage models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ocrmypdf/OCRmyPDF">OCRmyPDF</a></b> (🥈39 ·  ⭐ 36K · 📉) - OCRmyPDF adds an OCR text layer to scanned PDF files, allowing.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/gyli/PyWaffle">PyWaffle</a></b> (🥉24 ·  ⭐ 600 · 📉) - Make Waffle Charts in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/projectglow/glow">Glow</a></b> (🥉19 ·  ⭐ 310 · 📉) - An open-source toolkit for large-scale genomic analysis. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
