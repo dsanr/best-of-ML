@@ -97,7 +97,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 
 <details><summary><b><a href="https://github.com/awesomedata/awesome-public-datasets">awesome-public-datasets</a></b> (🥇28 ·  ⭐ 81K) - A topic-centric list of HQ open datasets. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/awesomedata/awesome-public-datasets) (👨‍💻 170 · 🔀 11K · 📋 140 - 38% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/awesomedata/awesome-public-datasets) (👨‍💻 170 · 🔀 11K · 📋 140 - 39% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/awesomedata/awesome-public-datasets
@@ -105,7 +105,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/josephmisiti/awesome-machine-learning">awesome-machine-learning</a></b> (🥇27 ·  ⭐ 75K) - A curated list of awesome Machine Learning.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/josephmisiti/awesome-machine-learning) (👨‍💻 780 · 🔀 15K · 📦 23 · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/josephmisiti/awesome-machine-learning) (👨‍💻 790 · 🔀 15K · 📦 23 · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/josephmisiti/awesome-machine-learning
@@ -113,7 +113,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/academic/awesome-datascience">awesome-datascience</a></b> (🥇26 ·  ⭐ 30K) - An awesome Data Science repository to learn and apply for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/academic/awesome-datascience) (👨‍💻 380 · 🔀 6.2K · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/academic/awesome-datascience) (👨‍💻 390 · 🔀 6.3K · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/academic/awesome-datascience
@@ -121,7 +121,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/wilsonfreitas/awesome-quant">awesome-quant</a></b> (🥈23 ·  ⭐ 32K) - A curated list of insanely awesome libraries, packages.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/wilsonfreitas/awesome-quant) (👨‍💻 390 · 🔀 4.5K · 📦 24 · 📋 100 - 11% open · ⏱️ 14.11.2026):
+- [GitHub](https://github.com/wilsonfreitas/awesome-quant) (👨‍💻 390 · 🔀 4.6K · 📦 24 · 📋 100 - 14% open · ⏱️ 14.11.2026):
 
 	```
 	git clone https://github.com/wilsonfreitas/awesome-quant
@@ -129,15 +129,15 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/lukasmasuch/best-of-ml-python">best-of-ml-python</a></b> (🥈21 ·  ⭐ 24K) - A ranked list of awesome machine learning Python.. <code><a href="http://bit.ly/3mSooSG">CC-BY-SA-4.0</a></code></summary>
 
-- [GitHub](https://github.com/lukasmasuch/best-of-ml-python) (👨‍💻 58 · 🔀 3.1K · 📋 73 - 49% open · ⏱️ 25.10.2026):
+- [GitHub](https://github.com/lukasmasuch/best-of-ml-python) (👨‍💻 58 · 🔀 3.1K · 📋 74 - 50% open · ⏱️ 25.10.2026):
 
 	```
 	git clone https://github.com/ml-tooling/best-of-ml-python
 	```
 </details>
-<details><summary><b><a href="https://github.com/e2b-dev/awesome-ai-agents">awesome-ai-agents</a></b> (🥈19 ·  ⭐ 31K) - A list of AI autonomous agents. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/e2b-dev/awesome-ai-agents">awesome-ai-agents</a></b> (🥈19 ·  ⭐ 32K) - A list of AI autonomous agents. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/e2b-dev/awesome-ai-agents) (👨‍💻 62 · 🔀 4.2K · 📋 200 - 86% open · ⏱️ 05.12.2026):
+- [GitHub](https://github.com/e2b-dev/awesome-ai-agents) (👨‍💻 62 · 🔀 4.3K · 📋 200 - 86% open · ⏱️ 05.12.2026):
 
 	```
 	git clone https://github.com/e2b-dev/awesome-ai-agents
@@ -145,7 +145,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/tensorchord/Awesome-LLMOps">Awesome-LLMOps</a></b> (🥈19 ·  ⭐ 6K) - An awesome & curated list of best LLMOps tools for developers. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-- [GitHub](https://github.com/tensorchord/Awesome-LLMOps) (👨‍💻 280 · 🔀 1.6K · 📋 35 - 71% open · ⏱️ 16.11.2026):
+- [GitHub](https://github.com/tensorchord/Awesome-LLMOps) (👨‍💻 280 · 🔀 1.6K · 📋 36 - 72% open · ⏱️ 16.11.2026):
 
 	```
 	git clone https://github.com/tensorchord/Awesome-LLMOps
@@ -169,7 +169,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/r0f1/datascience">datascience</a></b> (🥉16 ·  ⭐ 4.7K) - Curated list of Python resources for data science. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code></summary>
 
-- [GitHub](https://github.com/r0f1/datascience) (👨‍💻 30 · 🔀 700 · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/r0f1/datascience) (👨‍💻 32 · 🔀 710 · 📋 6 - 16% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/r0f1/datascience
@@ -177,7 +177,7 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 </details>
 <details><summary><b><a href="https://github.com/krzjoa/awesome-python-data-science">awesome-python-data-science</a></b> (🥉16 ·  ⭐ 3.7K) - Probably the best curated list of data science.. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">❗️CC-BY-4.0</a></code></summary>
 
-- [GitHub](https://github.com/krzjoa/awesome-python-data-science) (👨‍💻 40 · 🔀 450 · 📦 10 · 📋 8 - 12% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/krzjoa/awesome-python-data-science) (👨‍💻 40 · 🔀 460 · 📦 10 · 📋 8 - 12% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/krzjoa/awesome-python-data-science
@@ -191,7 +191,15 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 	git clone https://github.com/khuyentran1401/Data-science
 	```
 </details>
-<details><summary>Show 10 hidden projects...</summary>
+<details><summary><b><a href="https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai">awesome-data-centric-ai</a></b> (🥉10 ·  ⭐ 360) - Open-Source Software, Tutorials, and Research on.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai) (👨‍💻 14 · 🔀 54 · ⏱️ 29.09.2026):
+
+	```
+	git clone https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai
+	```
+</details>
+<details><summary>Show 9 hidden projects...</summary>
 
 - <b><a href="https://github.com/eugeneyan/applied-ml">ML in production</a></b> (🥈21 ·  ⭐ 31K · 💀) - Papers & tech blogs by companies sharing their work on.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/ujjwalkarn/Machine-Learning-Tutorials">Machine-Learning-Tutorials</a></b> (🥈19 ·  ⭐ 18K · 💀) - machine learning and deep learning tutorials,.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">❗️CC0-1.0</a></code>
@@ -201,7 +209,6 @@ _Best-of and Awesome lists about machine learning, data science, or other topics
 - <b><a href="https://github.com/alirezadir/Production-Level-Deep-Learning">Production-Level-Deep-Learning</a></b> (🥉11 ·  ⭐ 4.7K · 💀) - A guideline for building practical production-level.. <code>❗Unlicensed</code>
 - <b><a href="https://github.com/jihoo-kim/awesome-RecSys">awesome-RecSys</a></b> (🥉11 ·  ⭐ 1.5K · 💀) - A curated list of awesome Recommender System (Books,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/lmmentel/awesome-time-series">awesome-time-series</a></b> (🥉9 ·  ⭐ 700 · 💀) - Resources for working with time series and sequence.. <code>❗Unlicensed</code>
-- <b><a href="https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai">awesome-data-centric-ai</a></b> (🥉9 ·  ⭐ 360) - Open-Source Software, Tutorials, and Research on Data-.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/jeho-lee/Awesome-On-Device-AI-Systems">On-Device AI Systems</a></b> (🥉8 ·  ⭐ 200) -  <code>❗Unlicensed</code>
 </details>
 <br>
@@ -264,12 +271,12 @@ _General-purpose and task-specific data visualization libraries._
 
 <details><summary><b><a href="https://github.com/matplotlib/matplotlib">Matplotlib</a></b> (🥇53 ·  ⭐ 24K) - matplotlib: plotting with Python. <code><a href="http://bit.ly/35wkF7y">Python-2.0</a></code></summary>
 
-- [GitHub](https://github.com/matplotlib/matplotlib) (👨‍💻 2K · 🔀 8.5K · 📦 1.9M · 📋 12K - 9% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/matplotlib/matplotlib) (👨‍💻 2K · 🔀 8.5K · 📦 2M · 📋 12K - 9% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/matplotlib/matplotlib
 	```
-- [PyPi](https://pypi.org/project/matplotlib) (📥 210M / month):
+- [PyPi](https://pypi.org/project/matplotlib) (📥 200M / month):
 	```
 	pip install matplotlib
 	```
@@ -280,20 +287,20 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/plotly/plotly.py">Plotly</a></b> (🥇48 ·  ⭐ 19K) - The interactive graphing library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/plotly/plotly.py) (👨‍💻 360 · 🔀 2.9K · 📥 2.7K · 📦 480K · 📋 3.4K - 19% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/plotly/plotly.py) (👨‍💻 360 · 🔀 2.9K · 📥 2.7K · 📦 480K · 📋 3.4K - 19% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/plotly/plotly.py
 	```
-- [PyPi](https://pypi.org/project/plotly) (📥 62M / month):
+- [PyPi](https://pypi.org/project/plotly) (📥 60M / month):
 	```
 	pip install plotly
 	```
-- [Conda](https://anaconda.org/conda-forge/plotly) (📥 19M · ⏱️ 24.12.2026):
+- [Conda](https://anaconda.org/conda-forge/plotly) (📥 20M · ⏱️ 24.12.2026):
 	```
 	conda install -c conda-forge plotly
 	```
-- [npm](https://www.npmjs.com/package/plotlywidget) (📥 1.6K / month):
+- [npm](https://www.npmjs.com/package/plotlywidget) (📥 2K / month):
 	```
 	npm install plotlywidget
 	```
@@ -305,7 +312,7 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	git clone https://github.com/plotly/dash
 	```
-- [PyPi](https://pypi.org/project/dash) (📥 8.1M / month):
+- [PyPi](https://pypi.org/project/dash) (📥 7.6M / month):
 	```
 	pip install dash
 	```
@@ -316,12 +323,12 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/bokeh/bokeh">Bokeh</a></b> (🥇44 ·  ⭐ 21K) - Interactive Data Visualization in the browser, from Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/bokeh/bokeh) (👨‍💻 790 · 🔀 4.3K · 📦 110K · 📋 8.6K - 8% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/bokeh/bokeh) (👨‍💻 790 · 🔀 4.3K · 📦 110K · 📋 8.6K - 8% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/bokeh/bokeh
 	```
-- [PyPi](https://pypi.org/project/bokeh) (📥 5.7M / month):
+- [PyPi](https://pypi.org/project/bokeh) (📥 5.6M / month):
 	```
 	pip install bokeh
 	```
@@ -330,30 +337,14 @@ _General-purpose and task-specific data visualization libraries._
 	conda install -c conda-forge bokeh
 	```
 </details>
-<details><summary><b><a href="https://github.com/vega/altair">Altair</a></b> (🥈43 ·  ⭐ 11K) - Declarative visualization library for Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/mwaskom/seaborn">Seaborn</a></b> (🥈43 ·  ⭐ 14K) - Statistical data visualization in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/vega/altair) (👨‍💻 220 · 🔀 920 · 📥 340 · 📦 250K · 📋 2.2K - 5% open · ⏱️ 22.12.2026):
-
-	```
-	git clone https://github.com/altair-viz/altair
-	```
-- [PyPi](https://pypi.org/project/altair) (📥 43M / month):
-	```
-	pip install altair
-	```
-- [Conda](https://anaconda.org/conda-forge/altair) (📥 4.4M · ⏱️ 08.12.2026):
-	```
-	conda install -c conda-forge altair
-	```
-</details>
-<details><summary><b><a href="https://github.com/mwaskom/seaborn">Seaborn</a></b> (🥈42 ·  ⭐ 14K) - Statistical data visualization in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/mwaskom/seaborn) (👨‍💻 220 · 🔀 2.1K · 📥 680 · 📦 730K · 📋 2.7K - 6% open · ⏱️ 08.10.2026):
+- [GitHub](https://github.com/mwaskom/seaborn) (👨‍💻 220 · 🔀 2.2K · 📥 680 · 📦 730K · 📋 2.7K - 7% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/mwaskom/seaborn
 	```
-- [PyPi](https://pypi.org/project/seaborn) (📥 31M / month):
+- [PyPi](https://pypi.org/project/seaborn) (📥 30M / month):
 	```
 	pip install seaborn
 	```
@@ -362,21 +353,37 @@ _General-purpose and task-specific data visualization libraries._
 	conda install -c conda-forge seaborn
 	```
 </details>
+<details><summary><b><a href="https://github.com/vega/altair">Altair</a></b> (🥈43 ·  ⭐ 11K) - Declarative visualization library for Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/vega/altair) (👨‍💻 220 · 🔀 950 · 📥 350 · 📦 250K · 📋 2.2K - 5% open · ⏱️ 30.12.2026):
+
+	```
+	git clone https://github.com/altair-viz/altair
+	```
+- [PyPi](https://pypi.org/project/altair) (📥 42M / month):
+	```
+	pip install altair
+	```
+- [Conda](https://anaconda.org/conda-forge/altair) (📥 4.5M · ⏱️ 08.12.2026):
+	```
+	conda install -c conda-forge altair
+	```
+</details>
 <details><summary><b><a href="https://github.com/voxel51/fiftyone">FiftyOne</a></b> (🥈39 ·  ⭐ 11K) - Refine high-quality datasets and visual AI models. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/voxel51/fiftyone) (👨‍💻 210 · 🔀 860 · 📦 1.1K · 📋 1.7K - 30% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/voxel51/fiftyone) (👨‍💻 210 · 🔀 870 · 📦 1.1K · 📋 1.7K - 30% open · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/voxel51/fiftyone
 	```
-- [PyPi](https://pypi.org/project/fiftyone) (📥 140K / month):
+- [PyPi](https://pypi.org/project/fiftyone) (📥 130K / month):
 	```
 	pip install fiftyone
 	```
 </details>
-<details><summary><b><a href="https://github.com/pyvista/pyvista">PyVista</a></b> (🥈39 ·  ⭐ 3.9K) - 3D visualization and mesh analysis for science and engineering. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/pyvista/pyvista">PyVista</a></b> (🥈39 ·  ⭐ 4K) - 3D visualization and mesh analysis for science and engineering. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pyvista/pyvista) (👨‍💻 230 · 🔀 690 · 📥 1.2K · 📦 6.5K · 📋 2.2K - 20% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pyvista/pyvista) (👨‍💻 230 · 🔀 700 · 📥 1.2K · 📦 6.6K · 📋 2.2K - 20% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pyvista/pyvista
@@ -392,12 +399,12 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/holoviz/holoviews">HoloViews</a></b> (🥈39 ·  ⭐ 2.9K) - With Holoviews, your data visualizes itself. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/holoviz/holoviews) (👨‍💻 170 · 🔀 440 · 📥 170 · 📦 17K · 📋 3.5K - 28% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/holoviz/holoviews) (👨‍💻 170 · 🔀 450 · 📥 170 · 📦 17K · 📋 3.5K - 28% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/holoviz/holoviews
 	```
-- [PyPi](https://pypi.org/project/holoviews) (📥 750K / month):
+- [PyPi](https://pypi.org/project/holoviews) (📥 710K / month):
 	```
 	pip install holoviews
 	```
@@ -405,7 +412,7 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	conda install -c conda-forge holoviews
 	```
-- [npm](https://www.npmjs.com/package/@pyviz/jupyterlab_pyviz) (📥 460 / month):
+- [npm](https://www.npmjs.com/package/@pyviz/jupyterlab_pyviz) (📥 530 / month):
 	```
 	npm install @pyviz/jupyterlab_pyviz
 	```
@@ -422,9 +429,9 @@ _General-purpose and task-specific data visualization libraries._
 	pip install pyecharts
 	```
 </details>
-<details><summary><b><a href="https://github.com/has2k1/plotnine">plotnine</a></b> (🥈36 ·  ⭐ 4.8K) - A Grammar of Graphics for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/has2k1/plotnine">plotnine</a></b> (🥈37 ·  ⭐ 4.8K) - A Grammar of Graphics for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/has2k1/plotnine) (👨‍💻 130 · 🔀 270 · 📦 13K · 📋 800 - 9% open · ⏱️ 29.10.2026):
+- [GitHub](https://github.com/has2k1/plotnine) (👨‍💻 130 · 🔀 280 · 📦 13K · 📋 810 - 10% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/has2k1/plotnine
@@ -440,27 +447,27 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/perspective-dev/perspective">Perspective</a></b> (🥈35 ·  ⭐ 12K) - A data visualization and analytics component, especially.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/perspective-dev/perspective) (👨‍💻 100 · 🔀 1.4K · 📥 14K · 📦 240 · 📋 960 - 3% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/perspective-dev/perspective) (👨‍💻 100 · 🔀 1.4K · 📥 14K · 📦 240 · 📋 960 - 3% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/finos/perspective
 	```
-- [PyPi](https://pypi.org/project/perspective-python) (📥 68K / month):
+- [PyPi](https://pypi.org/project/perspective-python) (📥 67K / month):
 	```
 	pip install perspective-python
 	```
-- [Conda](https://anaconda.org/conda-forge/perspective) (📥 3.3M · ⏱️ 17.12.2026):
+- [Conda](https://anaconda.org/conda-forge/perspective) (📥 3.3M · ⏱️ 31.12.2026):
 	```
 	conda install -c conda-forge perspective
 	```
-- [npm](https://www.npmjs.com/package/@finos/perspective-jupyterlab) (📥 1.9K / month):
+- [npm](https://www.npmjs.com/package/@finos/perspective-jupyterlab) (📥 2.5K / month):
 	```
 	npm install @finos/perspective-jupyterlab
 	```
 </details>
 <details><summary><b><a href="https://github.com/pyqtgraph/pyqtgraph">PyQtGraph</a></b> (🥈35 ·  ⭐ 4.5K) - Fast data visualization and GUI tools for scientific /.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/pyqtgraph/pyqtgraph) (👨‍💻 330 · 🔀 1.2K · 📦 14K · 📋 1.4K - 30% open · ⏱️ 06.11.2026):
+- [GitHub](https://github.com/pyqtgraph/pyqtgraph) (👨‍💻 330 · 🔀 1.2K · 📦 14K · 📋 1.4K - 31% open · ⏱️ 06.11.2026):
 
 	```
 	git clone https://github.com/pyqtgraph/pyqtgraph
@@ -469,30 +476,14 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	pip install pyqtgraph
 	```
-- [Conda](https://anaconda.org/conda-forge/pyqtgraph) (📥 1.4M · ⏱️ 19.11.2025):
+- [Conda](https://anaconda.org/conda-forge/pyqtgraph) (📥 1.5M · ⏱️ 19.11.2025):
 	```
 	conda install -c conda-forge pyqtgraph
 	```
 </details>
-<details><summary><b><a href="https://github.com/holoviz/datashader">datashader</a></b> (🥈35 ·  ⭐ 3.6K) - Quickly and accurately render even the largest data. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/holoviz/datashader) (👨‍💻 68 · 🔀 380 · 📥 80 · 📦 6.6K · 📋 610 - 21% open · ⏱️ 10.12.2026):
-
-	```
-	git clone https://github.com/holoviz/datashader
-	```
-- [PyPi](https://pypi.org/project/datashader) (📥 520K / month):
-	```
-	pip install datashader
-	```
-- [Conda](https://anaconda.org/conda-forge/datashader) (📥 2.2M · ⏱️ 19.05.2026):
-	```
-	conda install -c conda-forge datashader
-	```
-</details>
 <details><summary><b><a href="https://github.com/SciTools/cartopy">cartopy</a></b> (🥈35 ·  ⭐ 1.6K) - Cartopy - a cartographic python library with matplotlib support. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/SciTools/cartopy) (👨‍💻 140 · 🔀 410 · 📦 9.2K · 📋 1.4K - 20% open · ⏱️ 12.12.2026):
+- [GitHub](https://github.com/SciTools/cartopy) (👨‍💻 140 · 🔀 410 · 📦 9.2K · 📋 1.4K - 20% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/SciTools/cartopy
@@ -508,7 +499,7 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/vispy/vispy">VisPy</a></b> (🥈34 ·  ⭐ 3.6K) - High-performance interactive 2D/3D data visualization library. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/vispy/vispy) (👨‍💻 220 · 🔀 650 · 📦 2.4K · 📋 1.5K - 23% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/vispy/vispy) (👨‍💻 220 · 🔀 660 · 📦 2.4K · 📋 1.5K - 23% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/vispy/vispy
@@ -521,19 +512,35 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	conda install -c conda-forge vispy
 	```
-- [npm](https://www.npmjs.com/package/vispy) (📥 84 / month):
+- [npm](https://www.npmjs.com/package/vispy) (📥 110 / month):
 	```
 	npm install vispy
 	```
 </details>
+<details><summary><b><a href="https://github.com/holoviz/datashader">datashader</a></b> (🥈34 ·  ⭐ 3.6K · 📉) - Quickly and accurately render even the largest data. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/holoviz/datashader) (👨‍💻 68 · 🔀 380 · 📥 86 · 📦 6.6K · 📋 620 - 21% open · ⏱️ 10.12.2026):
+
+	```
+	git clone https://github.com/holoviz/datashader
+	```
+- [PyPi](https://pypi.org/project/datashader) (📥 490K / month):
+	```
+	pip install datashader
+	```
+- [Conda](https://anaconda.org/conda-forge/datashader) (📥 2.2M · ⏱️ 19.05.2026):
+	```
+	conda install -c conda-forge datashader
+	```
+</details>
 <details><summary><b><a href="https://github.com/lmcinnes/umap">UMAP</a></b> (🥉33 ·  ⭐ 8.4K) - Uniform Manifold Approximation and Projection. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/lmcinnes/umap) (👨‍💻 180 · 🔀 890 · 📋 860 - 56% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/lmcinnes/umap) (👨‍💻 180 · 🔀 900 · 📋 860 - 56% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/lmcinnes/umap
 	```
-- [PyPi](https://pypi.org/project/umap-learn) (📥 7.6M / month):
+- [PyPi](https://pypi.org/project/umap-learn) (📥 7.5M / month):
 	```
 	pip install umap-learn
 	```
@@ -544,12 +551,12 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/holoviz/hvplot">hvPlot</a></b> (🥉33 ·  ⭐ 1.4K) - A high-level plotting API for pandas, dask, xarray, and networkx built.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/holoviz/hvplot) (👨‍💻 56 · 🔀 150 · 📦 7.6K · 📋 940 - 39% open · ⏱️ 10.11.2026):
+- [GitHub](https://github.com/holoviz/hvplot) (👨‍💻 56 · 🔀 160 · 📦 7.6K · 📋 940 - 39% open · ⏱️ 10.11.2026):
 
 	```
 	git clone https://github.com/holoviz/hvplot
 	```
-- [PyPi](https://pypi.org/project/hvplot) (📥 360K / month):
+- [PyPi](https://pypi.org/project/hvplot) (📥 340K / month):
 	```
 	pip install hvplot
 	```
@@ -565,7 +572,7 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	git clone https://github.com/kanaries/pygwalker
 	```
-- [PyPi](https://pypi.org/project/pygwalker) (📥 240K / month):
+- [PyPi](https://pypi.org/project/pygwalker) (📥 250K / month):
 	```
 	pip install pygwalker
 	```
@@ -576,18 +583,34 @@ _General-purpose and task-specific data visualization libraries._
 </details>
 <details><summary><b><a href="https://github.com/Data-Centric-AI-Community/fg-data-profiling">fg-data-profiling</a></b> (🥉31 ·  ⭐ 14K) - 1 Line of code data quality profiling & exploratory.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Data-Centric-AI-Community/fg-data-profiling) (👨‍💻 140 · 🔀 1.8K · 📥 2K · 📦 37 · 📋 870 - 31% open · ⏱️ 16.11.2026):
+- [GitHub](https://github.com/Data-Centric-AI-Community/fg-data-profiling) (👨‍💻 140 · 🔀 1.8K · 📥 2.1K · 📦 39 · 📋 870 - 31% open · ⏱️ 16.11.2026):
 
 	```
 	git clone https://github.com/Data-Centric-AI-Community/fg-data-profiling
 	```
-- [PyPi](https://pypi.org/project/fg-data-profiling) (📥 25K / month):
+- [PyPi](https://pypi.org/project/fg-data-profiling) (📥 22K / month):
 	```
 	pip install fg-data-profiling
 	```
-- [Conda](https://anaconda.org/conda-forge/fg-data-profiling) (📥 350 · ⏱️ 08.10.2026):
+- [Conda](https://anaconda.org/conda-forge/fg-data-profiling) (📥 370 · ⏱️ 08.10.2026):
 	```
 	conda install -c conda-forge fg-data-profiling
+	```
+</details>
+<details><summary><b><a href="https://github.com/man-group/dtale">D-Tale</a></b> (🥉31 ·  ⭐ 5.4K) - Visualizer for pandas data structures. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/man-group/dtale) (👨‍💻 50 · 🔀 490 · 📦 1.5K · 📋 610 - 7% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/man-group/dtale
+	```
+- [PyPi](https://pypi.org/project/dtale) (📥 41K / month):
+	```
+	pip install dtale
+	```
+- [Conda](https://anaconda.org/conda-forge/dtale) (📥 630K · ⏱️ 15.12.2026):
+	```
+	conda install -c conda-forge dtale
 	```
 </details>
 <details><summary><b><a href="https://github.com/pavlin-policar/openTSNE">openTSNE</a></b> (🥉31 ·  ⭐ 1.6K) - Extensible, parallel implementations of t-SNE. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
@@ -622,22 +645,6 @@ _General-purpose and task-specific data visualization libraries._
 	conda install -c conda-forge wordcloud
 	```
 </details>
-<details><summary><b><a href="https://github.com/man-group/dtale">D-Tale</a></b> (🥉30 ·  ⭐ 5.3K) - Visualizer for pandas data structures. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/man-group/dtale) (👨‍💻 36 · 🔀 450 · 📦 1.5K · 📋 610 - 7% open · ⏱️ 15.12.2026):
-
-	```
-	git clone https://github.com/man-group/dtale
-	```
-- [PyPi](https://pypi.org/project/dtale) (📥 37K / month):
-	```
-	pip install dtale
-	```
-- [Conda](https://anaconda.org/conda-forge/dtale) (📥 630K · ⏱️ 15.12.2026):
-	```
-	conda install -c conda-forge dtale
-	```
-</details>
 <details><summary><b><a href="https://github.com/bqplot/bqplot">bqplot</a></b> (🥉30 ·  ⭐ 3.7K) - Plotting library for IPython/Jupyter notebooks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/bqplot/bqplot) (👨‍💻 73 · 🔀 480 · 📦 65 · 📋 600 - 38% open · ⏱️ 24.11.2026):
@@ -653,7 +660,7 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	conda install -c conda-forge bqplot
 	```
-- [npm](https://www.npmjs.com/package/bqplot) (📥 7.1K / month):
+- [npm](https://www.npmjs.com/package/bqplot) (📥 8.2K / month):
 	```
 	npm install bqplot
 	```
@@ -665,19 +672,31 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	git clone https://github.com/ContextLab/hypertools
 	```
-- [PyPi](https://pypi.org/project/hypertools) (📥 800 / month):
+- [PyPi](https://pypi.org/project/hypertools) (📥 580 / month):
 	```
 	pip install hypertools
 	```
 </details>
+<details><summary><b><a href="https://github.com/JetBrains/lets-plot">lets-plot</a></b> (🥉29 ·  ⭐ 1.8K) - Multiplatform plotting library based on the Grammar of Graphics. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/JetBrains/lets-plot) (👨‍💻 23 · 🔀 65 · 📥 4.1K · 📦 220 · 📋 770 - 18% open · ⏱️ 30.06.2026):
+
+	```
+	git clone https://github.com/JetBrains/lets-plot
+	```
+- [PyPi](https://pypi.org/project/lets-plot) (📥 29K / month):
+	```
+	pip install lets-plot
+	```
+</details>
 <details><summary><b><a href="https://github.com/mpld3/mpld3">mpld3</a></b> (🥉28 ·  ⭐ 2.4K) - An interactive data visualization tool which brings matplotlib graphics to.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/mpld3/mpld3) (👨‍💻 57 · 🔀 360 · 📦 69 · 📋 370 - 58% open · ⏱️ 07.12.2026):
+- [GitHub](https://github.com/mpld3/mpld3) (👨‍💻 58 · 🔀 360 · 📦 69 · 📋 370 - 58% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/mpld3/mpld3
 	```
-- [PyPi](https://pypi.org/project/mpld3) (📥 500K / month):
+- [PyPi](https://pypi.org/project/mpld3) (📥 480K / month):
 	```
 	pip install mpld3
 	```
@@ -685,21 +704,9 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	conda install -c conda-forge mpld3
 	```
-- [npm](https://www.npmjs.com/package/mpld3) (📥 1K / month):
+- [npm](https://www.npmjs.com/package/mpld3) (📥 990 / month):
 	```
 	npm install mpld3
-	```
-</details>
-<details><summary><b><a href="https://github.com/JetBrains/lets-plot">lets-plot</a></b> (🥉28 ·  ⭐ 1.8K) - Multiplatform plotting library based on the Grammar of Graphics. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/JetBrains/lets-plot) (👨‍💻 23 · 🔀 64 · 📥 4.1K · 📦 220 · 📋 770 - 18% open · ⏱️ 30.06.2026):
-
-	```
-	git clone https://github.com/JetBrains/lets-plot
-	```
-- [PyPi](https://pypi.org/project/lets-plot) (📥 31K / month):
-	```
-	pip install lets-plot
 	```
 </details>
 <details><summary><b><a href="https://github.com/fbdesignpro/sweetviz">Sweetviz</a></b> (🥉27 ·  ⭐ 3.1K · 💤) - Visualize and compare datasets, target values and associations, with.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -709,23 +716,23 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	git clone https://github.com/fbdesignpro/sweetviz
 	```
-- [PyPi](https://pypi.org/project/sweetviz) (📥 93K / month):
+- [PyPi](https://pypi.org/project/sweetviz) (📥 85K / month):
 	```
 	pip install sweetviz
 	```
-- [Conda](https://anaconda.org/conda-forge/sweetviz) (📥 75K · ⏱️ 11.04.2026):
+- [Conda](https://anaconda.org/conda-forge/sweetviz) (📥 76K · ⏱️ 11.04.2026):
 	```
 	conda install -c conda-forge sweetviz
 	```
 </details>
 <details><summary><b><a href="https://github.com/predict-idlab/plotly-resampler">Plotly-Resampler</a></b> (🥉27 ·  ⭐ 1.2K) - Visualize large time series data with plotly.py. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/predict-idlab/plotly-resampler) (👨‍💻 15 · 🔀 79 · 📦 2.1K · 📋 190 - 28% open · ⏱️ 04.10.2026):
+- [GitHub](https://github.com/predict-idlab/plotly-resampler) (👨‍💻 15 · 🔀 80 · 📦 2.1K · 📋 190 - 28% open · ⏱️ 04.10.2026):
 
 	```
 	git clone https://github.com/predict-idlab/plotly-resampler
 	```
-- [PyPi](https://pypi.org/project/plotly-resampler) (📥 260K / month):
+- [PyPi](https://pypi.org/project/plotly-resampler) (📥 250K / month):
 	```
 	pip install plotly-resampler
 	```
@@ -734,20 +741,36 @@ _General-purpose and task-specific data visualization libraries._
 	conda install -c conda-forge plotly-resampler
 	```
 </details>
-<details><summary><b><a href="https://github.com/K3D-tools/K3D-jupyter">K3D-jupyter</a></b> (🥉26 ·  ⭐ 1K) - WebGL 3D plotting for Jupyter: meshes, isosurfaces, volumes, voxels.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/K3D-tools/K3D-jupyter">K3D-jupyter</a></b> (🥉27 ·  ⭐ 1K) - WebGL 3D plotting for Jupyter: meshes, isosurfaces, volumes, voxels.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/K3D-tools/K3D-jupyter) (👨‍💻 37 · 🔀 130 · 📥 56 · 📋 330 - 1% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/K3D-tools/K3D-jupyter) (👨‍💻 38 · 🔀 130 · 📥 68 · 📋 330 - 0% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/K3D-tools/K3D-jupyter
 	```
-- [PyPi](https://pypi.org/project/k3d) (📥 52K / month):
+- [PyPi](https://pypi.org/project/k3d) (📥 53K / month):
 	```
 	pip install k3d
 	```
-- [Conda](https://anaconda.org/conda-forge/k3d) (📥 250K · ⏱️ 20.12.2026):
+- [Conda](https://anaconda.org/conda-forge/k3d) (📥 250K · ⏱️ 30.12.2026):
 	```
 	conda install -c conda-forge k3d
+	```
+</details>
+<details><summary><b><a href="https://github.com/gyli/PyWaffle">PyWaffle</a></b> (🥉25 ·  ⭐ 600) - Make Waffle Charts in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/gyli/PyWaffle) (👨‍💻 8 · 🔀 100 · 📦 570 · 📋 23 - 8% open · ⏱️ 27.12.2026):
+
+	```
+	git clone https://github.com/gyli/PyWaffle
+	```
+- [PyPi](https://pypi.org/project/pywaffle) (📥 10K / month):
+	```
+	pip install pywaffle
+	```
+- [Conda](https://anaconda.org/conda-forge/pywaffle) (📥 23K · ⏱️ 28.12.2026):
+	```
+	conda install -c conda-forge pywaffle
 	```
 </details>
 <details><summary><b><a href="https://github.com/tensorflow/data-validation">data-validation</a></b> (🥉24 ·  ⭐ 790) - Library for exploring and validating machine learning.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
@@ -757,25 +780,9 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	git clone https://github.com/tensorflow/data-validation
 	```
-- [PyPi](https://pypi.org/project/tensorflow-data-validation) (📥 110K / month):
+- [PyPi](https://pypi.org/project/tensorflow-data-validation) (📥 100K / month):
 	```
 	pip install tensorflow-data-validation
-	```
-</details>
-<details><summary><b><a href="https://github.com/gyli/PyWaffle">PyWaffle</a></b> (🥉24 ·  ⭐ 600) - Make Waffle Charts in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/gyli/PyWaffle) (👨‍💻 7 · 🔀 100 · 📦 570 · 📋 23 - 8% open · ⏱️ 16.12.2026):
-
-	```
-	git clone https://github.com/gyli/PyWaffle
-	```
-- [PyPi](https://pypi.org/project/pywaffle) (📥 13K / month):
-	```
-	pip install pywaffle
-	```
-- [Conda](https://anaconda.org/conda-forge/pywaffle) (📥 23K · ⏱️ 18.09.2026):
-	```
-	conda install -c conda-forge pywaffle
 	```
 </details>
 <details><summary><b><a href="https://github.com/tpvasconcelos/ridgeplot">ridgeplot</a></b> (🥉24 ·  ⭐ 240) - Beautiful ridgeline plots in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -785,18 +792,18 @@ _General-purpose and task-specific data visualization libraries._
 	```
 	git clone https://github.com/tpvasconcelos/ridgeplot
 	```
-- [PyPi](https://pypi.org/project/ridgeplot) (📥 83K / month):
+- [PyPi](https://pypi.org/project/ridgeplot) (📥 76K / month):
 	```
 	pip install ridgeplot
 	```
-- [Conda](https://anaconda.org/conda-forge/ridgeplot) (📥 6.5K · ⏱️ 07.04.2026):
+- [Conda](https://anaconda.org/conda-forge/ridgeplot) (📥 6.6K · ⏱️ 07.04.2026):
 	```
 	conda install -c conda-forge ridgeplot
 	```
 </details>
 <details><summary><b><a href="https://github.com/ing-bank/popmon">Popmon</a></b> (🥉18 ·  ⭐ 510 · 💤) - Monitor the stability of a Pandas or Spark dataframe. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1N" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ing-bank/popmon) (👨‍💻 20 · 🔀 37 · 📥 570 · 📦 22 · 📋 55 - 16% open · ⏱️ 09.01.2026):
+- [GitHub](https://github.com/ing-bank/popmon) (👨‍💻 20 · 🔀 38 · 📥 570 · 📦 22 · 📋 55 - 16% open · ⏱️ 09.01.2026):
 
 	```
 	git clone https://github.com/ing-bank/popmon
@@ -813,7 +820,7 @@ _General-purpose and task-specific data visualization libraries._
 - <b><a href="https://github.com/marcharper/python-ternary">python-ternary</a></b> (🥉25 ·  ⭐ 780 · 💀) - Ternary plotting library for python with matplotlib. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/AutoViML/AutoViz">AutoViz</a></b> (🥉24 ·  ⭐ 1.9K · 💀) - Automatically Visualize any dataset, any size with a single line.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/plotly/dash-cytoscape">dash-cytoscape</a></b> (🥉23 ·  ⭐ 680 · 💀) - Interactive network visualization in Python and Dash, powered.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/yuzie007/mpltern">mpltern</a></b> (🥉17 ·  ⭐ 65) - Ternary plots as projections of Matplotlib. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/yuzie007/mpltern">mpltern</a></b> (🥉22 ·  ⭐ 65 · 📈) - Ternary plots as projections of Matplotlib. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 </details>
 <br>
 
@@ -825,12 +832,12 @@ _General-purpose machine learning and deep learning frameworks._
 
 <details><summary><b><a href="https://github.com/tensorflow/tensorflow">Tensorflow</a></b> (🥇56 ·  ⭐ 200K) - An Open Source Machine Learning Framework for Everyone. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/tensorflow/tensorflow) (👨‍💻 5.5K · 🔀 75K · 📦 550K · 📋 42K - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/tensorflow/tensorflow) (👨‍💻 5.5K · 🔀 75K · 📦 550K · 📋 42K - 1% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/tensorflow/tensorflow
 	```
-- [PyPi](https://pypi.org/project/tensorflow) (📥 9.6M / month):
+- [PyPi](https://pypi.org/project/tensorflow) (📥 9.4M / month):
 	```
 	pip install tensorflow
 	```
@@ -838,19 +845,19 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	conda install -c conda-forge tensorflow
 	```
-- [Docker Hub](https://hub.docker.com/r/tensorflow/tensorflow) (📥 83M · ⭐ 3K · ⏱️ 24.12.2026):
+- [Docker Hub](https://hub.docker.com/r/tensorflow/tensorflow) (📥 83M · ⭐ 3K · ⏱️ 31.12.2026):
 	```
 	docker pull tensorflow/tensorflow
 	```
 </details>
 <details><summary><b><a href="https://github.com/pytorch/pytorch">PyTorch</a></b> (🥇56 ·  ⭐ 110K) - Tensors and Dynamic neural networks in Python with strong GPU.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pytorch/pytorch) (👨‍💻 7.5K · 🔀 30K · 📥 390K · 📦 900K · 📋 64K - 23% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pytorch/pytorch) (👨‍💻 7.5K · 🔀 30K · 📥 420K · 📦 900K · 📋 65K - 23% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pytorch/pytorch
 	```
-- [PyPi](https://pypi.org/project/torch) (📥 56M / month):
+- [PyPi](https://pypi.org/project/torch) (📥 57M / month):
 	```
 	pip install torch
 	```
@@ -861,12 +868,12 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/scikit-learn/scikit-learn">scikit-learn</a></b> (🥇54 ·  ⭐ 69K) - scikit-learn: machine learning in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scikit-learn/scikit-learn) (👨‍💻 3.6K · 🔀 27K · 📥 1.2K · 📦 1.4M · 📋 12K - 12% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/scikit-learn/scikit-learn) (👨‍💻 3.6K · 🔀 27K · 📥 1.2K · 📦 1.4M · 📋 12K - 12% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/scikit-learn/scikit-learn
 	```
-- [PyPi](https://pypi.org/project/scikit-learn) (📥 240M / month):
+- [PyPi](https://pypi.org/project/scikit-learn) (📥 230M / month):
 	```
 	pip install scikit-learn
 	```
@@ -877,7 +884,7 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/keras-team/keras">Keras</a></b> (🥇51 ·  ⭐ 65K) - Deep Learning for humans. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/keras-team/keras) (👨‍💻 1.6K · 🔀 19K · 📦 310K · 📋 13K - 1% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/keras-team/keras) (👨‍💻 1.6K · 🔀 19K · 📦 310K · 📋 13K - 2% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/keras-team/keras
@@ -893,12 +900,12 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/statsmodels/statsmodels">StatsModels</a></b> (🥈49 ·  ⭐ 12K) - Statsmodels: statistical modeling and econometrics in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/statsmodels/statsmodels) (👨‍💻 690 · 🔀 3.6K · 📥 46 · 📦 190K · 📋 5.8K - 40% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/statsmodels/statsmodels) (👨‍💻 710 · 🔀 3.6K · 📥 46 · 📦 190K · 📋 5.8K - 40% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/statsmodels/statsmodels
 	```
-- [PyPi](https://pypi.org/project/statsmodels) (📥 42M / month):
+- [PyPi](https://pypi.org/project/statsmodels) (📥 41M / month):
 	```
 	pip install statsmodels
 	```
@@ -909,7 +916,7 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/dmlc/xgboost">XGBoost</a></b> (🥈48 ·  ⭐ 29K) - Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/dmlc/xgboost) (👨‍💻 760 · 🔀 8.6K · 📥 63K · 📦 180K · 📋 5.8K - 6% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/dmlc/xgboost) (👨‍💻 760 · 🔀 8.6K · 📥 64K · 📦 180K · 📋 5.8K - 6% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/dmlc/xgboost
@@ -918,14 +925,14 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	pip install xgboost
 	```
-- [Conda](https://anaconda.org/conda-forge/xgboost) (📥 8.8M · ⏱️ 21.12.2026):
+- [Conda](https://anaconda.org/conda-forge/xgboost) (📥 8.9M · ⏱️ 21.12.2026):
 	```
 	conda install -c conda-forge xgboost
 	```
 </details>
 <details><summary><b><a href="https://github.com/jax-ml/jax">jax</a></b> (🥈46 ·  ⭐ 37K) - Composable transformations of Python+NumPy programs: differentiate,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/jax-ml/jax) (👨‍💻 1.2K · 🔀 4K · 📦 53K · 📋 7.7K - 22% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/jax-ml/jax) (👨‍💻 1.2K · 🔀 4K · 📦 53K · 📋 7.7K - 22% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/google/jax
@@ -941,23 +948,23 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/Lightning-AI/pytorch-lightning">pytorch-lightning</a></b> (🥈45 ·  ⭐ 32K) - Pretrain, finetune ANY AI model of ANY size on 1 or.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Lightning-AI/pytorch-lightning) (👨‍💻 1.1K · 🔀 3.9K · 📥 140K · 📦 52K · 📋 7.7K - 11% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/Lightning-AI/pytorch-lightning) (👨‍💻 1.1K · 🔀 3.9K · 📥 140K · 📦 52K · 📋 7.7K - 11% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Lightning-AI/lightning
 	```
-- [PyPi](https://pypi.org/project/pytorch-lightning) (📥 12M / month):
+- [PyPi](https://pypi.org/project/pytorch-lightning) (📥 11M / month):
 	```
 	pip install pytorch-lightning
 	```
-- [Conda](https://anaconda.org/conda-forge/pytorch-lightning) (📥 3.4M · ⏱️ 12.09.2026):
+- [Conda](https://anaconda.org/conda-forge/pytorch-lightning) (📥 3.5M · ⏱️ 12.09.2026):
 	```
 	conda install -c conda-forge pytorch-lightning
 	```
 </details>
 <details><summary><b><a href="https://github.com/PaddlePaddle/Paddle">PaddlePaddle</a></b> (🥈44 ·  ⭐ 24K) - PArallel Distributed Deep LEarning: Machine Learning.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1M" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/PaddlePaddle/Paddle) (👨‍💻 1.5K · 🔀 5.9K · 📥 16K · 📦 10K · 📋 19K - 5% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/PaddlePaddle/Paddle) (👨‍💻 1.5K · 🔀 5.9K · 📥 16K · 📦 10K · 📋 19K - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/PaddlePaddle/Paddle
@@ -967,58 +974,58 @@ _General-purpose machine learning and deep learning frameworks._
 	pip install paddlepaddle
 	```
 </details>
-<details><summary><b><a href="https://github.com/fastai/fastai">Fastai</a></b> (🥈40 ·  ⭐ 28K) - The fastai deep learning library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/fastai/fastai">Fastai</a></b> (🥈41 ·  ⭐ 28K) - The fastai deep learning library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/fastai/fastai) (👨‍💻 260 · 🔀 7.4K · 📦 24K · 📋 1.9K - 13% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/fastai/fastai) (👨‍💻 260 · 🔀 7.4K · 📦 24K · 📋 1.9K - 13% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/fastai/fastai
 	```
-- [PyPi](https://pypi.org/project/fastai) (📥 320K / month):
+- [PyPi](https://pypi.org/project/fastai) (📥 360K / month):
 	```
 	pip install fastai
 	```
 </details>
 <details><summary><b><a href="https://github.com/lightgbm-org/LightGBM">LightGBM</a></b> (🥈40 ·  ⭐ 19K) - A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/lightgbm-org/LightGBM) (👨‍💻 370 · 🔀 4.1K · 📥 450K · 📦 180 · 📋 3.7K - 12% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/lightgbm-org/LightGBM) (👨‍💻 380 · 🔀 4.1K · 📥 450K · 📦 180 · 📋 3.7K - 12% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/microsoft/LightGBM
 	```
-- [PyPi](https://pypi.org/project/lightgbm) (📥 26M / month):
+- [PyPi](https://pypi.org/project/lightgbm) (📥 25M / month):
 	```
 	pip install lightgbm
 	```
-- [Conda](https://anaconda.org/conda-forge/lightgbm) (📥 6.3M · ⏱️ 20.07.2026):
+- [Conda](https://anaconda.org/conda-forge/lightgbm) (📥 6.4M · ⏱️ 20.07.2026):
 	```
 	conda install -c conda-forge lightgbm
 	```
 </details>
 <details><summary><b><a href="https://github.com/apache/spark">PySpark</a></b> (🥈39 ·  ⭐ 45K) - Apache Spark Python API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1N" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/apache/spark) (👨‍💻 3.7K · 🔀 28K · 📋 150 - 26% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/apache/spark) (👨‍💻 3.7K · 🔀 28K · 📋 150 - 26% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/apache/spark
 	```
-- [PyPi](https://pypi.org/project/pyspark) (📥 48M / month):
+- [PyPi](https://pypi.org/project/pyspark) (📥 47M / month):
 	```
 	pip install pyspark
 	```
-- [Conda](https://anaconda.org/conda-forge/pyspark) (📥 5.1M · ⏱️ 18.12.2026):
+- [Conda](https://anaconda.org/conda-forge/pyspark) (📥 5.2M · ⏱️ 18.12.2026):
 	```
 	conda install -c conda-forge pyspark
 	```
 </details>
 <details><summary><b><a href="https://github.com/catboost/catboost">Catboost</a></b> (🥈39 ·  ⭐ 9.3K) - A fast, scalable, high performance Gradient Boosting on Decision.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/catboost/catboost) (👨‍💻 1.5K · 🔀 1.4K · 📥 1.1M · 📦 23 · 📋 2.6K - 26% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/catboost/catboost) (👨‍💻 1.5K · 🔀 1.4K · 📥 1.1M · 📦 23 · 📋 2.6K - 26% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/catboost/catboost
 	```
-- [PyPi](https://pypi.org/project/catboost) (📥 7.8M / month):
+- [PyPi](https://pypi.org/project/catboost) (📥 6.5M / month):
 	```
 	pip install catboost
 	```
@@ -1027,14 +1034,14 @@ _General-purpose machine learning and deep learning frameworks._
 	conda install -c conda-forge catboost
 	```
 </details>
-<details><summary><b><a href="https://github.com/yzhao062/pyod">PyOD</a></b> (🥈38 ·  ⭐ 10K) - A Python library for anomaly detection across tabular, time series, graph,.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+<details><summary><b><a href="https://github.com/yzhao062/pyod">PyOD</a></b> (🥈38 ·  ⭐ 10K) - A Python library for anomaly detection. Compare 60+ detectors across tabular.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
 - [GitHub](https://github.com/yzhao062/pyod) (👨‍💻 93 · 🔀 1.5K · 📦 5.8K · 📋 400 - 46% open · ⏱️ 19.12.2026):
 
 	```
 	git clone https://github.com/yzhao062/pyod
 	```
-- [PyPi](https://pypi.org/project/pyod) (📥 3.2M / month):
+- [PyPi](https://pypi.org/project/pyod) (📥 3M / month):
 	```
 	pip install pyod
 	```
@@ -1045,12 +1052,12 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/google/flax">Flax</a></b> (🥈38 ·  ⭐ 7.4K) - Flax is a neural network library for JAX that is designed for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://jax.readthedocs.io/en/latest/_static/favicon.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/google/flax) (👨‍💻 320 · 🔀 850 · 📥 86 · 📦 17K · 📋 1.2K - 20% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/google/flax) (👨‍💻 320 · 🔀 860 · 📥 87 · 📦 17K · 📋 1.2K - 20% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/google/flax
 	```
-- [PyPi](https://pypi.org/project/flax) (📥 2.6M / month):
+- [PyPi](https://pypi.org/project/flax) (📥 2.5M / month):
 	```
 	pip install flax
 	```
@@ -1059,31 +1066,31 @@ _General-purpose machine learning and deep learning frameworks._
 	conda install -c conda-forge flax
 	```
 </details>
-<details><summary><b><a href="https://github.com/ml-explore/mlx">mlx</a></b> (🥈36 ·  ⭐ 30K) - MLX: An array framework for Apple silicon. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ludwig-ai/ludwig">Ludwig</a></b> (🥈37 ·  ⭐ 12K) - Low-code framework for building custom LLMs, neural networks, and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ml-explore/mlx) (👨‍💻 460 · 🔀 2.5K · 📋 1.5K - 4% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/ml-explore/mlx
-	```
-- [PyPi](https://pypi.org/project/mlx) (📥 2.1M / month):
-	```
-	pip install mlx
-	```
-</details>
-<details><summary><b><a href="https://github.com/ludwig-ai/ludwig">Ludwig</a></b> (🥈36 ·  ⭐ 12K) - Low-code framework for building custom LLMs, neural networks, and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/ludwig-ai/ludwig) (👨‍💻 170 · 🔀 1.2K · 📦 370 · 📋 1.1K - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ludwig-ai/ludwig) (👨‍💻 190 · 🔀 1.2K · 📦 370 · 📋 1.1K - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/ludwig-ai/ludwig
 	```
-- [PyPi](https://pypi.org/project/ludwig) (📥 6.3K / month):
+- [PyPi](https://pypi.org/project/ludwig) (📥 11K / month):
 	```
 	pip install ludwig
 	```
 </details>
-<details><summary><b><a href="https://github.com/arogozhnikov/einops">einops</a></b> (🥈36 ·  ⭐ 9.7K) - Flexible and powerful tensor operations for readable and reliable code.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ml-explore/mlx">mlx</a></b> (🥉36 ·  ⭐ 30K) - MLX: An array framework for Apple silicon. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/ml-explore/mlx) (👨‍💻 480 · 🔀 2.6K · 📋 1.5K - 4% open · ⏱️ 29.12.2026):
+
+	```
+	git clone https://github.com/ml-explore/mlx
+	```
+- [PyPi](https://pypi.org/project/mlx) (📥 2.2M / month):
+	```
+	pip install mlx
+	```
+</details>
+<details><summary><b><a href="https://github.com/arogozhnikov/einops">einops</a></b> (🥉36 ·  ⭐ 9.7K) - Flexible and powerful tensor operations for readable and reliable code.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/arogozhnikov/einops) (👨‍💻 38 · 🔀 400 · 📦 96K · 📋 210 - 15% open · ⏱️ 26.08.2026):
 
@@ -1099,14 +1106,14 @@ _General-purpose machine learning and deep learning frameworks._
 	conda install -c conda-forge einops
 	```
 </details>
-<details><summary><b><a href="https://github.com/pytorch/ignite">Ignite</a></b> (🥈36 ·  ⭐ 4.8K) - High-level library to help with training and evaluating neural.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/pytorch/ignite">Ignite</a></b> (🥉36 ·  ⭐ 4.8K) - High-level library to help with training and evaluating neural.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pytorch/ignite) (👨‍💻 280 · 🔀 820 · 📦 4.1K · 📋 1.5K - 8% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/pytorch/ignite) (👨‍💻 280 · 🔀 840 · 📦 4.1K · 📋 1.5K - 8% open · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/pytorch/ignite
 	```
-- [PyPi](https://pypi.org/project/pytorch-ignite) (📥 160K / month):
+- [PyPi](https://pypi.org/project/pytorch-ignite) (📥 150K / month):
 	```
 	pip install pytorch-ignite
 	```
@@ -1115,9 +1122,9 @@ _General-purpose machine learning and deep learning frameworks._
 	conda install -c pytorch ignite
 	```
 </details>
-<details><summary><b><a href="https://github.com/explosion/thinc">Thinc</a></b> (🥈36 ·  ⭐ 2.9K) - A refreshing functional take on deep learning, compatible with your favorite.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/explosion/thinc">Thinc</a></b> (🥉36 ·  ⭐ 2.9K) - A refreshing functional take on deep learning, compatible with your favorite.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/explosion/thinc) (👨‍💻 68 · 🔀 300 · 📥 7.7K · 📦 75K · 📋 160 - 7% open · ⏱️ 26.10.2026):
+- [GitHub](https://github.com/explosion/thinc) (👨‍💻 68 · 🔀 300 · 📥 7.9K · 📦 75K · 📋 160 - 7% open · ⏱️ 26.10.2026):
 
 	```
 	git clone https://github.com/explosion/thinc
@@ -1133,24 +1140,24 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/apache/flink">PyFlink</a></b> (🥉34 ·  ⭐ 27K) - Apache Flink Python API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/apache/flink) (👨‍💻 2.2K · 🔀 14K · 📦 24 · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/apache/flink) (👨‍💻 2.2K · 🔀 14K · 📦 24 · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/apache/flink
 	```
-- [PyPi](https://pypi.org/project/apache-flink) (📥 180K / month):
+- [PyPi](https://pypi.org/project/apache-flink) (📥 190K / month):
 	```
 	pip install apache-flink
 	```
 </details>
-<details><summary><b><a href="https://github.com/VowpalWabbit/vowpal_wabbit">Vowpal Wabbit</a></b> (🥉34 ·  ⭐ 8.8K) - Vowpal Wabbit is a machine learning system which pushes the.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/VowpalWabbit/vowpal_wabbit">Vowpal Wabbit</a></b> (🥉33 ·  ⭐ 8.8K · 📉) - Vowpal Wabbit is a machine learning system which pushes the.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/VowpalWabbit/vowpal_wabbit) (👨‍💻 340 · 🔀 1.9K · 📦 2 · 📋 1.3K - 0% open · ⏱️ 28.09.2026):
 
 	```
 	git clone https://github.com/VowpalWabbit/vowpal_wabbit
 	```
-- [PyPi](https://pypi.org/project/vowpalwabbit) (📥 74K / month):
+- [PyPi](https://pypi.org/project/vowpalwabbit) (📥 76K / month):
 	```
 	pip install vowpalwabbit
 	```
@@ -1159,42 +1166,26 @@ _General-purpose machine learning and deep learning frameworks._
 	conda install -c conda-forge vowpalwabbit
 	```
 </details>
-<details><summary><b><a href="https://github.com/google-deepmind/sonnet">Sonnet</a></b> (🥉32 ·  ⭐ 10K) - TensorFlow-based neural network library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/google-deepmind/sonnet) (👨‍💻 65 · 🔀 1.3K · 📦 1.6K · 📋 190 - 17% open · ⏱️ 29.10.2026):
-
-	```
-	git clone https://github.com/deepmind/sonnet
-	```
-- [PyPi](https://pypi.org/project/dm-sonnet) (📥 14K / month):
-	```
-	pip install dm-sonnet
-	```
-- [Conda](https://anaconda.org/conda-forge/sonnet) (📥 60K · ⏱️ 22.04.2025):
-	```
-	conda install -c conda-forge sonnet
-	```
-</details>
 <details><summary><b><a href="https://github.com/open-edge-platform/anomalib">anomalib</a></b> (🥉32 ·  ⭐ 6.5K) - An anomaly detection library comprising state-of-the-art algorithms.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/open-edge-platform/anomalib) (👨‍💻 130 · 🔀 1.1K · 📥 84K · 📦 240 · 📋 1.4K - 4% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/open-edge-platform/anomalib) (👨‍💻 130 · 🔀 1.1K · 📥 85K · 📦 240 · 📋 1.4K - 4% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/openvinotoolkit/anomalib
 	```
-- [PyPi](https://pypi.org/project/anomalib) (📥 35K / month):
+- [PyPi](https://pypi.org/project/anomalib) (📥 33K / month):
 	```
 	pip install anomalib
 	```
 </details>
 <details><summary><b><a href="https://github.com/stanfordmlgroup/ngboost">ngboost</a></b> (🥉32 ·  ⭐ 1.9K) - Natural Gradient Boosting for Probabilistic Prediction. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/stanfordmlgroup/ngboost) (👨‍💻 69 · 🔀 270 · 📥 1.1K · 📦 320 · 📋 250 - 7% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/stanfordmlgroup/ngboost) (👨‍💻 69 · 🔀 280 · 📥 1.1K · 📦 320 · 📋 250 - 7% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/stanfordmlgroup/ngboost
 	```
-- [PyPi](https://pypi.org/project/ngboost) (📥 430K / month):
+- [PyPi](https://pypi.org/project/ngboost) (📥 410K / month):
 	```
 	pip install ngboost
 	```
@@ -1210,13 +1201,29 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	git clone https://github.com/geomstats/geomstats
 	```
-- [PyPi](https://pypi.org/project/geomstats) (📥 13K / month):
+- [PyPi](https://pypi.org/project/geomstats) (📥 9.9K / month):
 	```
 	pip install geomstats
 	```
-- [Conda](https://anaconda.org/conda-forge/geomstats) (📥 12K · ⏱️ 22.04.2025):
+- [Conda](https://anaconda.org/conda-forge/geomstats) (📥 13K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge geomstats
+	```
+</details>
+<details><summary><b><a href="https://github.com/google-deepmind/sonnet">Sonnet</a></b> (🥉31 ·  ⭐ 10K) - TensorFlow-based neural network library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/google-deepmind/sonnet) (👨‍💻 65 · 🔀 1.3K · 📦 1.6K · 📋 190 - 17% open · ⏱️ 29.10.2026):
+
+	```
+	git clone https://github.com/deepmind/sonnet
+	```
+- [PyPi](https://pypi.org/project/dm-sonnet) (📥 14K / month):
+	```
+	pip install dm-sonnet
+	```
+- [Conda](https://anaconda.org/conda-forge/sonnet) (📥 61K · ⏱️ 22.04.2025):
+	```
+	conda install -c conda-forge sonnet
 	```
 </details>
 <details><summary><b><a href="https://github.com/skorch-dev/skorch">skorch</a></b> (🥉31 ·  ⭐ 6.2K) - A scikit-learn compatible neural network library that wraps.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
@@ -1242,19 +1249,19 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	git clone https://github.com/mindsdb/mindsdb
 	```
-- [PyPi](https://pypi.org/project/mindsdb) (📥 6.1K / month):
+- [PyPi](https://pypi.org/project/mindsdb) (📥 6.7K / month):
 	```
 	pip install mindsdb
 	```
 </details>
 <details><summary><b><a href="https://github.com/mlpack/mlpack">mlpack</a></b> (🥉30 ·  ⭐ 5.7K) - mlpack: a fast, header-only C++ machine learning library. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/mlpack/mlpack) (👨‍💻 350 · 🔀 1.7K · 📋 1.7K - 0% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/mlpack/mlpack) (👨‍💻 350 · 🔀 1.7K · 📋 1.7K - 0% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/mlpack/mlpack
 	```
-- [PyPi](https://pypi.org/project/mlpack) (📥 5.5K / month):
+- [PyPi](https://pypi.org/project/mlpack) (📥 3.9K / month):
 	```
 	pip install mlpack
 	```
@@ -1265,12 +1272,12 @@ _General-purpose machine learning and deep learning frameworks._
 </details>
 <details><summary><b><a href="https://github.com/pyRiemann/pyRiemann">pyRiemann</a></b> (🥉29 ·  ⭐ 790) - Machine learning for multivariate data through the Riemannian.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pyRiemann/pyRiemann) (👨‍💻 58 · 🔀 200 · 📦 540 · 📋 130 - 3% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pyRiemann/pyRiemann) (👨‍💻 59 · 🔀 210 · 📦 540 · 📋 130 - 3% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pyRiemann/pyRiemann
 	```
-- [PyPi](https://pypi.org/project/pyriemann) (📥 160K / month):
+- [PyPi](https://pypi.org/project/pyriemann) (📥 170K / month):
 	```
 	pip install pyriemann
 	```
@@ -1286,7 +1293,7 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	git clone https://github.com/unifyai/ivy
 	```
-- [PyPi](https://pypi.org/project/ivy) (📥 6K / month):
+- [PyPi](https://pypi.org/project/ivy) (📥 5.3K / month):
 	```
 	pip install ivy
 	```
@@ -1298,19 +1305,19 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	git clone https://github.com/sony/nnabla
 	```
-- [PyPi](https://pypi.org/project/nnabla) (📥 1.7K / month):
+- [PyPi](https://pypi.org/project/nnabla) (📥 2.1K / month):
 	```
 	pip install nnabla
 	```
 </details>
-<details><summary><b><a href="https://github.com/run-house/kubetorch">runhouse</a></b> (🥉18 ·  ⭐ 1.2K · 💤) - Distribute and run AI workloads on Kubernetes magically in.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/run-house/kubetorch">runhouse</a></b> (🥉19 ·  ⭐ 1.2K · 💤) - Distribute and run AI workloads on Kubernetes magically in.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/run-house/kubetorch) (👨‍💻 20 · 🔀 60 · 📥 140 · 📋 62 - 3% open · ⏱️ 29.05.2026):
 
 	```
 	git clone https://github.com/run-house/runhouse
 	```
-- [PyPi](https://pypi.org/project/runhouse) (📥 790 / month):
+- [PyPi](https://pypi.org/project/runhouse) (📥 1.2K / month):
 	```
 	pip install runhouse
 	```
@@ -1322,7 +1329,7 @@ _General-purpose machine learning and deep learning frameworks._
 	```
 	git clone https://github.com/larq/larq
 	```
-- [PyPi](https://pypi.org/project/larq) (📥 1.4K / month):
+- [PyPi](https://pypi.org/project/larq) (📥 1.6K / month):
 	```
 	pip install larq
 	```
@@ -1357,7 +1364,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 
 <details><summary><b><a href="https://github.com/huggingface/transformers">transformers</a></b> (🥇54 ·  ⭐ 170K) - Transformers: the model-definition framework for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/huggingface/transformers) (👨‍💻 4.4K · 🔀 34K · 📦 450K · 📋 20K - 1% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/huggingface/transformers) (👨‍💻 4.4K · 🔀 34K · 📦 450K · 📋 20K - 1% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/huggingface/transformers
@@ -1366,14 +1373,14 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	pip install transformers
 	```
-- [Conda](https://anaconda.org/conda-forge/transformers) (📥 6.7M · ⏱️ 15.12.2026):
+- [Conda](https://anaconda.org/conda-forge/transformers) (📥 6.8M · ⏱️ 15.12.2026):
 	```
 	conda install -c conda-forge transformers
 	```
 </details>
 <details><summary><b><a href="https://github.com/BerriAI/litellm">litellm</a></b> (🥇51 ·  ⭐ 66K) - The fastest, litest AI Gateway. Rust core with Python SDK. Call.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/BerriAI/litellm) (👨‍💻 2K · 🔀 14K · 📦 33K · 📋 15K - 7% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/BerriAI/litellm) (👨‍💻 2K · 🔀 14K · 📦 33K · 📋 15K - 7% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/BerriAI/litellm
@@ -1385,12 +1392,12 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/nltk/nltk">nltk</a></b> (🥇48 ·  ⭐ 15K) - NLTK Source. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/nltk/nltk) (👨‍💻 540 · 🔀 3.1K · 📥 5.9K · 📦 430K · 📋 2K - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/nltk/nltk) (👨‍💻 540 · 🔀 3.1K · 📥 6K · 📦 430K · 📋 2K - 10% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/nltk/nltk
 	```
-- [PyPi](https://pypi.org/project/nltk) (📥 48M / month):
+- [PyPi](https://pypi.org/project/nltk) (📥 46M / month):
 	```
 	pip install nltk
 	```
@@ -1401,7 +1408,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/huggingface/tokenizers">Tokenizers</a></b> (🥇45 ·  ⭐ 11K) - Fast State-of-the-Art Tokenizers optimized for Research and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/huggingface/tokenizers) (👨‍💻 170 · 🔀 1.3K · 📥 170 · 📦 220K · 📋 1.2K - 7% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/huggingface/tokenizers) (👨‍💻 170 · 🔀 1.3K · 📥 170 · 📦 220K · 📋 1.2K - 7% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/huggingface/tokenizers
@@ -1410,19 +1417,19 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	pip install tokenizers
 	```
-- [Conda](https://anaconda.org/conda-forge/tokenizers) (📥 7.4M · ⏱️ 17.12.2026):
+- [Conda](https://anaconda.org/conda-forge/tokenizers) (📥 7.5M · ⏱️ 25.12.2026):
 	```
 	conda install -c conda-forge tokenizers
 	```
 </details>
 <details><summary><b><a href="https://github.com/explosion/spaCy">spaCy</a></b> (🥇44 ·  ⭐ 34K) - Industrial-strength Natural Language Processing (NLP) in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/explosion/spaCy) (👨‍💻 780 · 🔀 4.7K · 📥 110K · 📦 150K · 📋 5.8K - 3% open · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/explosion/spaCy) (👨‍💻 780 · 🔀 4.7K · 📥 110K · 📦 150K · 📋 5.8K - 3% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/explosion/spaCy
 	```
-- [PyPi](https://pypi.org/project/spacy) (📥 27M / month):
+- [PyPi](https://pypi.org/project/spacy) (📥 26M / month):
 	```
 	pip install spacy
 	```
@@ -1433,12 +1440,12 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/huggingface/sentence-transformers">sentence-transformers</a></b> (🥇44 ·  ⭐ 19K) - State-of-the-Art Embeddings, Retrieval, and Reranking. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/huggingface/sentence-transformers) (👨‍💻 440 · 🔀 3.1K · 📦 150K · 📋 2.7K - 47% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/huggingface/sentence-transformers) (👨‍💻 460 · 🔀 3.2K · 📦 150K · 📋 2.7K - 47% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/UKPLab/sentence-transformers
 	```
-- [PyPi](https://pypi.org/project/sentence-transformers) (📥 23M / month):
+- [PyPi](https://pypi.org/project/sentence-transformers) (📥 22M / month):
 	```
 	pip install sentence-transformers
 	```
@@ -1449,7 +1456,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/google/sentencepiece">sentencepiece</a></b> (🥈42 ·  ⭐ 12K) - Unsupervised text tokenizer for Neural Network-based text.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/google/sentencepiece) (👨‍💻 130 · 🔀 1.4K · 📥 840K · 📦 140K · 📋 870 - 0% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/google/sentencepiece) (👨‍💻 140 · 🔀 1.4K · 📥 850K · 📦 140K · 📋 880 - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/google/sentencepiece
@@ -1463,21 +1470,21 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	conda install -c conda-forge sentencepiece
 	```
 </details>
-<details><summary><b><a href="https://github.com/unslothai/unsloth">unsloth</a></b> (🥈40 ·  ⭐ 85K) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/unslothai/unsloth">unsloth</a></b> (🥈40 ·  ⭐ 86K) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/unslothai/unsloth) (👨‍💻 590 · 🔀 7.9K · 📥 10M · 📋 6K - 8% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/unslothai/unsloth) (👨‍💻 610 · 🔀 8K · 📥 11M · 📋 6.1K - 9% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/unslothai/unsloth
 	```
-- [PyPi](https://pypi.org/project/unsloth) (📥 1.1M / month):
+- [PyPi](https://pypi.org/project/unsloth) (📥 1.2M / month):
 	```
 	pip install unsloth
 	```
 </details>
 <details><summary><b><a href="https://github.com/rapidfuzz/RapidFuzz">RapidFuzz</a></b> (🥈40 ·  ⭐ 4.3K) - Rapid fuzzy string matching in Python using various string metrics. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/rapidfuzz/RapidFuzz) (👨‍💻 58 · 🔀 210 · 📦 63K · 📋 290 - 2% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/rapidfuzz/RapidFuzz) (👨‍💻 63 · 🔀 220 · 📦 64K · 📋 290 - 2% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/rapidfuzz/RapidFuzz
@@ -1493,36 +1500,36 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/comet-ml/opik">opik</a></b> (🥈39 ·  ⭐ 24K) - Debug, evaluate, and monitor your LLM applications, RAG systems, and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/comet-ml/opik) (👨‍💻 270 · 🔀 2.1K · 📦 73 · 📋 1K - 7% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/comet-ml/opik) (👨‍💻 270 · 🔀 2.1K · 📦 73 · 📋 1.1K - 12% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/comet-ml/opik
 	```
-- [PyPi](https://pypi.org/project/opik) (📥 2.3M / month):
+- [PyPi](https://pypi.org/project/opik) (📥 2.4M / month):
 	```
 	pip install opik
 	```
 </details>
 <details><summary><b><a href="https://github.com/NVIDIA-NeMo/Speech">NeMo</a></b> (🥈37 ·  ⭐ 19K) - A scalable generative AI framework built for researchers and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/NVIDIA-NeMo/Speech) (👨‍💻 540 · 🔀 3.6K · 📥 1.5M · 📋 3.1K - 4% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/NVIDIA-NeMo/Speech) (👨‍💻 540 · 🔀 3.6K · 📥 1.5M · 📋 3.1K - 4% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/NVIDIA/NeMo
 	```
-- [PyPi](https://pypi.org/project/nemo-toolkit) (📥 650K / month):
+- [PyPi](https://pypi.org/project/nemo-toolkit) (📥 670K / month):
 	```
 	pip install nemo-toolkit
 	```
 </details>
 <details><summary><b><a href="https://github.com/stanfordnlp/stanza">stanza</a></b> (🥈34 ·  ⭐ 8K) - Stanford NLP Python library for tokenization, sentence.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/stanfordnlp/stanza) (👨‍💻 85 · 🔀 940 · 📦 4.5K · 📋 1K - 11% open · ⏱️ 14.11.2026):
+- [GitHub](https://github.com/stanfordnlp/stanza) (👨‍💻 85 · 🔀 940 · 📦 4.6K · 📋 1K - 11% open · ⏱️ 14.11.2026):
 
 	```
 	git clone https://github.com/stanfordnlp/stanza
 	```
-- [PyPi](https://pypi.org/project/stanza) (📥 850K / month):
+- [PyPi](https://pypi.org/project/stanza) (📥 830K / month):
 	```
 	pip install stanza
 	```
@@ -1533,19 +1540,19 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/JohnSnowLabs/spark-nlp">spark-nlp</a></b> (🥈34 ·  ⭐ 4.2K) - State of the Art Natural Language Processing. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1N" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/JohnSnowLabs/spark-nlp) (👨‍💻 120 · 🔀 730 · 📦 620 · 📋 920 - 1% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/JohnSnowLabs/spark-nlp) (👨‍💻 120 · 🔀 730 · 📦 620 · 📋 920 - 1% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/JohnSnowLabs/spark-nlp
 	```
-- [PyPi](https://pypi.org/project/spark-nlp) (📥 680K / month):
+- [PyPi](https://pypi.org/project/spark-nlp) (📥 670K / month):
 	```
 	pip install spark-nlp
 	```
 </details>
-<details><summary><b><a href="https://github.com/moj-analytical-services/splink">splink</a></b> (🥈34 ·  ⭐ 2.6K) - Fast, accurate and scalable probabilistic data linkage with support for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/moj-analytical-services/splink">splink</a></b> (🥈34 ·  ⭐ 2.8K) - Fast, accurate and scalable probabilistic data linkage with support for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/moj-analytical-services/splink) (👨‍💻 91 · 🔀 300 · 📦 170 · 📋 830 - 23% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/moj-analytical-services/splink) (👨‍💻 91 · 🔀 320 · 📦 170 · 📋 840 - 23% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/moj-analytical-services/splink
@@ -1561,7 +1568,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/makcedward/nlpaug">nlpaug</a></b> (🥈33 ·  ⭐ 4.7K) - Data augmentation for NLP. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/makcedward/nlpaug) (👨‍💻 36 · 🔀 460 · 📥 77 · 📦 1.9K · 📋 230 - 4% open · ⏱️ 17.10.2026):
+- [GitHub](https://github.com/makcedward/nlpaug) (👨‍💻 36 · 🔀 460 · 📥 78 · 📦 1.9K · 📋 230 - 4% open · ⏱️ 17.10.2026):
 
 	```
 	git clone https://github.com/makcedward/nlpaug
@@ -1577,12 +1584,12 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/miso-belica/sumy">Sumy</a></b> (🥈33 ·  ⭐ 3.7K) - Module for automatic summarization of text documents and HTML pages. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/miso-belica/sumy) (👨‍💻 39 · 🔀 530 · 📦 4.4K · 📋 140 - 1% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/miso-belica/sumy) (👨‍💻 42 · 🔀 540 · 📦 4.4K · 📋 150 - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/miso-belica/sumy
 	```
-- [PyPi](https://pypi.org/project/sumy) (📥 160K / month):
+- [PyPi](https://pypi.org/project/sumy) (📥 150K / month):
 	```
 	pip install sumy
 	```
@@ -1598,19 +1605,19 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/RasaHQ/rasa
 	```
-- [PyPi](https://pypi.org/project/rasa) (📥 99K / month):
+- [PyPi](https://pypi.org/project/rasa) (📥 100K / month):
 	```
 	pip install rasa
 	```
 </details>
 <details><summary><b><a href="https://github.com/bee-san/Ciphey">Ciphey</a></b> (🥉31 ·  ⭐ 22K) - Automatically decrypt encryptions without knowing the key or cipher, decode.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/bee-san/Ciphey) (👨‍💻 67 · 🔀 1.4K · 📥 4.7K · 📋 460 - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/bee-san/Ciphey) (👨‍💻 68 · 🔀 1.4K · 📥 6.2K · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/Ciphey/Ciphey
 	```
-- [PyPi](https://pypi.org/project/ciphey) (📥 1.9K / month):
+- [PyPi](https://pypi.org/project/ciphey) (📥 3.6K / month):
 	```
 	pip install ciphey
 	```
@@ -1626,7 +1633,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/facebookresearch/ParlAI
 	```
-- [PyPi](https://pypi.org/project/parlai) (📥 66K / month):
+- [PyPi](https://pypi.org/project/parlai) (📥 170K / month):
 	```
 	pip install parlai
 	```
@@ -1638,7 +1645,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/jamesturk/jellyfish
 	```
-- [PyPi](https://pypi.org/project/jellyfish) (📥 13M / month):
+- [PyPi](https://pypi.org/project/jellyfish) (📥 14M / month):
 	```
 	pip install jellyfish
 	```
@@ -1654,11 +1661,11 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/rspeer/python-ftfy
 	```
-- [PyPi](https://pypi.org/project/ftfy) (📥 18M / month):
+- [PyPi](https://pypi.org/project/ftfy) (📥 17M / month):
 	```
 	pip install ftfy
 	```
-- [Conda](https://anaconda.org/conda-forge/ftfy) (📥 610K · ⏱️ 22.04.2025):
+- [Conda](https://anaconda.org/conda-forge/ftfy) (📥 620K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge ftfy
 	```
@@ -1670,7 +1677,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/explosion/spacy-transformers
 	```
-- [PyPi](https://pypi.org/project/spacy-transformers) (📥 150K / month):
+- [PyPi](https://pypi.org/project/spacy-transformers) (📥 140K / month):
 	```
 	pip install spacy-transformers
 	```
@@ -1686,7 +1693,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/allenai/scispacy
 	```
-- [PyPi](https://pypi.org/project/scispacy) (📥 27K / month):
+- [PyPi](https://pypi.org/project/scispacy) (📥 25K / month):
 	```
 	pip install scispacy
 	```
@@ -1698,7 +1705,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/tensorflow/text
 	```
-- [PyPi](https://pypi.org/project/tensorflow-text) (📥 1.9M / month):
+- [PyPi](https://pypi.org/project/tensorflow-text) (📥 1.7M / month):
 	```
 	pip install tensorflow-text
 	```
@@ -1710,7 +1717,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/MaartenGr/BERTopic
 	```
-- [PyPi](https://pypi.org/project/bertopic) (📥 310K / month):
+- [PyPi](https://pypi.org/project/bertopic) (📥 300K / month):
 	```
 	pip install bertopic
 	```
@@ -1726,21 +1733,33 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/Adapter-Hub/adapters
 	```
-- [PyPi](https://pypi.org/project/adapters) (📥 21K / month):
+- [PyPi](https://pypi.org/project/adapters) (📥 22K / month):
 	```
 	pip install adapters
 	```
 </details>
 <details><summary><b><a href="https://github.com/cltk/cltk">CLTK</a></b> (🥉26 ·  ⭐ 930) - The Classical Language Toolkit. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/cltk/cltk) (👨‍💻 120 · 🔀 350 · 📥 210 · 📦 320 · 📋 600 - 1% open · ⏱️ 01.08.2026):
+- [GitHub](https://github.com/cltk/cltk) (👨‍💻 120 · 🔀 350 · 📥 220 · 📦 320 · 📋 600 - 1% open · ⏱️ 01.08.2026):
 
 	```
 	git clone https://github.com/cltk/cltk
 	```
-- [PyPi](https://pypi.org/project/cltk) (📥 5.2K / month):
+- [PyPi](https://pypi.org/project/cltk) (📥 4.8K / month):
 	```
 	pip install cltk
+	```
+</details>
+<details><summary><b><a href="https://github.com/rspeer/wordfreq">wordfreq</a></b> (🥉25 ·  ⭐ 1.8K) - Access a database of word frequencies, in various natural.. <code>❗Unlicensed</code></summary>
+
+- [GitHub](https://github.com/rspeer/wordfreq) (👨‍💻 18 · 🔀 120 · 📦 1.2K · 📋 40 - 32% open · ⏱️ 27.12.2026):
+
+	```
+	git clone https://github.com/rspeer/wordfreq
+	```
+- [PyPi](https://pypi.org/project/wordfreq) (📥 3M / month):
+	```
+	pip install wordfreq
 	```
 </details>
 <details><summary><b><a href="https://github.com/zjunlp/DeepKE">DeepKE</a></b> (🥉24 ·  ⭐ 4.5K) - [EMNLP 2022] An Open Toolkit for Knowledge Graph Extraction and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
@@ -1750,7 +1769,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/zjunlp/deepke
 	```
-- [PyPi](https://pypi.org/project/deepke) (📥 450 / month):
+- [PyPi](https://pypi.org/project/deepke) (📥 430 / month):
 	```
 	pip install deepke
 	```
@@ -1762,7 +1781,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/explosion/sense2vec
 	```
-- [PyPi](https://pypi.org/project/sense2vec) (📥 990 / month):
+- [PyPi](https://pypi.org/project/sense2vec) (📥 970 / month):
 	```
 	pip install sense2vec
 	```
@@ -1778,13 +1797,25 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/JasonKessler/scattertext
 	```
-- [PyPi](https://pypi.org/project/scattertext) (📥 2.4K / month):
+- [PyPi](https://pypi.org/project/scattertext) (📥 2.8K / month):
 	```
 	pip install scattertext
 	```
 - [Conda](https://anaconda.org/conda-forge/scattertext) (📥 250K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge scattertext
+	```
+</details>
+<details><summary><b><a href="https://github.com/eole-nlp/eole">eole</a></b> (🥉22 ·  ⭐ 200) - Open language modeling toolkit based on PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/eole-nlp/eole) (👨‍💻 17 · 🔀 37 · 📥 16 · 📦 2 · 📋 110 - 0% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/eole-nlp/eole
+	```
+- [PyPi](https://pypi.org/project/eole) (📥 1.2K / month):
+	```
+	pip install eole
 	```
 </details>
 <details><summary><b><a href="https://github.com/MaartenGr/KeyBERT">KeyBERT</a></b> (🥉21 ·  ⭐ 4.2K) - Minimal keyword extraction with BERT. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -1794,7 +1825,7 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/MaartenGr/KeyBERT
 	```
-- [PyPi](https://pypi.org/project/keybert) (📥 330K / month):
+- [PyPi](https://pypi.org/project/keybert) (📥 340K / month):
 	```
 	pip install keybert
 	```
@@ -1810,31 +1841,19 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/IndicoDataSolutions/finetune
 	```
-- [PyPi](https://pypi.org/project/finetune) (📥 330 / month):
+- [PyPi](https://pypi.org/project/finetune) (📥 340 / month):
 	```
 	pip install finetune
 	```
 </details>
-<details><summary><b><a href="https://github.com/eole-nlp/eole">eole</a></b> (🥉21 ·  ⭐ 200) - Open language modeling toolkit based on PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/eole-nlp/eole) (👨‍💻 17 · 🔀 37 · 📥 11 · 📦 2 · 📋 110 - 0% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/eole-nlp/eole
-	```
-- [PyPi](https://pypi.org/project/eole) (📥 1K / month):
-	```
-	pip install eole
-	```
-</details>
 <details><summary><b><a href="https://github.com/webis-de/small-text">small-text</a></b> (🥉19 ·  ⭐ 650) - Active Learning for Text Classification in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/webis-de/small-text) (👨‍💻 13 · 🔀 81 · 📦 35 · 📋 77 - 19% open · ⏱️ 15.11.2026):
+- [GitHub](https://github.com/webis-de/small-text) (👨‍💻 14 · 🔀 81 · 📦 35 · 📋 78 - 20% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/webis-de/small-text
 	```
-- [PyPi](https://pypi.org/project/small-text) (📥 460 / month):
+- [PyPi](https://pypi.org/project/small-text) (📥 530 / month):
 	```
 	pip install small-text
 	```
@@ -1845,12 +1864,12 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 </details>
 <details><summary><b><a href="https://github.com/dsfsi/textaugment">textaugment</a></b> (🥉18 ·  ⭐ 450 · 💤) - TextAugment: Text Augmentation Library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/dsfsi/textaugment) (👨‍💻 10 · 🔀 61 · 📥 200 · 📦 190 · ⏱️ 03.03.2026):
+- [GitHub](https://github.com/dsfsi/textaugment) (👨‍💻 10 · 🔀 62 · 📥 200 · 📦 190 · ⏱️ 03.03.2026):
 
 	```
 	git clone https://github.com/dsfsi/textaugment
 	```
-- [PyPi](https://pypi.org/project/textaugment) (📥 750 / month):
+- [PyPi](https://pypi.org/project/textaugment) (📥 690 / month):
 	```
 	pip install textaugment
 	```
@@ -1862,24 +1881,24 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 	```
 	git clone https://github.com/EricFillion/happy-transformer
 	```
-- [PyPi](https://pypi.org/project/happytransformer) (📥 550 / month):
+- [PyPi](https://pypi.org/project/happytransformer) (📥 510 / month):
 	```
 	pip install happytransformer
 	```
 </details>
 <details><summary><b><a href="https://github.com/facebookresearch/vizseq">VizSeq</a></b> (🥉16 ·  ⭐ 460) - An Analysis Toolkit for Natural Language Generation (Translation,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/facebookresearch/vizseq) (👨‍💻 5 · 🔀 56 · 📦 13 · 📋 16 - 12% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/facebookresearch/vizseq) (👨‍💻 5 · 🔀 58 · 📦 13 · 📋 16 - 12% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/facebookresearch/vizseq
 	```
-- [PyPi](https://pypi.org/project/vizseq) (📥 110 / month):
+- [PyPi](https://pypi.org/project/vizseq) (📥 100 / month):
 	```
 	pip install vizseq
 	```
 </details>
-<details><summary>Show 9 hidden projects...</summary>
+<details><summary>Show 8 hidden projects...</summary>
 
 - <b><a href="https://github.com/piskvorky/gensim">gensim</a></b> (🥈38 ·  ⭐ 17K · 💀) - Topic Modelling for Humans. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">❗️LGPL-2.1</a></code>
 - <b><a href="https://github.com/flairNLP/flair">flair</a></b> (🥈35 ·  ⭐ 14K · 💀) - A very simple framework for state-of-the-art Natural.. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code>
@@ -1888,7 +1907,6 @@ _Libraries for processing, cleaning, and analyzing text data as well as librarie
 - <b><a href="https://github.com/life4/textdistance">TextDistance</a></b> (🥉28 ·  ⭐ 3.5K · 💀) - Compute distance between sequences. 30+ algorithms, pure.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/chartbeat-labs/textacy">textacy</a></b> (🥉28 ·  ⭐ 2.2K · 💀) - NLP, before and after spaCy. <code>❗Unlicensed</code>
 - <b><a href="https://github.com/DerwenAI/pytextrank">PyTextRank</a></b> (🥉27 ·  ⭐ 2.2K · 💀) - Python implementation of TextRank algorithms (textgraphs) for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/rspeer/wordfreq">wordfreq</a></b> (🥉25 ·  ⭐ 1.8K · 💀) - Access a database of word frequencies, in various natural.. <code>❗Unlicensed</code>
 - <b><a href="https://github.com/shner-elmo/flashtext2">flashtext2</a></b> (🥉12 ·  ⭐ 26 · 💀) - The fastest FlashText library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 </details>
 <br>
@@ -1903,12 +1921,12 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 
 <details><summary><b><a href="https://github.com/facebookresearch/faiss">Faiss</a></b> (🥇43 ·  ⭐ 42K) - A library for efficient similarity search and clustering of dense vectors. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/facebookresearch/faiss) (👨‍💻 410 · 🔀 4.6K · 📦 5K · 📋 2.9K - 8% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/facebookresearch/faiss) (👨‍💻 420 · 🔀 4.7K · 📦 5K · 📋 2.9K - 9% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/facebookresearch/faiss
 	```
-- [PyPi](https://pypi.org/project/pymilvus) (📥 3.4M / month):
+- [PyPi](https://pypi.org/project/pymilvus) (📥 3.3M / month):
 	```
 	pip install pymilvus
 	```
@@ -1917,21 +1935,21 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 	conda install -c conda-forge faiss
 	```
 </details>
-<details><summary><b><a href="https://github.com/weaviate/weaviate">weaviate</a></b> (🥇43 ·  ⭐ 17K · 📉) - Weaviate is an open-source vector database that stores both objects.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/weaviate/weaviate">weaviate</a></b> (🥇43 ·  ⭐ 17K) - Weaviate is an open-source vector database that stores both objects and.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/weaviate/weaviate) (👨‍💻 190 · 🔀 1.4K · 📥 88K · 📦 1.3K · 📋 3K - 18% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/weaviate/weaviate) (👨‍💻 190 · 🔀 1.4K · 📥 99K · 📦 1.3K · 📋 3K - 18% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/weaviate/weaviate
 	```
-- [PyPi](https://pypi.org/project/weaviate-client) (📥 5.6M / month):
+- [PyPi](https://pypi.org/project/weaviate-client) (📥 5.5M / month):
 	```
 	pip install weaviate-client
 	```
 </details>
 <details><summary><b><a href="https://github.com/qdrant/qdrant">qdrant</a></b> (🥈41 ·  ⭐ 36K) - Qdrant - High-performance, massive-scale Vector Database and Vector.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/qdrant/qdrant) (👨‍💻 240 · 🔀 2.9K · 📥 1.5M · 📦 120 · 📋 2.3K - 24% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/qdrant/qdrant) (👨‍💻 240 · 🔀 3K · 📥 1.5M · 📦 120 · 📋 2.3K - 25% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/qdrant/qdrant
@@ -1943,28 +1961,28 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 </details>
 <details><summary><b><a href="https://github.com/milvus-io/milvus">Milvus</a></b> (🥈40 ·  ⭐ 47K) - Milvus is a high-performance, cloud-native vector database built for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/milvus-io/milvus) (👨‍💻 440 · 🔀 4.3K · 📥 320K · 📋 18K - 6% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/milvus-io/milvus) (👨‍💻 440 · 🔀 4.3K · 📥 330K · 📋 18K - 7% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/milvus-io/milvus
 	```
-- [PyPi](https://pypi.org/project/pymilvus) (📥 3.4M / month):
+- [PyPi](https://pypi.org/project/pymilvus) (📥 3.3M / month):
 	```
 	pip install pymilvus
 	```
-- [Docker Hub](https://hub.docker.com/r/milvusdb/milvus) (📥 82M · ⭐ 110 · ⏱️ 24.12.2026):
+- [Docker Hub](https://hub.docker.com/r/milvusdb/milvus) (📥 82M · ⭐ 110 · ⏱️ 31.12.2026):
 	```
 	docker pull milvusdb/milvus
 	```
 </details>
 <details><summary><b><a href="https://github.com/lancedb/lancedb">lancedb</a></b> (🥈39 ·  ⭐ 12K) - Developer-friendly OSS embedded retrieval library for multimodal AI... <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/lancedb/lancedb) (👨‍💻 440 · 🔀 1.3K · 📥 3K · 📦 15 · 📋 2.1K - 21% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/lancedb/lancedb) (👨‍💻 450 · 🔀 1.3K · 📥 3.1K · 📦 15 · 📋 2.2K - 23% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/lancedb/lancedb
 	```
-- [PyPi](https://pypi.org/project/lancedb) (📥 5.5M / month):
+- [PyPi](https://pypi.org/project/lancedb) (📥 5.3M / month):
 	```
 	pip install lancedb
 	```
@@ -1976,7 +1994,7 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 	```
 	git clone https://github.com/chroma-core/chroma
 	```
-- [PyPi](https://pypi.org/project/chromadb) (📥 7M / month):
+- [PyPi](https://pypi.org/project/chromadb) (📥 6.7M / month):
 	```
 	pip install chromadb
 	```
@@ -1988,7 +2006,7 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 	```
 	git clone https://github.com/nmslib/hnswlib
 	```
-- [PyPi](https://pypi.org/project/hnswlib) (📥 630K / month):
+- [PyPi](https://pypi.org/project/hnswlib) (📥 600K / month):
 	```
 	pip install hnswlib
 	```
@@ -1999,12 +2017,12 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 </details>
 <details><summary><b><a href="https://github.com/lmcinnes/pynndescent">PyNNDescent</a></b> (🥉32 ·  ⭐ 990) - A Python nearest neighbor descent for approximate nearest neighbors. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/lmcinnes/pynndescent) (👨‍💻 50 · 🔀 130 · 📦 15K · 📋 150 - 47% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/lmcinnes/pynndescent) (👨‍💻 50 · 🔀 140 · 📦 15K · 📋 150 - 46% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/lmcinnes/pynndescent
 	```
-- [PyPi](https://pypi.org/project/pynndescent) (📥 7.6M / month):
+- [PyPi](https://pypi.org/project/pynndescent) (📥 7.5M / month):
 	```
 	pip install pynndescent
 	```
@@ -2015,7 +2033,7 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 </details>
 <details><summary><b><a href="https://github.com/spotify/voyager">voyager</a></b> (🥉26 ·  ⭐ 1.6K) - An approximate nearest-neighbor search library for Python and Java.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/spotify/voyager) (👨‍💻 8 · 🔀 92 · 📦 250 · 📋 48 - 27% open · ⏱️ 16.11.2026):
+- [GitHub](https://github.com/spotify/voyager) (👨‍💻 8 · 🔀 93 · 📦 250 · 📋 48 - 27% open · ⏱️ 16.11.2026):
 
 	```
 	git clone https://github.com/spotify/voyager
@@ -2027,12 +2045,12 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 </details>
 <details><summary><b><a href="https://github.com/NGT-labs/NGT">NGT</a></b> (🥉24 ·  ⭐ 1.4K) - Nearest Neighbor Search with Neighborhood Graph and Tree for High-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/NGT-labs/NGT) (👨‍💻 26 · 🔀 130 · 📋 160 - 17% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/NGT-labs/NGT) (👨‍💻 26 · 🔀 140 · 📋 160 - 17% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/yahoojapan/NGT
 	```
-- [PyPi](https://pypi.org/project/ngt) (📥 2.2K / month):
+- [PyPi](https://pypi.org/project/ngt) (📥 1.7K / month):
 	```
 	pip install ngt
 	```
@@ -2050,33 +2068,33 @@ _Libraries for Approximate Nearest Neighbor Search and Vector Indexing/Similarit
 
 _Libraries for building LLM applications and AI agent frameworks._
 
-<details><summary><b><a href="https://github.com/langchain-ai/langchain">langchain</a></b> (🥇50 ·  ⭐ 150K) - The agent engineering platform. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/langchain-ai/langchain">langchain</a></b> (🥇51 ·  ⭐ 150K) - The agent engineering platform. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/langchain-ai/langchain) (👨‍💻 3.8K · 🔀 25K · 📥 3.8K · 📦 300K · 📋 11K - 6% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/langchain-ai/langchain) (👨‍💻 3.8K · 🔀 25K · 📥 4.7K · 📦 300K · 📋 11K - 6% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/langchain-ai/langchain
 	```
-- [PyPi](https://pypi.org/project/langchain) (📥 170M / month):
+- [PyPi](https://pypi.org/project/langchain) (📥 180M / month):
 	```
 	pip install langchain
 	```
 </details>
 <details><summary><b><a href="https://github.com/crewAIInc/crewAI">crewAI</a></b> (🥇45 ·  ⭐ 62K) - Framework for orchestrating role-playing, autonomous AI agents. By.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/crewAIInc/crewAI) (👨‍💻 430 · 🔀 9.6K · 📦 22K · 📋 3.6K - 16% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/crewAIInc/crewAI) (👨‍💻 430 · 🔀 9.7K · 📦 22K · 📋 3.8K - 19% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/crewAIInc/crewAI
 	```
-- [PyPi](https://pypi.org/project/crewai) (📥 2.5M / month):
+- [PyPi](https://pypi.org/project/crewai) (📥 2.6M / month):
 	```
 	pip install crewai
 	```
 </details>
 <details><summary><b><a href="https://github.com/langchain-ai/langgraph">langgraph</a></b> (🥇45 ·  ⭐ 47K) - Build resilient agents. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/langchain-ai/langgraph) (👨‍💻 300 · 🔀 8.1K · 📦 53K · 📋 1.9K - 21% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/langchain-ai/langgraph) (👨‍💻 300 · 🔀 8.2K · 📦 54K · 📋 2K - 22% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/langchain-ai/langgraph
@@ -2088,19 +2106,19 @@ _Libraries for building LLM applications and AI agent frameworks._
 </details>
 <details><summary><b><a href="https://github.com/pydantic/pydantic-ai">pydantic-ai</a></b> (🥇45 ·  ⭐ 22K) - How Python does AI. Agents, realtime voice, image generation,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pydantic/pydantic-ai) (👨‍💻 670 · 🔀 3.5K · 📥 15 · 📦 6.1K · 📋 8.4K - 30% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pydantic/pydantic-ai) (👨‍💻 670 · 🔀 3.6K · 📥 26 · 📦 6.1K · 📋 8.7K - 30% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pydantic/pydantic-ai
 	```
-- [PyPi](https://pypi.org/project/pydantic-ai) (📥 6.6M / month):
+- [PyPi](https://pypi.org/project/pydantic-ai) (📥 6.3M / month):
 	```
 	pip install pydantic-ai
 	```
 </details>
 <details><summary><b><a href="https://github.com/ollama/ollama">ollama</a></b> (🥈44 ·  ⭐ 190K) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/ollama/ollama) (👨‍💻 640 · 🔀 20K · 📥 72M · 📦 71 · 📋 12K - 23% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ollama/ollama) (👨‍💻 650 · 🔀 20K · 📥 76M · 📦 72 · 📋 12K - 23% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/jmorganca/ollama
@@ -2108,31 +2126,31 @@ _Libraries for building LLM applications and AI agent frameworks._
 </details>
 <details><summary><b><a href="https://github.com/run-llama/llama_index">llama_index</a></b> (🥈44 ·  ⭐ 53K) - LlamaIndex is the document processing platform for AI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/run-llama/llama_index) (👨‍💻 2K · 🔀 8.7K · 📥 2.5K · 📦 26K · 📋 7.7K - 7% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/run-llama/llama_index) (👨‍💻 2K · 🔀 8.8K · 📥 2.5K · 📦 26K · 📋 7.7K - 7% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/run-llama/llama_index
 	```
-- [PyPi](https://pypi.org/project/llama_index) (📥 1.6M / month):
+- [PyPi](https://pypi.org/project/llama_index) (📥 1.5M / month):
 	```
 	pip install llama_index
 	```
 </details>
 <details><summary><b><a href="https://github.com/stanfordnlp/dspy">dspy</a></b> (🥉42 ·  ⭐ 40K) - DSPy: The framework for programmingnot promptinglanguage models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/stanfordnlp/dspy) (👨‍💻 480 · 🔀 3.6K · 📦 2.8K · 📋 1.8K - 21% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/stanfordnlp/dspy) (👨‍💻 490 · 🔀 3.7K · 📦 2.8K · 📋 1.8K - 21% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/stanfordnlp/dspy
 	```
-- [PyPi](https://pypi.org/project/dspy) (📥 6.6M / month):
+- [PyPi](https://pypi.org/project/dspy) (📥 5.9M / month):
 	```
 	pip install dspy
 	```
 </details>
 <details><summary><b><a href="https://github.com/agno-agi/agno">agno</a></b> (🥉41 ·  ⭐ 44K) - The proactive agent platform. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/agno-agi/agno) (👨‍💻 660 · 🔀 6.5K · 📦 3.6K · 📋 3.7K - 32% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/agno-agi/agno) (👨‍💻 670 · 🔀 6.5K · 📦 3.6K · 📋 3.7K - 32% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/agno-agi/agno
@@ -2142,21 +2160,21 @@ _Libraries for building LLM applications and AI agent frameworks._
 	pip install agno
 	```
 </details>
-<details><summary><b><a href="https://github.com/deepset-ai/haystack">haystack</a></b> (🥉41 ·  ⭐ 27K · 📉) - Open-source AI orchestration framework for building context-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/deepset-ai/haystack">haystack</a></b> (🥉41 ·  ⭐ 27K) - Open-source AI orchestration framework for building context-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/deepset-ai/haystack) (👨‍💻 650 · 🔀 3.6K · 📥 10 · 📦 2.1K · 📋 4.8K - 2% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/deepset-ai/haystack) (👨‍💻 650 · 🔀 3.7K · 📥 13 · 📦 2.2K · 📋 4.9K - 2% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/deepset-ai/haystack
 	```
-- [PyPi](https://pypi.org/project/haystack-ai) (📥 680K / month):
+- [PyPi](https://pypi.org/project/haystack-ai) (📥 620K / month):
 	```
 	pip install haystack-ai
 	```
 </details>
 <details><summary><b><a href="https://github.com/google/adk-python">google-adk-python</a></b> (🥉38 ·  ⭐ 23K) - An open-source, code-first Python toolkit for building,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/google/adk-python) (👨‍💻 770 · 🔀 4.6K · 📥 100 · 📋 3.7K - 9% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/google/adk-python) (👨‍💻 780 · 🔀 4.6K · 📥 110 · 📋 3.8K - 11% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/google/adk-python
@@ -2168,48 +2186,48 @@ _Libraries for building LLM applications and AI agent frameworks._
 </details>
 <details><summary><b><a href="https://github.com/openai/openai-agents-python">openai-agents-python</a></b> (🥉37 ·  ⭐ 32K) - A lightweight, powerful framework for multi-agent.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/openai/openai-agents-python) (👨‍💻 410 · 🔀 5.2K · 📥 6K · 📋 1.9K - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/openai/openai-agents-python) (👨‍💻 410 · 🔀 5.3K · 📥 7.6K · 📋 1.9K - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/openai/openai-agents-python
 	```
-- [PyPi](https://pypi.org/project/openai-agents) (📥 19M / month):
+- [PyPi](https://pypi.org/project/openai-agents) (📥 18M / month):
 	```
 	pip install openai-agents
 	```
 </details>
 <details><summary><b><a href="https://github.com/langchain-ai/deepagents">deepagents</a></b> (🥉36 ·  ⭐ 32K) - The batteries-included agent harness. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/langchain-ai/deepagents) (👨‍💻 190 · 🔀 4.6K · 📥 1.8K · 📋 1.6K - 12% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/langchain-ai/deepagents) (👨‍💻 190 · 🔀 4.6K · 📥 2K · 📋 1.6K - 12% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/langchain-ai/deepagents
 	```
-- [PyPi](https://pypi.org/project/deepagents) (📥 12M / month):
+- [PyPi](https://pypi.org/project/deepagents) (📥 13M / month):
 	```
 	pip install deepagents
 	```
 </details>
 <details><summary><b><a href="https://github.com/ag2ai/ag2">ag2</a></b> (🥉36 ·  ⭐ 5.2K) - AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at:.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/ag2ai/ag2) (👨‍💻 550 · 🔀 840 · 📦 1.2K · 📋 1K - 4% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/ag2ai/ag2) (👨‍💻 560 · 🔀 860 · 📦 1.2K · 📋 1K - 4% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/ag2ai/ag2
 	```
-- [PyPi](https://pypi.org/project/ag2) (📥 250K / month):
+- [PyPi](https://pypi.org/project/ag2) (📥 240K / month):
 	```
 	pip install ag2
 	```
 </details>
-<details><summary><b><a href="https://github.com/microsoft/agent-framework">agent-framework</a></b> (🥉29 ·  ⭐ 490) - A framework for building, orchestrating and deploying AI agents.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/microsoft/agent-framework">agent-framework</a></b> (🥉29 ·  ⭐ 570) - A framework for building, orchestrating and deploying AI agents.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/microsoft/agent-framework) (👨‍💻 350 · 🔀 120 · 📥 13K · 📋 4.2K - 16% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/microsoft/agent-framework) (👨‍💻 350 · 🔀 140 · 📥 14K · 📋 4.2K - 15% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/microsoft/agent-framework
 	```
-- [PyPi](https://pypi.org/project/agent-framework) (📥 140K / month):
+- [PyPi](https://pypi.org/project/agent-framework) (📥 130K / month):
 	```
 	pip install agent-framework
 	```
@@ -2224,12 +2242,12 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 
 <details><summary><b><a href="https://github.com/python-pillow/Pillow">Pillow</a></b> (🥇50 ·  ⭐ 14K) - Python Imaging Library (fork). <code><a href="https://tldrlegal.com/search?q=PIL">❗️PIL</a></code></summary>
 
-- [GitHub](https://github.com/python-pillow/Pillow) (👨‍💻 680 · 🔀 2.6K · 📥 380 · 📦 2.5M · 📋 3.6K - 1% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/python-pillow/Pillow) (👨‍💻 700 · 🔀 2.7K · 📥 430 · 📦 2.5M · 📋 3.6K - 2% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/python-pillow/Pillow
 	```
-- [PyPi](https://pypi.org/project/Pillow) (📥 750M / month):
+- [PyPi](https://pypi.org/project/Pillow) (📥 760M / month):
 	```
 	pip install Pillow
 	```
@@ -2240,35 +2258,51 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 </details>
 <details><summary><b><a href="https://github.com/ultralytics/ultralytics">ultralytics</a></b> (🥇47 ·  ⭐ 65K) - Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 object detection,.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/ultralytics/ultralytics) (👨‍💻 540 · 🔀 12K · 📥 1.6K · 📦 61K · 📋 13K - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ultralytics/ultralytics) (👨‍💻 560 · 🔀 12K · 📥 1.6K · 📦 61K · 📋 13K - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/ultralytics/ultralytics
 	```
-- [PyPi](https://pypi.org/project/ultralytics) (📥 5.7M / month):
+- [PyPi](https://pypi.org/project/ultralytics) (📥 5.5M / month):
 	```
 	pip install ultralytics
 	```
 </details>
 <details><summary><b><a href="https://github.com/huggingface/diffusers">diffusers</a></b> (🥇45 ·  ⭐ 35K) - Diffusers: State-of-the-art diffusion models for image, video, and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/huggingface/diffusers) (👨‍💻 1.2K · 🔀 6.7K · 📦 37K · 📋 5.9K - 17% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/huggingface/diffusers) (👨‍💻 1.2K · 🔀 6.7K · 📦 38K · 📋 5.9K - 17% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/huggingface/diffusers
 	```
-- [PyPi](https://pypi.org/project/diffusers) (📥 7M / month):
+- [PyPi](https://pypi.org/project/diffusers) (📥 7.2M / month):
 	```
 	pip install diffusers
 	```
-- [Conda](https://anaconda.org/conda-forge/diffusers) (📥 350K · ⏱️ 12.11.2026):
+- [Conda](https://anaconda.org/conda-forge/diffusers) (📥 350K · ⏱️ 29.12.2026):
 	```
 	conda install -c conda-forge diffusers
 	```
 </details>
+<details><summary><b><a href="https://github.com/kornia/kornia">kornia</a></b> (🥇44 ·  ⭐ 13K) - Geometric Computer Vision Library for Spatial AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/kornia/kornia) (👨‍💻 610 · 🔀 1.6K · 📥 4.8K · 📦 18K · 📋 2.3K - 2% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/kornia/kornia
+	```
+- [PyPi](https://pypi.org/project/kornia) (📥 3.3M / month):
+	```
+	pip install kornia
+	```
+- [Conda](https://anaconda.org/conda-forge/kornia) (📥 340K · ⏱️ 27.12.2026):
+	```
+	conda install -c conda-forge kornia
+	```
+</details>
 <details><summary><b><a href="https://github.com/huggingface/pytorch-image-models">PyTorch Image Models</a></b> (🥇43 ·  ⭐ 37K) - The largest collection of PyTorch image encoders /.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/huggingface/pytorch-image-models) (👨‍💻 230 · 🔀 5.1K · 📥 9.4M · 📦 68K · 📋 1.1K - 0% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/huggingface/pytorch-image-models) (👨‍💻 250 · 🔀 5.1K · 📥 9.5M · 📦 68K · 📋 1.1K - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/rwightman/pytorch-image-models
@@ -2277,35 +2311,19 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	pip install timm
 	```
-- [Conda](https://anaconda.org/conda-forge/timm) (📥 880K · ⏱️ 09.12.2026):
+- [Conda](https://anaconda.org/conda-forge/timm) (📥 890K · ⏱️ 09.12.2026):
 	```
 	conda install -c conda-forge timm
 	```
 </details>
-<details><summary><b><a href="https://github.com/kornia/kornia">kornia</a></b> (🥇43 ·  ⭐ 13K) - Geometric Computer Vision Library for Spatial AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/kornia/kornia) (👨‍💻 580 · 🔀 1.6K · 📥 3.3K · 📦 18K · 📋 2.2K - 2% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/kornia/kornia
-	```
-- [PyPi](https://pypi.org/project/kornia) (📥 3.2M / month):
-	```
-	pip install kornia
-	```
-- [Conda](https://anaconda.org/conda-forge/kornia) (📥 340K · ⏱️ 05.12.2026):
-	```
-	conda install -c conda-forge kornia
-	```
-</details>
 <details><summary><b><a href="https://github.com/scikit-image/scikit-image">scikit-image</a></b> (🥈42 ·  ⭐ 6.7K) - Image processing in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/scikit-image/scikit-image) (👨‍💻 660 · 🔀 2.4K · 📦 250K · 📋 3K - 22% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/scikit-image/scikit-image) (👨‍💻 660 · 🔀 2.4K · 📦 250K · 📋 3K - 22% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/scikit-image/scikit-image
 	```
-- [PyPi](https://pypi.org/project/scikit-image) (📥 33M / month):
+- [PyPi](https://pypi.org/project/scikit-image) (📥 31M / month):
 	```
 	pip install scikit-image
 	```
@@ -2316,24 +2334,40 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 </details>
 <details><summary><b><a href="https://github.com/roboflow/supervision">supervision</a></b> (🥈41 ·  ⭐ 52K) - We write your reusable computer vision tools. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/roboflow/supervision) (👨‍💻 300 · 🔀 5K · 📥 2K · 📦 7.2K · 📋 630 - 6% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/roboflow/supervision) (👨‍💻 310 · 🔀 5K · 📥 2.1K · 📦 7.2K · 📋 650 - 8% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/roboflow/supervision
 	```
-- [PyPi](https://pypi.org/project/supervision) (📥 1.4M / month):
+- [PyPi](https://pypi.org/project/supervision) (📥 1.5M / month):
 	```
 	pip install supervision
 	```
 </details>
+<details><summary><b><a href="https://github.com/ageitgey/face_recognition">Face Recognition</a></b> (🥈39 ·  ⭐ 57K · 📈) - The worlds simplest facial recognition api for Python.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/ageitgey/face_recognition) (👨‍💻 68 · 🔀 13K · 📥 1.5K · 📦 5.7K · ⏱️ 25.12.2026):
+
+	```
+	git clone https://github.com/ageitgey/face_recognition
+	```
+- [PyPi](https://pypi.org/project/face_recognition) (📥 91K / month):
+	```
+	pip install face_recognition
+	```
+- [Conda](https://anaconda.org/conda-forge/face_recognition) (📥 47K · ⏱️ 22.04.2025):
+	```
+	conda install -c conda-forge face_recognition
+	```
+</details>
 <details><summary><b><a href="https://github.com/serengil/deepface">deepface</a></b> (🥈39 ·  ⭐ 24K) - A Lightweight Face Recognition and Facial Attribute Analysis (Age,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/serengil/deepface) (👨‍💻 110 · 🔀 3.2K · 📦 8.9K · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/serengil/deepface) (👨‍💻 120 · 🔀 3.2K · 📦 8.9K · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/serengil/deepface
 	```
-- [PyPi](https://pypi.org/project/deepface) (📥 70K / month):
+- [PyPi](https://pypi.org/project/deepface) (📥 66K / month):
 	```
 	pip install deepface
 	```
@@ -2345,7 +2379,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/Zulko/moviepy
 	```
-- [PyPi](https://pypi.org/project/moviepy) (📥 5.8M / month):
+- [PyPi](https://pypi.org/project/moviepy) (📥 6.2M / month):
 	```
 	pip install moviepy
 	```
@@ -2356,12 +2390,12 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 </details>
 <details><summary><b><a href="https://github.com/imageio/imageio">imageio</a></b> (🥈39 ·  ⭐ 1.7K) - Python library for reading and writing image data. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/imageio/imageio) (👨‍💻 140 · 🔀 400 · 📥 2.7K · 📦 190K · 📋 650 - 16% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/imageio/imageio) (👨‍💻 140 · 🔀 410 · 📥 2.7K · 📦 190K · 📋 650 - 17% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/imageio/imageio
 	```
-- [PyPi](https://pypi.org/project/imageio) (📥 49M / month):
+- [PyPi](https://pypi.org/project/imageio) (📥 48M / month):
 	```
 	pip install imageio
 	```
@@ -2372,7 +2406,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 </details>
 <details><summary><b><a href="https://github.com/pytorch/vision">torchvision</a></b> (🥈37 ·  ⭐ 18K) - Datasets, Transforms and Models specific to Computer Vision. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pytorch/vision) (👨‍💻 690 · 🔀 7.2K · 📥 42K · 📦 24 · 📋 3.6K - 25% open · ⏱️ 20.11.2026):
+- [GitHub](https://github.com/pytorch/vision) (👨‍💻 690 · 🔀 7.2K · 📥 42K · 📦 24 · 📋 3.7K - 25% open · ⏱️ 20.11.2026):
 
 	```
 	git clone https://github.com/pytorch/vision
@@ -2386,25 +2420,9 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	conda install -c conda-forge torchvision
 	```
 </details>
-<details><summary><b><a href="https://github.com/ageitgey/face_recognition">Face Recognition</a></b> (🥈36 ·  ⭐ 57K) - The worlds simplest facial recognition api for Python and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/ageitgey/face_recognition) (👨‍💻 56 · 🔀 13K · 📥 1.5K · 📦 5.7K · 📋 1.4K - 56% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/ageitgey/face_recognition
-	```
-- [PyPi](https://pypi.org/project/face_recognition) (📥 94K / month):
-	```
-	pip install face_recognition
-	```
-- [Conda](https://anaconda.org/conda-forge/face_recognition) (📥 47K · ⏱️ 22.04.2025):
-	```
-	conda install -c conda-forge face_recognition
-	```
-</details>
 <details><summary><b><a href="https://github.com/isl-org/Open3D">Open3D</a></b> (🥈36 ·  ⭐ 14K) - Open3D: A Modern Library for 3D Data Processing. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/isl-org/Open3D) (👨‍💻 290 · 🔀 2.6K · 📥 930K · 📦 16K · 📋 4.1K - 31% open · ⏱️ 13.12.2026):
+- [GitHub](https://github.com/isl-org/Open3D) (👨‍💻 290 · 🔀 2.6K · 📥 960K · 📦 16K · 📋 4.1K - 31% open · ⏱️ 13.12.2026):
 
 	```
 	git clone https://github.com/isl-org/Open3D
@@ -2416,12 +2434,12 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 </details>
 <details><summary><b><a href="https://github.com/emcconville/wand">Wand</a></b> (🥈36 ·  ⭐ 1.5K) - The ctypes-based simple ImageMagick binding for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/emcconville/wand) (👨‍💻 110 · 🔀 200 · 📥 53K · 📦 22K · 📋 440 - 5% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/emcconville/wand) (👨‍💻 110 · 🔀 200 · 📥 53K · 📦 22K · 📋 440 - 5% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/emcconville/wand
 	```
-- [PyPi](https://pypi.org/project/wand) (📥 1.4M / month):
+- [PyPi](https://pypi.org/project/wand) (📥 1.3M / month):
 	```
 	pip install wand
 	```
@@ -2430,14 +2448,14 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	conda install -c conda-forge wand
 	```
 </details>
-<details><summary><b><a href="https://github.com/deepinsight/insightface">InsightFace</a></b> (🥈35 ·  ⭐ 30K) - State-of-the-art 2D and 3D Face Analysis Project. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1X" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/deepinsight/insightface">InsightFace</a></b> (🥈35 ·  ⭐ 31K) - State-of-the-art 2D and 3D Face Analysis Project. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1X" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/deepinsight/insightface) (👨‍💻 67 · 🔀 6.1K · 📥 19M · 📦 5.6K · 📋 2.6K - 46% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/deepinsight/insightface
 	```
-- [PyPi](https://pypi.org/project/insightface) (📥 1M / month):
+- [PyPi](https://pypi.org/project/insightface) (📥 1.1M / month):
 	```
 	pip install insightface
 	```
@@ -2465,7 +2483,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/JohannesBuchner/imagehash
 	```
-- [PyPi](https://pypi.org/project/ImageHash) (📥 6.3M / month):
+- [PyPi](https://pypi.org/project/ImageHash) (📥 5.9M / month):
 	```
 	pip install ImageHash
 	```
@@ -2481,19 +2499,19 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/lucidrains/vit-pytorch
 	```
-- [PyPi](https://pypi.org/project/vit-pytorch) (📥 810K / month):
+- [PyPi](https://pypi.org/project/vit-pytorch) (📥 1.4M / month):
 	```
 	pip install vit-pytorch
 	```
 </details>
 <details><summary><b><a href="https://github.com/facebookresearch/pytorch3d">PyTorch3D</a></b> (🥈32 ·  ⭐ 10K) - PyTorch3D is FAIRs library of reusable components for.. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/facebookresearch/pytorch3d) (👨‍💻 200 · 🔀 1.4K · 📦 1.4K · 📋 1.7K - 16% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/facebookresearch/pytorch3d) (👨‍💻 200 · 🔀 1.5K · 📦 1.4K · 📋 1.7K - 16% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/facebookresearch/pytorch3d
 	```
-- [PyPi](https://pypi.org/project/pytorch3d) (📥 1K / month):
+- [PyPi](https://pypi.org/project/pytorch3d) (📥 1.2K / month):
 	```
 	pip install pytorch3d
 	```
@@ -2502,9 +2520,25 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	conda install -c pytorch3d pytorch3d
 	```
 </details>
-<details><summary><b><a href="https://github.com/lightly-ai/lightly">lightly</a></b> (🥈32 ·  ⭐ 3.8K) - A python library for self-supervised learning and latent world.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/obss/sahi">sahi</a></b> (🥈32 ·  ⭐ 5.7K) - Framework agnostic sliced/tiled inference + interactive ui + error analysis.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/lightly-ai/lightly) (👨‍💻 110 · 🔀 400 · 📦 680 · 📋 650 - 11% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/obss/sahi) (👨‍💻 110 · 🔀 800 · 📥 62K · 📦 2K · ⏱️ 30.12.2026):
+
+	```
+	git clone https://github.com/obss/sahi
+	```
+- [PyPi](https://pypi.org/project/sahi) (📥 120K / month):
+	```
+	pip install sahi
+	```
+- [Conda](https://anaconda.org/conda-forge/sahi) (📥 180K · ⏱️ 30.12.2026):
+	```
+	conda install -c conda-forge sahi
+	```
+</details>
+<details><summary><b><a href="https://github.com/lightly-ai/lightly">lightly</a></b> (🥈32 ·  ⭐ 3.9K) - A python library for self-supervised learning and latent world.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/lightly-ai/lightly) (👨‍💻 110 · 🔀 410 · 📦 680 · 📋 650 - 11% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/lightly-ai/lightly
@@ -2514,34 +2548,6 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	pip install lightly
 	```
 </details>
-<details><summary><b><a href="https://github.com/CellProfiler/CellProfiler">CellProfiler</a></b> (🥈32 ·  ⭐ 1.1K) - An open-source application for biological image analysis. <code>❗Unlicensed</code></summary>
-
-- [GitHub](https://github.com/CellProfiler/CellProfiler) (👨‍💻 160 · 🔀 420 · 📥 41K · 📦 29 · 📋 3.4K - 8% open · ⏱️ 09.12.2026):
-
-	```
-	git clone https://github.com/CellProfiler/CellProfiler
-	```
-- [PyPi](https://pypi.org/project/cellprofiler) (📥 8.6K / month):
-	```
-	pip install cellprofiler
-	```
-</details>
-<details><summary><b><a href="https://github.com/obss/sahi">sahi</a></b> (🥉31 ·  ⭐ 5.7K) - Framework agnostic sliced/tiled inference + interactive ui + error analysis.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/obss/sahi) (👨‍💻 100 · 🔀 790 · 📥 62K · 📦 2K · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/obss/sahi
-	```
-- [PyPi](https://pypi.org/project/sahi) (📥 140K / month):
-	```
-	pip install sahi
-	```
-- [Conda](https://anaconda.org/conda-forge/sahi) (📥 170K · ⏱️ 24.12.2026):
-	```
-	conda install -c conda-forge sahi
-	```
-</details>
 <details><summary><b><a href="https://github.com/abhiTronix/vidgear">vidgear</a></b> (🥉31 ·  ⭐ 3.7K) - A High-performance cross-platform Video Processing Python framework.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/abhiTronix/vidgear) (👨‍💻 17 · 🔀 280 · 📥 4.2K · 📦 770 · 📋 340 - 0% open · ⏱️ 20.12.2026):
@@ -2549,9 +2555,21 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/abhiTronix/vidgear
 	```
-- [PyPi](https://pypi.org/project/vidgear) (📥 16K / month):
+- [PyPi](https://pypi.org/project/vidgear) (📥 18K / month):
 	```
 	pip install vidgear
+	```
+</details>
+<details><summary><b><a href="https://github.com/CellProfiler/CellProfiler">CellProfiler</a></b> (🥉31 ·  ⭐ 1.1K) - An open-source application for biological image analysis. <code>❗Unlicensed</code></summary>
+
+- [GitHub](https://github.com/CellProfiler/CellProfiler) (👨‍💻 160 · 🔀 430 · 📥 43K · 📦 29 · 📋 3.4K - 8% open · ⏱️ 09.12.2026):
+
+	```
+	git clone https://github.com/CellProfiler/CellProfiler
+	```
+- [PyPi](https://pypi.org/project/cellprofiler) (📥 8.5K / month):
+	```
+	pip install cellprofiler
 	```
 </details>
 <details><summary><b><a href="https://github.com/uploadcare/pillow-simd">Pillow-SIMD</a></b> (🥉30 ·  ⭐ 2.3K) - The friendly PIL fork. <code><a href="https://tldrlegal.com/search?q=PIL">❗️PIL</a></code></summary>
@@ -2568,12 +2586,12 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 </details>
 <details><summary><b><a href="https://github.com/luispedro/mahotas">mahotas</a></b> (🥉29 ·  ⭐ 890) - Computer Vision in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/luispedro/mahotas) (👨‍💻 36 · 🔀 150 · 📥 160 · 📦 1.6K · 📋 93 - 12% open · ⏱️ 16.10.2026):
+- [GitHub](https://github.com/luispedro/mahotas) (👨‍💻 36 · 🔀 150 · 📥 170 · 📦 1.6K · 📋 94 - 13% open · ⏱️ 16.10.2026):
 
 	```
 	git clone https://github.com/luispedro/mahotas
 	```
-- [PyPi](https://pypi.org/project/mahotas) (📥 70K / month):
+- [PyPi](https://pypi.org/project/mahotas) (📥 66K / month):
 	```
 	pip install mahotas
 	```
@@ -2582,7 +2600,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	conda install -c conda-forge mahotas
 	```
 </details>
-<details><summary><b><a href="https://github.com/1adrianb/face-alignment">Face Alignment</a></b> (🥉28 ·  ⭐ 7.5K · 💤) - 2D and 3D Face alignment library build using pytorch. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/1adrianb/face-alignment">Face Alignment</a></b> (🥉28 ·  ⭐ 7.6K · 💤) - 2D and 3D Face alignment library build using pytorch. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/1adrianb/face-alignment) (👨‍💻 26 · 🔀 1.4K · 📦 24 · 📋 320 - 25% open · ⏱️ 06.04.2026):
 
@@ -2613,14 +2631,14 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/PaddlePaddle/PaddleDetection
 	```
-- [PyPi](https://pypi.org/project/paddledet) (📥 370 / month):
+- [PyPi](https://pypi.org/project/paddledet) (📥 280 / month):
 	```
 	pip install paddledet
 	```
 </details>
 <details><summary><b><a href="https://github.com/libvips/pyvips">pyvips</a></b> (🥉27 ·  ⭐ 820) - python binding for libvips using cffi. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/libvips/pyvips) (👨‍💻 21 · 🔀 68 · 📦 1.6K · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/libvips/pyvips) (👨‍💻 22 · 🔀 69 · 📦 1.6K · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/libvips/pyvips
@@ -2641,7 +2659,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/InterDigitalInc/CompressAI
 	```
-- [PyPi](https://pypi.org/project/compressai) (📥 8.1K / month):
+- [PyPi](https://pypi.org/project/compressai) (📥 8.8K / month):
 	```
 	pip install compressai
 	```
@@ -2653,7 +2671,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/facebookresearch/mmf
 	```
-- [PyPi](https://pypi.org/project/mmf) (📥 410 / month):
+- [PyPi](https://pypi.org/project/mmf) (📥 430 / month):
 	```
 	pip install mmf
 	```
@@ -2665,35 +2683,35 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/facebookresearch/pytorchvideo
 	```
-- [PyPi](https://pypi.org/project/pytorchvideo) (📥 35K / month):
+- [PyPi](https://pypi.org/project/pytorchvideo) (📥 33K / month):
 	```
 	pip install pytorchvideo
 	```
 </details>
-<details><summary><b><a href="https://github.com/albumentations-team/AlbumentationsX">AlbumentationsX</a></b> (🥉23 ·  ⭐ 610) - Image augmentation for computer vision. AGPL-3.0-only.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/albumentations-team/AlbumentationsX">AlbumentationsX</a></b> (🥉23 ·  ⭐ 620) - Image augmentation for computer vision. AGPL-3.0-only.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/albumentations-team/AlbumentationsX) (👨‍💻 15 · 🔀 48 · 📥 1.6K · 📋 560 - 38% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/albumentations-team/AlbumentationsX) (👨‍💻 15 · 🔀 62 · 📥 1.8K · 📋 600 - 40% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/albumentations-team/albumentationsX
 	```
-- [PyPi](https://pypi.org/project/albumentationsx) (📥 120K / month):
+- [PyPi](https://pypi.org/project/albumentationsx) (📥 100K / month):
 	```
 	pip install albumentationsx
 	```
-- [Conda](https://anaconda.org/conda-forge/albumentationsx) (📥 540 · ⏱️ 13.08.2026):
+- [Conda](https://anaconda.org/conda-forge/albumentationsx) (📥 570 · ⏱️ 13.08.2026):
 	```
 	conda install -c conda-forge albumentationsx
 	```
 </details>
 <details><summary><b><a href="https://github.com/facebookresearch/sam3">sam3</a></b> (🥉22 ·  ⭐ 13K) - The repository provides code for running inference and finetuning.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/facebookresearch/sam3) (👨‍💻 32 · 🔀 1.9K · 📋 400 - 79% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/facebookresearch/sam3) (👨‍💻 32 · 🔀 1.9K · 📋 410 - 79% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/facebookresearch/sam3
 	```
-- [PyPi](https://pypi.org/project/sam3) (📥 81K / month):
+- [PyPi](https://pypi.org/project/sam3) (📥 76K / month):
 	```
 	pip install sam3
 	```
@@ -2705,7 +2723,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/google-research/kubric
 	```
-- [PyPi](https://pypi.org/project/kubric-nightly) (📥 2.7K / month):
+- [PyPi](https://pypi.org/project/kubric-nightly) (📥 3K / month):
 	```
 	pip install kubric-nightly
 	```
@@ -2717,7 +2735,7 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/facebookresearch/SlowFast
 	```
-- [PyPi](https://pypi.org/project/pyslowfast) (📥 26 / month):
+- [PyPi](https://pypi.org/project/pyslowfast) (📥 24 / month):
 	```
 	pip install pyslowfast
 	```
@@ -2729,17 +2747,9 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/tensorflow/graphics
 	```
-- [PyPi](https://pypi.org/project/tensorflow-graphics) (📥 7.5K / month):
+- [PyPi](https://pypi.org/project/tensorflow-graphics) (📥 7K / month):
 	```
 	pip install tensorflow-graphics
-	```
-</details>
-<details><summary><b><a href="https://github.com/google-research/scenic">scenic</a></b> (🥉17 ·  ⭐ 3.9K) - Scenic: A Jax Library for Computer Vision Research and Beyond. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://jax.readthedocs.io/en/latest/_static/favicon.png" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/google-research/scenic) (👨‍💻 100 · 🔀 480 · 📋 290 - 59% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/google-research/scenic
 	```
 </details>
 <details><summary><b><a href="https://github.com/jasmcaus/caer">Caer</a></b> (🥉17 ·  ⭐ 820) - High-performance Vision library in Python. Scale your research, not boilerplate. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -2749,9 +2759,17 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 	```
 	git clone https://github.com/jasmcaus/caer
 	```
-- [PyPi](https://pypi.org/project/caer) (📥 1.4K / month):
+- [PyPi](https://pypi.org/project/caer) (📥 1.5K / month):
 	```
 	pip install caer
+	```
+</details>
+<details><summary><b><a href="https://github.com/google-research/scenic">scenic</a></b> (🥉16 ·  ⭐ 3.9K) - Scenic: A Jax Library for Computer Vision Research and Beyond. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://jax.readthedocs.io/en/latest/_static/favicon.png" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/google-research/scenic) (👨‍💻 100 · 🔀 480 · 📋 290 - 59% open · ⏱️ 23.12.2026):
+
+	```
+	git clone https://github.com/google-research/scenic
 	```
 </details>
 <details><summary>Show 9 hidden projects...</summary>
@@ -2774,14 +2792,14 @@ _Libraries for image & video processing, manipulation, and augmentation as well 
 
 _Libraries for optical character recognition (OCR) and text extraction from images or videos._
 
-<details><summary><b><a href="https://github.com/docling-project/docling">docling</a></b> (🥇44 ·  ⭐ 72K) - Get your documents ready for gen AI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/docling-project/docling">docling</a></b> (🥇44 ·  ⭐ 73K) - Get your documents ready for gen AI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/docling-project/docling) (👨‍💻 500 · 🔀 5.7K · 📦 4.9K · 📋 2.7K - 34% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/docling-project/docling) (👨‍💻 520 · 🔀 5.9K · 📦 4.9K · 📋 2.8K - 35% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/docling-project/docling
 	```
-- [PyPi](https://pypi.org/project/docling) (📥 4.7M / month):
+- [PyPi](https://pypi.org/project/docling) (📥 4.9M / month):
 	```
 	pip install docling
 	```
@@ -2798,18 +2816,18 @@ _Libraries for optical character recognition (OCR) and text extraction from imag
 	pip install paddleocr
 	```
 </details>
-<details><summary><b><a href="https://github.com/ocrmypdf/OCRmyPDF">OCRmyPDF</a></b> (🥈41 ·  ⭐ 36K · 📈) - OCRmyPDF adds an OCR text layer to scanned PDF files, allowing.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
+<details><summary><b><a href="https://github.com/ocrmypdf/OCRmyPDF">OCRmyPDF</a></b> (🥈41 ·  ⭐ 36K) - OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/ocrmypdf/OCRmyPDF) (👨‍💻 150 · 🔀 2.5K · 📥 25K · 📦 1.7K · 📋 1.4K - 4% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ocrmypdf/OCRmyPDF) (👨‍💻 180 · 🔀 2.5K · 📥 25K · 📦 1.7K · 📋 1.4K - 4% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/ocrmypdf/OCRmyPDF
 	```
-- [PyPi](https://pypi.org/project/ocrmypdf) (📥 1.3M / month):
+- [PyPi](https://pypi.org/project/ocrmypdf) (📥 1.4M / month):
 	```
 	pip install ocrmypdf
 	```
-- [Conda](https://anaconda.org/conda-forge/ocrmypdf) (📥 180K · ⏱️ 24.12.2026):
+- [Conda](https://anaconda.org/conda-forge/ocrmypdf) (📥 180K · ⏱️ 30.12.2026):
 	```
 	conda install -c conda-forge ocrmypdf
 	```
@@ -2821,26 +2839,26 @@ _Libraries for optical character recognition (OCR) and text extraction from imag
 	```
 	git clone https://github.com/JaidedAI/EasyOCR
 	```
-- [PyPi](https://pypi.org/project/easyocr) (📥 2.1M / month):
+- [PyPi](https://pypi.org/project/easyocr) (📥 2M / month):
 	```
 	pip install easyocr
 	```
 </details>
 <details><summary><b><a href="https://github.com/mindee/doctr">doctr</a></b> (🥉34 ·  ⭐ 6.5K) - docTR (Document Text Recognition) - a seamless, high-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/mindee/doctr) (👨‍💻 110 · 🔀 700 · 📥 11M · 📦 1.3K · 📋 460 - 2% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/mindee/doctr) (👨‍💻 110 · 🔀 720 · 📥 11M · 📦 1.3K · 📋 460 - 3% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/mindee/doctr
 	```
-- [PyPi](https://pypi.org/project/python-doctr) (📥 250K / month):
+- [PyPi](https://pypi.org/project/python-doctr) (📥 240K / month):
 	```
 	pip install python-doctr
 	```
 </details>
 <details><summary><b><a href="https://github.com/sirfz/tesserocr">tesserocr</a></b> (🥉33 ·  ⭐ 2.2K) - A Python wrapper for the tesseract-ocr API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/sirfz/tesserocr) (👨‍💻 37 · 🔀 260 · 📥 4.1K · 📦 1.6K · 📋 290 - 14% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/sirfz/tesserocr) (👨‍💻 37 · 🔀 260 · 📥 4.1K · 📦 1.6K · 📋 290 - 15% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/sirfz/tesserocr
@@ -2861,7 +2879,7 @@ _Libraries for optical character recognition (OCR) and text extraction from imag
 	```
 	git clone https://github.com/datalab-to/surya
 	```
-- [PyPi](https://pypi.org/project/surya-ocr) (📥 120K / month):
+- [PyPi](https://pypi.org/project/surya-ocr) (📥 110K / month):
 	```
 	pip install surya-ocr
 	```
@@ -2873,7 +2891,7 @@ _Libraries for optical character recognition (OCR) and text extraction from imag
 	```
 	git clone https://github.com/Calamari-OCR/calamari
 	```
-- [PyPi](https://pypi.org/project/calamari_ocr) (📥 790 / month):
+- [PyPi](https://pypi.org/project/calamari_ocr) (📥 940 / month):
 	```
 	pip install calamari_ocr
 	```
@@ -2893,12 +2911,12 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 
 <details><summary><b><a href="https://github.com/Project-MONAI/MONAI">MONAI</a></b> (🥇39 ·  ⭐ 8.9K) - AI Toolkit for Healthcare Imaging. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Project-MONAI/MONAI) (👨‍💻 340 · 🔀 1.8K · 📦 4.9K · 📋 3.4K - 10% open · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/Project-MONAI/MONAI) (👨‍💻 340 · 🔀 1.8K · 📦 4.9K · 📋 3.4K - 11% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/Project-MONAI/MONAI
 	```
-- [PyPi](https://pypi.org/project/monai) (📥 370K / month):
+- [PyPi](https://pypi.org/project/monai) (📥 360K / month):
 	```
 	pip install monai
 	```
@@ -2909,7 +2927,7 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 </details>
 <details><summary><b><a href="https://github.com/nilearn/nilearn">Nilearn</a></b> (🥇38 ·  ⭐ 1.5K) - Machine learning for NeuroImaging in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/nilearn/nilearn) (👨‍💻 300 · 🔀 680 · 📥 840 · 📦 4.7K · 📋 2.7K - 7% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/nilearn/nilearn) (👨‍💻 300 · 🔀 690 · 📥 850 · 📦 4.7K · 📋 2.7K - 7% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/nilearn/nilearn
@@ -2925,12 +2943,12 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 </details>
 <details><summary><b><a href="https://github.com/mne-tools/mne-python">MNE</a></b> (🥈35 ·  ⭐ 3.7K) - MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/mne-tools/mne-python) (👨‍💻 500 · 🔀 1.7K · 📋 5.3K - 9% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/mne-tools/mne-python) (👨‍💻 500 · 🔀 1.7K · 📋 5.3K - 9% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/mne-tools/mne-python
 	```
-- [PyPi](https://pypi.org/project/mne) (📥 760K / month):
+- [PyPi](https://pypi.org/project/mne) (📥 770K / month):
 	```
 	pip install mne
 	```
@@ -2946,7 +2964,7 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 	```
 	git clone https://github.com/nipy/nipype
 	```
-- [PyPi](https://pypi.org/project/nipype) (📥 110K / month):
+- [PyPi](https://pypi.org/project/nipype) (📥 120K / month):
 	```
 	pip install nipype
 	```
@@ -2957,12 +2975,12 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 </details>
 <details><summary><b><a href="https://github.com/nipy/nibabel">NiBabel</a></b> (🥈34 ·  ⭐ 810) - Python package to access a cacophony of neuro-imaging file formats. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/nipy/nibabel) (👨‍💻 130 · 🔀 340 · 📦 32K · 📋 560 - 20% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/nipy/nibabel) (👨‍💻 130 · 🔀 350 · 📦 32K · 📋 560 - 20% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/nipy/nibabel
 	```
-- [PyPi](https://pypi.org/project/nibabel) (📥 2.6M / month):
+- [PyPi](https://pypi.org/project/nibabel) (📥 2.4M / month):
 	```
 	pip install nibabel
 	```
@@ -2978,19 +2996,19 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 	```
 	git clone https://github.com/hail-is/hail
 	```
-- [PyPi](https://pypi.org/project/hail) (📥 19K / month):
+- [PyPi](https://pypi.org/project/hail) (📥 17K / month):
 	```
 	pip install hail
 	```
 </details>
-<details><summary><b><a href="https://github.com/dipy/dipy">DIPY</a></b> (🥈33 ·  ⭐ 860) - DIPY is the paragon 3D/4D+ medical imaging library in Python... <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/dipy/dipy">DIPY</a></b> (🥈33 ·  ⭐ 870) - DIPY is the paragon 3D/4D+ medical imaging library in Python... <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/dipy/dipy) (👨‍💻 220 · 🔀 520 · 📦 1.7K · 📋 1.1K - 9% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/dipy/dipy) (👨‍💻 220 · 🔀 530 · 📦 1.7K · 📋 1.1K - 9% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/dipy/dipy
 	```
-- [PyPi](https://pypi.org/project/dipy) (📥 150K / month):
+- [PyPi](https://pypi.org/project/dipy) (📥 160K / month):
 	```
 	pip install dipy
 	```
@@ -3001,12 +3019,12 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 </details>
 <details><summary><b><a href="https://github.com/CamDavidsonPilon/lifelines">Lifelines</a></b> (🥉32 ·  ⭐ 2.6K · 💤) - Survival analysis in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/CamDavidsonPilon/lifelines) (👨‍💻 120 · 🔀 600 · 📦 4.7K · 📋 1K - 28% open · ⏱️ 07.03.2026):
+- [GitHub](https://github.com/CamDavidsonPilon/lifelines) (👨‍💻 120 · 🔀 610 · 📦 4.7K · 📋 1K - 28% open · ⏱️ 07.03.2026):
 
 	```
 	git clone https://github.com/CamDavidsonPilon/lifelines
 	```
-- [PyPi](https://pypi.org/project/lifelines) (📥 2.5M / month):
+- [PyPi](https://pypi.org/project/lifelines) (📥 2.4M / month):
 	```
 	pip install lifelines
 	```
@@ -3017,7 +3035,7 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 </details>
 <details><summary><b><a href="https://github.com/SimpleITK/SimpleITK">SimpleITK</a></b> (🥉32 ·  ⭐ 1.1K) - SimpleITK: a layer built on top of the Insight Toolkit (ITK),.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/SimpleITK/SimpleITK) (👨‍💻 63 · 🔀 230 · 📥 63K · 📋 740 - 9% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/SimpleITK/SimpleITK) (👨‍💻 63 · 🔀 240 · 📥 63K · 📋 740 - 9% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/SimpleITK/SimpleITK
@@ -3031,14 +3049,14 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 	conda install -c conda-forge simpleitk
 	```
 </details>
-<details><summary><b><a href="https://github.com/TorchIO-project/torchio">torchio</a></b> (🥉28 ·  ⭐ 2.5K · 📉) - Medical imaging processing for AI applications. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/TorchIO-project/torchio">torchio</a></b> (🥉28 ·  ⭐ 2.5K) - Medical imaging processing for AI applications. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/TorchIO-project/torchio) (👨‍💻 63 · 🔀 300 · 📦 1.2K · 📋 520 - 7% open · ⏱️ 16.10.2026):
+- [GitHub](https://github.com/TorchIO-project/torchio) (👨‍💻 63 · 🔀 310 · 📦 1.2K · 📋 520 - 7% open · ⏱️ 16.10.2026):
 
 	```
 	git clone https://github.com/TorchIO-project/torchio
 	```
-- [PyPi](https://pypi.org/project/torchio) (📥 55K / month):
+- [PyPi](https://pypi.org/project/torchio) (📥 51K / month):
 	```
 	pip install torchio
 	```
@@ -3066,28 +3084,12 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 	```
 	git clone https://github.com/Project-MONAI/MONAILabel
 	```
-- [PyPi](https://pypi.org/project/monailabel-weekly) (📥 510 / month):
+- [PyPi](https://pypi.org/project/monailabel-weekly) (📥 690 / month):
 	```
 	pip install monailabel-weekly
 	```
 </details>
-<details><summary><b><a href="https://github.com/projectglow/glow">Glow</a></b> (🥉19 ·  ⭐ 310) - An open-source toolkit for large-scale genomic analysis. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/projectglow/glow) (👨‍💻 29 · 🔀 110 · 📥 400 · 📋 170 - 20% open · ⏱️ 02.12.2026):
-
-	```
-	git clone https://github.com/projectglow/glow
-	```
-- [PyPi](https://pypi.org/project/glow.py) (📥 4.6K / month):
-	```
-	pip install glow.py
-	```
-- [Conda](https://anaconda.org/conda-forge/glow) (📥 10K · ⏱️ 22.04.2025):
-	```
-	conda install -c conda-forge glow
-	```
-</details>
-<details><summary><b><a href="https://github.com/brainiak/brainiak">Brainiak</a></b> (🥉18 ·  ⭐ 370) - Brain Imaging Analysis Kit. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/brainiak/brainiak">Brainiak</a></b> (🥉19 ·  ⭐ 370) - Brain Imaging Analysis Kit. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/brainiak/brainiak) (👨‍💻 37 · 🔀 140 · 📋 220 - 35% open · ⏱️ 05.11.2026):
 
@@ -3101,6 +3103,22 @@ _Libraries for processing and analyzing medical data such as MRIs, EEGs, genomic
 - [Docker Hub](https://hub.docker.com/r/brainiak/brainiak) (📥 3K · ⭐ 1 · ⏱️ 07.01.2025):
 	```
 	docker pull brainiak/brainiak
+	```
+</details>
+<details><summary><b><a href="https://github.com/projectglow/glow">Glow</a></b> (🥉19 ·  ⭐ 310) - An open-source toolkit for large-scale genomic analysis. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/projectglow/glow) (👨‍💻 29 · 🔀 110 · 📥 400 · 📋 170 - 20% open · ⏱️ 02.12.2026):
+
+	```
+	git clone https://github.com/projectglow/glow
+	```
+- [PyPi](https://pypi.org/project/glow.py) (📥 4.2K / month):
+	```
+	pip install glow.py
+	```
+- [Conda](https://anaconda.org/conda-forge/glow) (📥 10K · ⏱️ 22.04.2025):
+	```
+	conda install -c conda-forge glow
 	```
 </details>
 <details><summary>Show 3 hidden projects...</summary>
@@ -3119,7 +3137,7 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 
 <details><summary><b><a href="https://github.com/networkx/networkx">networkx</a></b> (🥇45 ·  ⭐ 17K) - Network Analysis in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/networkx/networkx) (👨‍💻 880 · 🔀 3.7K · 📥 130 · 📦 480K · 📋 3.5K - 3% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/networkx/networkx) (👨‍💻 880 · 🔀 3.7K · 📥 130 · 📦 480K · 📋 3.5K - 3% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/networkx/networkx
@@ -3128,7 +3146,7 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 	```
 	pip install networkx
 	```
-- [Conda](https://anaconda.org/conda-forge/networkx) (📥 44M · ⏱️ 22.09.2026):
+- [Conda](https://anaconda.org/conda-forge/networkx) (📥 45M · ⏱️ 22.09.2026):
 	```
 	conda install -c conda-forge networkx
 	```
@@ -3151,12 +3169,12 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 </details>
 <details><summary><b><a href="https://github.com/igraph/python-igraph">igraph</a></b> (🥈34 ·  ⭐ 1.5K) - Python interface for igraph. <code><a href="http://bit.ly/2KucAZR">❗️GPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/igraph/python-igraph) (👨‍💻 83 · 🔀 270 · 📥 14K · 📦 5K · 📋 590 - 9% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/igraph/python-igraph) (👨‍💻 83 · 🔀 280 · 📥 14K · 📦 5.1K · 📋 590 - 9% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/igraph/python-igraph
 	```
-- [PyPi](https://pypi.org/project/python-igraph) (📥 690K / month):
+- [PyPi](https://pypi.org/project/python-igraph) (📥 760K / month):
 	```
 	pip install python-igraph
 	```
@@ -3167,36 +3185,36 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 </details>
 <details><summary><b><a href="https://github.com/pykeen/pykeen">PyKEEN</a></b> (🥈31 ·  ⭐ 2.1K) - A Python library for learning and evaluating knowledge graph embeddings. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pykeen/pykeen) (👨‍💻 51 · 🔀 240 · 📥 350 · 📦 380 · 📋 600 - 16% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/pykeen/pykeen) (👨‍💻 51 · 🔀 240 · 📥 350 · 📦 380 · 📋 600 - 17% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/pykeen/pykeen
 	```
-- [PyPi](https://pypi.org/project/pykeen) (📥 30K / month):
+- [PyPi](https://pypi.org/project/pykeen) (📥 39K / month):
 	```
 	pip install pykeen
 	```
 </details>
 <details><summary><b><a href="https://github.com/graphistry/pygraphistry">pygraphistry</a></b> (🥈30 ·  ⭐ 2.6K) - PyGraphistry is a Python library to quickly load, shape,.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/graphistry/pygraphistry) (👨‍💻 58 · 🔀 310 · 📥 19 · 📋 1.2K - 38% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/graphistry/pygraphistry) (👨‍💻 130 · 🔀 380 · 📥 19 · 📋 1.4K - 41% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/graphistry/pygraphistry
 	```
-- [PyPi](https://pypi.org/project/graphistry) (📥 10K / month):
+- [PyPi](https://pypi.org/project/graphistry) (📥 11K / month):
 	```
 	pip install graphistry
 	```
 </details>
 <details><summary><b><a href="https://github.com/Accenture/AmpliGraph">AmpliGraph</a></b> (🥈27 ·  ⭐ 2.2K) - Python library for Representation Learning on Knowledge.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Accenture/AmpliGraph) (👨‍💻 21 · 🔀 250 · 📦 70 · 📋 230 - 12% open · ⏱️ 06.07.2026):
+- [GitHub](https://github.com/Accenture/AmpliGraph) (👨‍💻 21 · 🔀 260 · 📦 70 · 📋 230 - 12% open · ⏱️ 06.07.2026):
 
 	```
 	git clone https://github.com/Accenture/AmpliGraph
 	```
-- [PyPi](https://pypi.org/project/ampligraph) (📥 440 / month):
+- [PyPi](https://pypi.org/project/ampligraph) (📥 600 / month):
 	```
 	pip install ampligraph
 	```
@@ -3208,7 +3226,7 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 	```
 	git clone https://github.com/benedekrozemberczki/pytorch_geometric_temporal
 	```
-- [PyPi](https://pypi.org/project/torch-geometric-temporal) (📥 1.6K / month):
+- [PyPi](https://pypi.org/project/torch-geometric-temporal) (📥 1.4K / month):
 	```
 	pip install torch-geometric-temporal
 	```
@@ -3220,7 +3238,7 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 	```
 	git clone https://github.com/rusty1s/pytorch_cluster
 	```
-- [PyPi](https://pypi.org/project/torch-cluster) (📥 14K / month):
+- [PyPi](https://pypi.org/project/torch-cluster) (📥 17K / month):
 	```
 	pip install torch-cluster
 	```
@@ -3229,14 +3247,14 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 	conda install -c conda-forge pytorch_cluster
 	```
 </details>
-<details><summary><b><a href="https://github.com/awslabs/graphstorm">graphstorm</a></b> (🥉21 ·  ⭐ 460) - Enterprise graph machine learning framework for billion-scale.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/awslabs/graphstorm">graphstorm</a></b> (🥉22 ·  ⭐ 460) - Enterprise graph machine learning framework for billion-scale.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/awslabs/graphstorm) (👨‍💻 26 · 🔀 76 · 📥 37 · 📦 4 · 📋 330 - 17% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/awslabs/graphstorm) (👨‍💻 26 · 🔀 77 · 📥 39 · 📦 4 · 📋 330 - 17% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/awslabs/graphstorm
 	```
-- [PyPi](https://pypi.org/project/graphstorm) (📥 180 / month):
+- [PyPi](https://pypi.org/project/graphstorm) (📥 190 / month):
 	```
 	pip install graphstorm
 	```
@@ -3248,11 +3266,11 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 	```
 	git clone https://github.com/deepgraph/deepgraph
 	```
-- [PyPi](https://pypi.org/project/deepgraph) (📥 680 / month):
+- [PyPi](https://pypi.org/project/deepgraph) (📥 670 / month):
 	```
 	pip install deepgraph
 	```
-- [Conda](https://anaconda.org/conda-forge/deepgraph) (📥 580K · ⏱️ 11.10.2026):
+- [Conda](https://anaconda.org/conda-forge/deepgraph) (📥 590K · ⏱️ 11.10.2026):
 	```
 	conda install -c conda-forge deepgraph
 	```
@@ -3283,8 +3301,8 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 - <b><a href="https://github.com/snap-stanford/ogb">ogb</a></b> (🥈29 ·  ⭐ 2.1K · 💀) - Benchmark datasets, data loaders, and evaluators for graph machine learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/PaddlePaddle/PGL">Paddle Graph Learning</a></b> (🥉26 ·  ⭐ 1.6K · 💀) - Paddle Graph Learning (PGL) is an efficient and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1M" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/eliorc/node2vec">Node2Vec</a></b> (🥉24 ·  ⭐ 1.3K · 💀) - Implementation of the node2vec algorithm. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/pygod-team/pygod">pygod</a></b> (🥉21 ·  ⭐ 1.5K · 💀) - A Python Library for Graph Outlier Detection (Anomaly Detection). <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code>
 - <b><a href="https://github.com/divelab/DIG">DIG</a></b> (🥉20 ·  ⭐ 2K · 💀) - A library for graph deep learning research. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
+- <b><a href="https://github.com/pygod-team/pygod">pygod</a></b> (🥉20 ·  ⭐ 1.5K · 💀) - A Python Library for Graph Outlier Detection (Anomaly Detection). <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code>
 - <b><a href="https://github.com/THUMNLab/AutoGL">AutoGL</a></b> (🥉16 ·  ⭐ 1.1K · 💀) - An autoML framework & toolkit for machine learning on graphs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/thunlp/OpenKE">OpenKE</a></b> (🥉13 ·  ⭐ 4.1K · 💀) - An Open-Source Package for Knowledge Embedding (KE). <code>❗Unlicensed</code>
 </details>
@@ -3296,9 +3314,9 @@ _Libraries for graph processing, clustering, embedding, and machine learning tas
 
 _Libraries for audio analysis, manipulation, transformation, and extraction, as well as speech recognition and music generation tasks._
 
-<details><summary><b><a href="https://github.com/librosa/librosa">librosa</a></b> (🥇43 ·  ⭐ 10K) - Python library for audio and music analysis. <code><a href="http://bit.ly/3hkKRql">ISC</a></code></summary>
+<details><summary><b><a href="https://github.com/librosa/librosa">librosa</a></b> (🥇43 ·  ⭐ 11K) - Python library for audio and music analysis. <code><a href="http://bit.ly/3hkKRql">ISC</a></code></summary>
 
-- [GitHub](https://github.com/librosa/librosa) (👨‍💻 160 · 🔀 1.3K · 📥 900 · 📦 90K · 📋 1.3K - 2% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/librosa/librosa) (👨‍💻 160 · 🔀 1.4K · 📥 980 · 📦 91K · 📋 1.3K - 2% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/librosa/librosa
@@ -3314,12 +3332,12 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 </details>
 <details><summary><b><a href="https://github.com/espnet/espnet">espnet</a></b> (🥇40 ·  ⭐ 10K) - End-to-End Speech Processing Toolkit. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/espnet/espnet) (👨‍💻 620 · 🔀 2.3K · 📥 88 · 📦 520 · 📋 2.6K - 1% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/espnet/espnet) (👨‍💻 640 · 🔀 2.4K · 📥 89 · 📦 520 · 📋 2.6K - 1% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/espnet/espnet
 	```
-- [PyPi](https://pypi.org/project/espnet) (📥 62K / month):
+- [PyPi](https://pypi.org/project/espnet) (📥 61K / month):
 	```
 	pip install espnet
 	```
@@ -3343,18 +3361,18 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	```
 	git clone https://github.com/jiaaro/pydub
 	```
-- [PyPi](https://pypi.org/project/pydub) (📥 18M / month):
+- [PyPi](https://pypi.org/project/pydub) (📥 17M / month):
 	```
 	pip install pydub
 	```
-- [Conda](https://anaconda.org/conda-forge/pydub) (📥 430K · ⏱️ 22.04.2025):
+- [Conda](https://anaconda.org/conda-forge/pydub) (📥 440K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge pydub
 	```
 </details>
 <details><summary><b><a href="https://github.com/idiap/coqui-ai-TTS">Coqui TTS</a></b> (🥈35 ·  ⭐ 2.4K) - - a deep learning toolkit for Text-to-Speech, battle-tested.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/idiap/coqui-ai-TTS) (👨‍💻 220 · 🔀 320 · 📥 14K · 📦 1K · 📋 180 - 7% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/idiap/coqui-ai-TTS) (👨‍💻 220 · 🔀 320 · 📥 15K · 📦 1K · 📋 180 - 7% open · ⏱️ 19.12.2026):
 
 	```
 	git clone https://github.com/idiap/coqui-ai-TTS
@@ -3370,28 +3388,28 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 </details>
 <details><summary><b><a href="https://github.com/Uberi/speech_recognition">SpeechRecognition</a></b> (🥈34 ·  ⭐ 9K) - Speech recognition module for Python, supporting several.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/Uberi/speech_recognition) (👨‍💻 67 · 🔀 2.4K · 📦 24 · 📋 640 - 42% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/Uberi/speech_recognition) (👨‍💻 67 · 🔀 2.4K · 📦 24 · 📋 640 - 42% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/Uberi/speech_recognition
 	```
-- [PyPi](https://pypi.org/project/SpeechRecognition) (📥 5.7M / month):
+- [PyPi](https://pypi.org/project/SpeechRecognition) (📥 5.4M / month):
 	```
 	pip install SpeechRecognition
 	```
-- [Conda](https://anaconda.org/conda-forge/speechrecognition) (📥 640K · ⏱️ 29.11.2026):
+- [Conda](https://anaconda.org/conda-forge/speechrecognition) (📥 640K · ⏱️ 25.12.2026):
 	```
 	conda install -c conda-forge speechrecognition
 	```
 </details>
 <details><summary><b><a href="https://github.com/meta-pytorch/torchcodec">torchcodec</a></b> (🥈34 ·  ⭐ 1.2K) - Media decoding and encoding for PyTorch: videos, images, and.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/meta-pytorch/torchcodec) (👨‍💻 48 · 🔀 140 · 📦 2.6K · 📋 370 - 8% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/meta-pytorch/torchcodec) (👨‍💻 49 · 🔀 150 · 📦 2.7K · 📋 370 - 9% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/meta-pytorch/torchcodec
 	```
-- [PyPi](https://pypi.org/project/torchcodec) (📥 4.6M / month):
+- [PyPi](https://pypi.org/project/torchcodec) (📥 4.4M / month):
 	```
 	pip install torchcodec
 	```
@@ -3403,7 +3421,7 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	```
 	git clone https://github.com/deezer/spleeter
 	```
-- [PyPi](https://pypi.org/project/spleeter) (📥 9K / month):
+- [PyPi](https://pypi.org/project/spleeter) (📥 7.4K / month):
 	```
 	pip install spleeter
 	```
@@ -3414,31 +3432,31 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 </details>
 <details><summary><b><a href="https://github.com/Picovoice/porcupine">Porcupine</a></b> (🥈30 ·  ⭐ 5K) - On-device wake word detection powered by deep learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Picovoice/porcupine) (👨‍💻 45 · 🔀 570 · 📦 58 · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/Picovoice/porcupine) (👨‍💻 45 · 🔀 580 · 📦 58 · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/Picovoice/Porcupine
 	```
-- [PyPi](https://pypi.org/project/pvporcupine) (📥 320K / month):
+- [PyPi](https://pypi.org/project/pvporcupine) (📥 330K / month):
 	```
 	pip install pvporcupine
 	```
 </details>
 <details><summary><b><a href="https://github.com/pytorch/audio">torchaudio</a></b> (🥈30 ·  ⭐ 3K) - Data manipulation and transformation for audio signal.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pytorch/audio) (👨‍💻 250 · 🔀 790 · 📋 1K - 24% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/pytorch/audio) (👨‍💻 250 · 🔀 790 · 📋 1K - 25% open · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/pytorch/audio
 	```
-- [PyPi](https://pypi.org/project/torchaudio) (📥 6M / month):
+- [PyPi](https://pypi.org/project/torchaudio) (📥 5.9M / month):
 	```
 	pip install torchaudio
 	```
 </details>
 <details><summary><b><a href="https://github.com/iver56/audiomentations">audiomentations</a></b> (🥈30 ·  ⭐ 2.3K) - A Python library for audio data augmentation. Useful for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/iver56/audiomentations) (👨‍💻 34 · 🔀 230 · 📦 950 · 📋 210 - 24% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/iver56/audiomentations) (👨‍💻 34 · 🔀 240 · 📦 950 · 📋 210 - 24% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/iver56/audiomentations
@@ -3448,9 +3466,9 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	pip install audiomentations
 	```
 </details>
-<details><summary><b><a href="https://github.com/tinytag/tinytag">tinytag</a></b> (🥈30 ·  ⭐ 840) - Python library for reading audio file metadata. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/tinytag/tinytag">tinytag</a></b> (🥈30 ·  ⭐ 850) - Python library for reading audio file metadata. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/tinytag/tinytag) (👨‍💻 28 · 🔀 100 · 📦 2.5K · 📋 130 - 2% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/tinytag/tinytag) (👨‍💻 28 · 🔀 110 · 📦 2.6K · 📋 130 - 3% open · ⏱️ 19.12.2026):
 
 	```
 	git clone https://github.com/devsnd/tinytag
@@ -3462,14 +3480,26 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 </details>
 <details><summary><b><a href="https://github.com/SWivid/F5-TTS">F5-TTS</a></b> (🥉29 ·  ⭐ 16K) - Official code for F5-TTS: A Fairytaler that Fakes Fluent and Faithful.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/SWivid/F5-TTS) (👨‍💻 68 · 🔀 2.2K · 📋 900 - 5% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/SWivid/F5-TTS) (👨‍💻 69 · 🔀 2.2K · 📋 900 - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/SWivid/F5-TTS
 	```
-- [PyPi](https://pypi.org/project/f5-tts) (📥 140K / month):
+- [PyPi](https://pypi.org/project/f5-tts) (📥 150K / month):
 	```
 	pip install f5-tts
+	```
+</details>
+<details><summary><b><a href="https://github.com/KinWaiCheuk/nnAudio">nnAudio</a></b> (🥉28 ·  ⭐ 1.1K) - Audio processing by using pytorch 1D convolution network. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/KinWaiCheuk/nnAudio) (👨‍💻 25 · 🔀 110 · 📦 510 · 📋 73 - 35% open · ⏱️ 26.12.2026):
+
+	```
+	git clone https://github.com/KinWaiCheuk/nnAudio
+	```
+- [PyPi](https://pypi.org/project/nnAudio) (📥 180K / month):
+	```
+	pip install nnAudio
 	```
 </details>
 <details><summary><b><a href="https://github.com/magenta/magenta">Magenta</a></b> (🥉27 ·  ⭐ 20K · 💤) - Magenta: Music and Art Generation with Machine Intelligence. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
@@ -3491,7 +3521,7 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	```
 	git clone https://github.com/aubio/aubio
 	```
-- [PyPi](https://pypi.org/project/aubio) (📥 31K / month):
+- [PyPi](https://pypi.org/project/aubio) (📥 30K / month):
 	```
 	pip install aubio
 	```
@@ -3500,21 +3530,9 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	conda install -c conda-forge aubio
 	```
 </details>
-<details><summary><b><a href="https://github.com/KinWaiCheuk/nnAudio">nnAudio</a></b> (🥉27 ·  ⭐ 1.1K) - Audio processing by using pytorch 1D convolution network. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/KinWaiCheuk/nnAudio) (👨‍💻 23 · 🔀 110 · 📦 510 · 📋 72 - 34% open · ⏱️ 20.12.2026):
-
-	```
-	git clone https://github.com/KinWaiCheuk/nnAudio
-	```
-- [PyPi](https://pypi.org/project/nnAudio) (📥 170K / month):
-	```
-	pip install nnAudio
-	```
-</details>
 <details><summary><b><a href="https://github.com/Anjok07/ultimatevocalremovergui">ultimatevocalremovergui</a></b> (🥉26 ·  ⭐ 28K) - GUI for a Vocal Remover that uses Deep Neural Networks. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/Anjok07/ultimatevocalremovergui) (👨‍💻 8 · 🔀 2.2K · 📥 7.2M · 📋 2.1K - 77% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/Anjok07/ultimatevocalremovergui) (👨‍💻 8 · 🔀 2.2K · 📥 7.3M · 📋 2.1K - 77% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/Anjok07/ultimatevocalremovergui
@@ -3522,23 +3540,23 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 </details>
 <details><summary><b><a href="https://github.com/bastibe/python-soundfile">python-soundfile</a></b> (🥉26 ·  ⭐ 880) - SoundFile is an audio library based on libsndfile, CFFI, and.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/bastibe/python-soundfile) (👨‍💻 47 · 🔀 140 · 📥 65K · 📋 280 - 44% open · ⏱️ 24.10.2026):
+- [GitHub](https://github.com/bastibe/python-soundfile) (👨‍💻 47 · 🔀 140 · 📥 66K · 📋 280 - 45% open · ⏱️ 24.10.2026):
 
 	```
 	git clone https://github.com/bastibe/python-soundfile
 	```
-- [PyPi](https://pypi.org/project/soundfile) (📥 37M / month):
+- [PyPi](https://pypi.org/project/soundfile) (📥 38M / month):
 	```
 	pip install soundfile
 	```
-- [Conda](https://anaconda.org/anaconda/pysoundfile) (📥 34 · ⏱️ 18.12.2026):
+- [Conda](https://anaconda.org/anaconda/pysoundfile) (📥 53 · ⏱️ 18.12.2026):
 	```
 	conda install -c anaconda pysoundfile
 	```
 </details>
 <details><summary><b><a href="https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI">Retrieval-based-Voice-Conversion-WebUI</a></b> (🥉25 ·  ⭐ 40K) - Easily train a good VC model with voice data = 10.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) (🔀 4.9K · 📥 68K · 📋 2.1K - 28% open · ⏱️ 04.08.2026):
+- [GitHub](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) (👨‍💻 2 · 🔀 4.9K · 📥 69K · 📋 2.1K - 28% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI
@@ -3551,19 +3569,19 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	```
 	git clone https://github.com/tyiannak/pyAudioAnalysis
 	```
-- [PyPi](https://pypi.org/project/pyAudioAnalysis) (📥 5.9K / month):
+- [PyPi](https://pypi.org/project/pyAudioAnalysis) (📥 5.8K / month):
 	```
 	pip install pyAudioAnalysis
 	```
 </details>
 <details><summary><b><a href="https://github.com/magenta/ddsp">DDSP</a></b> (🥉25 ·  ⭐ 3.4K) - DDSP: Differentiable Digital Signal Processing. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/magenta/ddsp) (👨‍💻 39 · 🔀 380 · 📦 74 · 📋 180 - 29% open · ⏱️ 19.10.2026):
+- [GitHub](https://github.com/magenta/ddsp) (👨‍💻 39 · 🔀 380 · 📦 75 · 📋 180 - 29% open · ⏱️ 19.10.2026):
 
 	```
 	git clone https://github.com/magenta/ddsp
 	```
-- [PyPi](https://pypi.org/project/ddsp) (📥 2.5K / month):
+- [PyPi](https://pypi.org/project/ddsp) (📥 2.2K / month):
 	```
 	pip install ddsp
 	```
@@ -3574,7 +3592,7 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 </details>
 <details><summary><b><a href="https://github.com/rsxdalv/TTS-WebUI">tts-generation-webui</a></b> (🥉24 ·  ⭐ 3.3K) - A single Gradio + React WebUI with extensions for ACE-.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/rsxdalv/TTS-WebUI) (👨‍💻 17 · 🔀 330 · 📥 810 · 📦 11 · 📋 390 - 2% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/rsxdalv/TTS-WebUI) (👨‍💻 17 · 🔀 330 · 📥 1.1K · 📦 11 · 📋 390 - 2% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/rsxdalv/tts-generation-webui
@@ -3597,12 +3615,12 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 
 <details><summary><b><a href="https://github.com/visgl/deck.gl">pydeck</a></b> (🥇44 ·  ⭐ 15K) - WebGL2 powered visualization framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/visgl/deck.gl) (👨‍💻 360 · 🔀 2.3K · 📦 9.8K · 📋 3.6K - 11% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/visgl/deck.gl) (👨‍💻 360 · 🔀 2.3K · 📦 9.8K · 📋 3.6K - 12% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/visgl/deck.gl
 	```
-- [PyPi](https://pypi.org/project/pydeck) (📥 22M / month):
+- [PyPi](https://pypi.org/project/pydeck) (📥 21M / month):
 	```
 	pip install pydeck
 	```
@@ -3610,19 +3628,19 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	conda install -c conda-forge pydeck
 	```
-- [npm](https://www.npmjs.com/package/deck.gl) (📥 1.3M / month):
+- [npm](https://www.npmjs.com/package/deck.gl) (📥 1.2M / month):
 	```
 	npm install deck.gl
 	```
 </details>
-<details><summary><b><a href="https://github.com/shapely/shapely">Shapely</a></b> (🥇42 ·  ⭐ 4.6K) - Manipulation and analysis of geometric objects. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/shapely/shapely">Shapely</a></b> (🥇41 ·  ⭐ 4.6K · 📉) - Manipulation and analysis of geometric objects. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/shapely/shapely) (👨‍💻 180 · 🔀 650 · 📥 4.7K · 📦 130K · 📋 1.3K - 14% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/shapely/shapely) (👨‍💻 180 · 🔀 660 · 📥 4.7K · 📦 130K · 📋 1.3K - 14% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/shapely/shapely
 	```
-- [PyPi](https://pypi.org/project/shapely) (📥 81M / month):
+- [PyPi](https://pypi.org/project/shapely) (📥 82M / month):
 	```
 	pip install shapely
 	```
@@ -3633,23 +3651,23 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 </details>
 <details><summary><b><a href="https://github.com/python-visualization/folium">folium</a></b> (🥈40 ·  ⭐ 7.4K) - Python Data. Leaflet.js Maps. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/python-visualization/folium) (👨‍💻 250 · 🔀 2.3K · 📦 67K · 📋 1.2K - 3% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/python-visualization/folium) (👨‍💻 310 · 🔀 2.3K · 📦 67K · 📋 1.2K - 2% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/python-visualization/folium
 	```
-- [PyPi](https://pypi.org/project/folium) (📥 2.8M / month):
+- [PyPi](https://pypi.org/project/folium) (📥 2.7M / month):
 	```
 	pip install folium
 	```
-- [Conda](https://anaconda.org/conda-forge/folium) (📥 7.9M · ⏱️ 16.11.2026):
+- [Conda](https://anaconda.org/conda-forge/folium) (📥 8M · ⏱️ 16.11.2026):
 	```
 	conda install -c conda-forge folium
 	```
 </details>
-<details><summary><b><a href="https://github.com/geopandas/geopandas">GeoPandas</a></b> (🥈39 ·  ⭐ 5.3K) - Python tools for geographic data. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/geopandas/geopandas">GeoPandas</a></b> (🥈39 ·  ⭐ 5.4K) - Python tools for geographic data. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/geopandas/geopandas) (👨‍💻 280 · 🔀 1.1K · 📥 4K · 📦 65K · 📋 1.8K - 19% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/geopandas/geopandas) (👨‍💻 280 · 🔀 1.1K · 📥 4.1K · 📦 65K · 📋 1.8K - 19% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/geopandas/geopandas
@@ -3658,19 +3676,19 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	pip install geopandas
 	```
-- [Conda](https://anaconda.org/conda-forge/geopandas) (📥 9.1M · ⏱️ 02.12.2026):
+- [Conda](https://anaconda.org/conda-forge/geopandas) (📥 9.2M · ⏱️ 02.12.2026):
 	```
 	conda install -c conda-forge geopandas
 	```
 </details>
-<details><summary><b><a href="https://github.com/pyproj4/pyproj">pyproj</a></b> (🥈38 ·  ⭐ 1.2K) - Python interface to PROJ (cartographic projections and coordinate.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/pyproj4/pyproj">pyproj</a></b> (🥈38 ·  ⭐ 1.3K) - Python interface to PROJ (cartographic projections and coordinate.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pyproj4/pyproj) (👨‍💻 95 · 🔀 270 · 📦 52K · 📋 700 - 6% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/pyproj4/pyproj) (👨‍💻 95 · 🔀 280 · 📦 53K · 📋 700 - 6% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/pyproj4/pyproj
 	```
-- [PyPi](https://pypi.org/project/pyproj) (📥 27M / month):
+- [PyPi](https://pypi.org/project/pyproj) (📥 26M / month):
 	```
 	pip install pyproj
 	```
@@ -3681,7 +3699,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 </details>
 <details><summary><b><a href="https://github.com/rasterio/rasterio">Rasterio</a></b> (🥈37 ·  ⭐ 2.6K) - Rasterio reads and writes geospatial raster datasets. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/rasterio/rasterio) (👨‍💻 190 · 🔀 590 · 📥 1.3K · 📦 22K · 📋 2K - 6% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/rasterio/rasterio) (👨‍💻 190 · 🔀 590 · 📥 1.3K · 📦 22K · 📋 2K - 7% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/rasterio/rasterio
@@ -3690,19 +3708,19 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	pip install rasterio
 	```
-- [Conda](https://anaconda.org/conda-forge/rasterio) (📥 8.9M · ⏱️ 06.10.2026):
+- [Conda](https://anaconda.org/conda-forge/rasterio) (📥 9M · ⏱️ 06.10.2026):
 	```
 	conda install -c conda-forge rasterio
 	```
 </details>
-<details><summary><b><a href="https://github.com/Toblerity/Fiona">Fiona</a></b> (🥈35 ·  ⭐ 1.3K) - Fiona reads and writes geographic data files. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/Toblerity/Fiona">Fiona</a></b> (🥈36 ·  ⭐ 1.3K) - Fiona reads and writes geographic data files. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/Toblerity/Fiona) (👨‍💻 78 · 🔀 220 · 📦 28K · 📋 830 - 5% open · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/Toblerity/Fiona) (👨‍💻 79 · 🔀 220 · 📦 28K · 📋 830 - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/Toblerity/Fiona
 	```
-- [PyPi](https://pypi.org/project/fiona) (📥 3.5M / month):
+- [PyPi](https://pypi.org/project/fiona) (📥 3.4M / month):
 	```
 	pip install fiona
 	```
@@ -3711,30 +3729,30 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	conda install -c conda-forge fiona
 	```
 </details>
-<details><summary><b><a href="https://github.com/pytroll/satpy">Satpy</a></b> (🥈35 ·  ⭐ 1.2K) - Python package for earth-observing satellite data processing. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/pytroll/satpy">Satpy</a></b> (🥉35 ·  ⭐ 1.2K) - Python package for earth-observing satellite data processing. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/pytroll/satpy) (👨‍💻 220 · 🔀 350 · 📦 230 · 📋 1.3K - 33% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/pytroll/satpy) (👨‍💻 220 · 🔀 360 · 📦 230 · 📋 1.3K - 34% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/pytroll/satpy
 	```
-- [PyPi](https://pypi.org/project/satpy) (📥 90K / month):
+- [PyPi](https://pypi.org/project/satpy) (📥 110K / month):
 	```
 	pip install satpy
 	```
-- [Conda](https://anaconda.org/conda-forge/satpy) (📥 570K · ⏱️ 05.03.2026):
+- [Conda](https://anaconda.org/conda-forge/satpy) (📥 580K · ⏱️ 05.03.2026):
 	```
 	conda install -c conda-forge satpy
 	```
 </details>
 <details><summary><b><a href="https://github.com/Esri/arcgis-python-api">ArcGIS API</a></b> (🥉34 ·  ⭐ 2.3K) - Documentation and samples for ArcGIS API for Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Esri/arcgis-python-api) (👨‍💻 100 · 🔀 1.1K · 📥 19K · 📦 1.1K · 📋 990 - 6% open · ⏱️ 08.12.2026):
+- [GitHub](https://github.com/Esri/arcgis-python-api) (👨‍💻 100 · 🔀 1.1K · 📥 19K · 📦 1.1K · 📋 990 - 6% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/Esri/arcgis-python-api
 	```
-- [PyPi](https://pypi.org/project/arcgis) (📥 150K / month):
+- [PyPi](https://pypi.org/project/arcgis) (📥 140K / month):
 	```
 	pip install arcgis
 	```
@@ -3750,7 +3768,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	git clone https://github.com/jupyter-widgets/ipyleaflet
 	```
-- [PyPi](https://pypi.org/project/ipyleaflet) (📥 280K / month):
+- [PyPi](https://pypi.org/project/ipyleaflet) (📥 270K / month):
 	```
 	pip install ipyleaflet
 	```
@@ -3758,7 +3776,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	conda install -c conda-forge ipyleaflet
 	```
-- [npm](https://www.npmjs.com/package/jupyter-leaflet) (📥 6.5K / month):
+- [npm](https://www.npmjs.com/package/jupyter-leaflet) (📥 7.6K / month):
 	```
 	npm install jupyter-leaflet
 	```
@@ -3770,7 +3788,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	git clone https://github.com/pysal/pysal
 	```
-- [PyPi](https://pypi.org/project/pysal) (📥 32K / month):
+- [PyPi](https://pypi.org/project/pysal) (📥 31K / month):
 	```
 	pip install pysal
 	```
@@ -3781,12 +3799,12 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 </details>
 <details><summary><b><a href="https://github.com/jazzband/geojson">geojson</a></b> (🥉29 ·  ⭐ 1K) - Python bindings and utilities for GeoJSON. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/jazzband/geojson) (👨‍💻 61 · 🔀 140 · 📦 22K · 📋 100 - 19% open · ⏱️ 03.11.2026):
+- [GitHub](https://github.com/jazzband/geojson) (👨‍💻 61 · 🔀 140 · 📦 22K · 📋 110 - 19% open · ⏱️ 03.11.2026):
 
 	```
 	git clone https://github.com/jazzband/geojson
 	```
-- [PyPi](https://pypi.org/project/geojson) (📥 3.9M / month):
+- [PyPi](https://pypi.org/project/geojson) (📥 3.7M / month):
 	```
 	pip install geojson
 	```
@@ -3797,7 +3815,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 </details>
 <details><summary><b><a href="https://github.com/geopy/geopy">geopy</a></b> (🥉28 ·  ⭐ 4.9K) - Geocoding library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/geopy/geopy) (👨‍💻 140 · 🔀 660 · 📥 320 · 📋 300 - 12% open · ⏱️ 12.07.2026):
+- [GitHub](https://github.com/geopy/geopy) (👨‍💻 140 · 🔀 670 · 📥 320 · 📋 300 - 12% open · ⏱️ 12.07.2026):
 
 	```
 	git clone https://github.com/geopy/geopy
@@ -3818,7 +3836,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	git clone https://github.com/earthlab/earthpy
 	```
-- [PyPi](https://pypi.org/project/earthpy) (📥 8.5K / month):
+- [PyPi](https://pypi.org/project/earthpy) (📥 7.9K / month):
 	```
 	pip install earthpy
 	```
@@ -3827,14 +3845,14 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	conda install -c conda-forge earthpy
 	```
 </details>
-<details><summary><b><a href="https://github.com/holoviz/geoviews">GeoViews</a></b> (🥉26 ·  ⭐ 640) - Simple, concise geographical visualization in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/holoviz/geoviews">GeoViews</a></b> (🥉25 ·  ⭐ 640) - Simple, concise geographical visualization in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/holoviz/geoviews) (👨‍💻 36 · 🔀 86 · 📥 170 · 📦 5 · 📋 370 - 29% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/holoviz/geoviews) (👨‍💻 36 · 🔀 88 · 📥 170 · 📦 5 · 📋 370 - 29% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/holoviz/geoviews
 	```
-- [PyPi](https://pypi.org/project/geoviews) (📥 25K / month):
+- [PyPi](https://pypi.org/project/geoviews) (📥 24K / month):
 	```
 	pip install geoviews
 	```
@@ -3845,12 +3863,12 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 </details>
 <details><summary><b><a href="https://github.com/geospace-code/pymap3d">pymap3d</a></b> (🥉25 ·  ⭐ 450) - pure-Python (Numpy optional) 3D coordinate conversions for geospace ecef.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/geospace-code/pymap3d) (👨‍💻 19 · 🔀 93 · 📦 610 · 📋 60 - 10% open · ⏱️ 22.06.2026):
+- [GitHub](https://github.com/geospace-code/pymap3d) (👨‍💻 19 · 🔀 97 · 📦 610 · 📋 60 - 10% open · ⏱️ 22.06.2026):
 
 	```
 	git clone https://github.com/geospace-code/pymap3d
 	```
-- [PyPi](https://pypi.org/project/pymap3d) (📥 660K / month):
+- [PyPi](https://pypi.org/project/pymap3d) (📥 610K / month):
 	```
 	pip install pymap3d
 	```
@@ -3866,7 +3884,7 @@ _Libraries to load, process, analyze, and write geographic data as well as libra
 	```
 	git clone https://github.com/marceloprates/prettymaps
 	```
-- [PyPi](https://pypi.org/project/prettymaps) (📥 450 / month):
+- [PyPi](https://pypi.org/project/prettymaps) (📥 460 / month):
 	```
 	pip install prettymaps
 	```
@@ -3885,7 +3903,7 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 
 <details><summary><b><a href="https://github.com/nautechsystems/nautilus_trader">nautilus_trader</a></b> (🥇37 ·  ⭐ 33K) - Production-grade Rust-native trading engine with.. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/nautechsystems/nautilus_trader) (👨‍💻 260 · 🔀 4.5K · 📥 23K · 📋 2K - 6% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/nautechsystems/nautilus_trader) (👨‍💻 260 · 🔀 4.6K · 📥 23K · 📋 2.1K - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/nautechsystems/nautilus_trader
@@ -3901,12 +3919,12 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 </details>
 <details><summary><b><a href="https://github.com/ranaroussi/yfinance">yfinance</a></b> (🥇36 ·  ⭐ 26K) - Download market data from Yahoo! Finances API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/ranaroussi/yfinance) (👨‍💻 210 · 🔀 3.5K · 📋 1.7K - 2% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/ranaroussi/yfinance) (👨‍💻 210 · 🔀 3.6K · 📋 1.8K - 2% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/ranaroussi/yfinance
 	```
-- [PyPi](https://pypi.org/project/yfinance) (📥 16M / month):
+- [PyPi](https://pypi.org/project/yfinance) (📥 17M / month):
 	```
 	pip install yfinance
 	```
@@ -3915,42 +3933,14 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	conda install -c ranaroussi yfinance
 	```
 </details>
-<details><summary><b><a href="https://github.com/QuantConnect/Lean">Lean</a></b> (🥇35 ·  ⭐ 23K) - Lean Algorithmic Trading Engine by QuantConnect (Python, C#). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/bashtage/arch">arch</a></b> (🥇36 ·  ⭐ 1.8K) - ARCH models in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/QuantConnect/Lean) (👨‍💻 250 · 🔀 5.5K · 📦 24 · 📋 4K - 9% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/QuantConnect/Lean
-	```
-- [PyPi](https://pypi.org/project/lean) (📥 31K / month):
-	```
-	pip install lean
-	```
-</details>
-<details><summary><b><a href="https://github.com/pmorissette/bt">bt</a></b> (🥇35 ·  ⭐ 3.1K) - bt - flexible backtesting for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/pmorissette/bt) (👨‍💻 63 · 🔀 520 · 📦 1.8K · 📋 360 - 3% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/pmorissette/bt
-	```
-- [PyPi](https://pypi.org/project/bt) (📥 58K / month):
-	```
-	pip install bt
-	```
-- [Conda](https://anaconda.org/conda-forge/bt) (📥 190K · ⏱️ 10.10.2026):
-	```
-	conda install -c conda-forge bt
-	```
-</details>
-<details><summary><b><a href="https://github.com/bashtage/arch">arch</a></b> (🥇35 ·  ⭐ 1.7K) - ARCH models in Python. <code>❗Unlicensed</code></summary>
-
-- [GitHub](https://github.com/bashtage/arch) (👨‍💻 65 · 🔀 350 · 📦 4.1K · 📋 240 - 11% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/bashtage/arch) (👨‍💻 84 · 🔀 370 · 📦 4.2K · 📋 240 - 8% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/bashtage/arch
 	```
-- [PyPi](https://pypi.org/project/arch) (📥 1.2M / month):
+- [PyPi](https://pypi.org/project/arch) (📥 1.3M / month):
 	```
 	pip install arch
 	```
@@ -3959,14 +3949,42 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	conda install -c conda-forge arch-py
 	```
 </details>
+<details><summary><b><a href="https://github.com/QuantConnect/Lean">Lean</a></b> (🥈35 ·  ⭐ 23K) - Lean Algorithmic Trading Engine by QuantConnect (Python, C#). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/QuantConnect/Lean) (👨‍💻 250 · 🔀 5.5K · 📦 24 · 📋 4K - 9% open · ⏱️ 30.12.2026):
+
+	```
+	git clone https://github.com/QuantConnect/Lean
+	```
+- [PyPi](https://pypi.org/project/lean) (📥 47K / month):
+	```
+	pip install lean
+	```
+</details>
+<details><summary><b><a href="https://github.com/pmorissette/bt">bt</a></b> (🥈35 ·  ⭐ 3.1K) - bt - flexible backtesting for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/pmorissette/bt) (👨‍💻 75 · 🔀 530 · 📦 1.8K · 📋 360 - 3% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/pmorissette/bt
+	```
+- [PyPi](https://pypi.org/project/bt) (📥 58K / month):
+	```
+	pip install bt
+	```
+- [Conda](https://anaconda.org/conda-forge/bt) (📥 200K · ⏱️ 10.10.2026):
+	```
+	conda install -c conda-forge bt
+	```
+</details>
 <details><summary><b><a href="https://github.com/polakowo/vectorbt">vectorbt</a></b> (🥈34 ·  ⭐ 10K) - The research engine that gives you an unfair advantage. Run.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/polakowo/vectorbt) (👨‍💻 49 · 🔀 1.4K · 📦 1K · 📋 510 - 21% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/polakowo/vectorbt) (👨‍💻 57 · 🔀 1.4K · 📦 1K · 📋 510 - 21% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/polakowo/vectorbt
 	```
-- [PyPi](https://pypi.org/project/vectorbt) (📥 380K / month):
+- [PyPi](https://pypi.org/project/vectorbt) (📥 390K / month):
 	```
 	pip install vectorbt
 	```
@@ -3977,12 +3995,12 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 </details>
 <details><summary><b><a href="https://github.com/stefan-jansen/zipline-reloaded">zipline-reloaded</a></b> (🥈34 ·  ⭐ 2.1K) - Zipline, a Pythonic Algorithmic Trading Library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/stefan-jansen/zipline-reloaded) (👨‍💻 190 · 🔀 360 · 📥 890 · 📦 190 · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/stefan-jansen/zipline-reloaded) (👨‍💻 190 · 🔀 360 · 📥 900 · 📦 190 · 📋 160 - 1% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/stefan-jansen/zipline-reloaded
 	```
-- [PyPi](https://pypi.org/project/zipline-reloaded) (📥 17K / month):
+- [PyPi](https://pypi.org/project/zipline-reloaded) (📥 18K / month):
 	```
 	pip install zipline-reloaded
 	```
@@ -3991,26 +4009,42 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	conda install -c conda-forge zipline-reloaded
 	```
 </details>
-<details><summary><b><a href="https://github.com/ranaroussi/quantstats">quantstats</a></b> (🥈33 ·  ⭐ 8.1K) - Portfolio analytics for quants, written in Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/microsoft/qlib">Qlib</a></b> (🥈33 ·  ⭐ 52K) - Qlib is an AI-oriented Quant investment platform that aims to use AI tech.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ranaroussi/quantstats) (👨‍💻 36 · 🔀 1.3K · 📦 1.6K · 📋 350 - 5% open · ⏱️ 02.11.2026):
+- [GitHub](https://github.com/microsoft/qlib) (👨‍💻 150 · 🔀 8.1K · 📥 1.8K · 📦 24 · 📋 1.1K - 29% open · ⏱️ 07.12.2026):
 
 	```
-	git clone https://github.com/ranaroussi/quantstats
+	git clone https://github.com/microsoft/qlib
 	```
-- [PyPi](https://pypi.org/project/quantstats) (📥 260K / month):
+- [PyPi](https://pypi.org/project/pyqlib) (📥 38K / month):
 	```
-	pip install quantstats
+	pip install pyqlib
 	```
 </details>
-<details><summary><b><a href="https://github.com/ib-api-reloaded/ib_async">ib_async</a></b> (🥈33 ·  ⭐ 1.8K) - Python sync/async framework for Interactive Brokers API (replaces.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+<details><summary><b><a href="https://github.com/pmorissette/ffn">ffn</a></b> (🥈33 ·  ⭐ 2.7K) - ffn - a financial function library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/ib-api-reloaded/ib_async) (👨‍💻 42 · 🔀 270 · 📦 160 · 📋 160 - 2% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/pmorissette/ffn) (👨‍💻 83 · 🔀 400 · 📦 660 · 📋 150 - 4% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/pmorissette/ffn
+	```
+- [PyPi](https://pypi.org/project/ffn) (📥 120K / month):
+	```
+	pip install ffn
+	```
+- [Conda](https://anaconda.org/conda-forge/ffn) (📥 38K · ⏱️ 10.10.2026):
+	```
+	conda install -c conda-forge ffn
+	```
+</details>
+<details><summary><b><a href="https://github.com/ib-api-reloaded/ib_async">ib_async</a></b> (🥈33 ·  ⭐ 1.9K) - Python sync/async framework for Interactive Brokers API (replaces.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+
+- [GitHub](https://github.com/ib-api-reloaded/ib_async) (👨‍💻 42 · 🔀 270 · 📦 160 · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/ib-api-reloaded/ib_async
 	```
-- [PyPi](https://pypi.org/project/ib_async) (📥 810K / month):
+- [PyPi](https://pypi.org/project/ib_async) (📥 880K / month):
 	```
 	pip install ib_async
 	```
@@ -4019,48 +4053,32 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	conda install -c conda-forge ib_async
 	```
 </details>
-<details><summary><b><a href="https://github.com/microsoft/qlib">Qlib</a></b> (🥈32 ·  ⭐ 51K) - Qlib is an AI-oriented Quant investment platform that aims to use AI tech.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/TA-Lib/ta-lib-python">ta-lib-python</a></b> (🥉32 ·  ⭐ 13K) - Python wrapper for TA-Lib (http://ta-lib.org/). <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/microsoft/qlib) (👨‍💻 150 · 🔀 8K · 📥 1.8K · 📦 24 · 📋 1.1K - 29% open · ⏱️ 07.12.2026):
-
-	```
-	git clone https://github.com/microsoft/qlib
-	```
-- [PyPi](https://pypi.org/project/pyqlib) (📥 40K / month):
-	```
-	pip install pyqlib
-	```
-</details>
-<details><summary><b><a href="https://github.com/TA-Lib/ta-lib-python">ta-lib-python</a></b> (🥈32 ·  ⭐ 13K) - Python wrapper for TA-Lib (http://ta-lib.org/). <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
-
-- [GitHub](https://github.com/TA-Lib/ta-lib-python) (👨‍💻 44 · 🔀 2K · 📥 15K · 📋 640 - 12% open · ⏱️ 05.12.2026):
+- [GitHub](https://github.com/TA-Lib/ta-lib-python) (👨‍💻 46 · 🔀 2K · 📥 15K · 📋 640 - 12% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/TA-Lib/ta-lib-python
 	```
-- [PyPi](https://pypi.org/project/TA-Lib) (📥 800K / month):
+- [PyPi](https://pypi.org/project/TA-Lib) (📥 830K / month):
 	```
 	pip install TA-Lib
 	```
-- [Conda](https://anaconda.org/conda-forge/ta-lib) (📥 1M · ⏱️ 21.11.2026):
+- [Conda](https://anaconda.org/conda-forge/ta-lib) (📥 1M · ⏱️ 29.12.2026):
 	```
 	conda install -c conda-forge ta-lib
 	```
 </details>
-<details><summary><b><a href="https://github.com/pmorissette/ffn">ffn</a></b> (🥈32 ·  ⭐ 2.7K) - ffn - a financial function library for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ranaroussi/quantstats">quantstats</a></b> (🥉32 ·  ⭐ 8.2K) - Portfolio analytics for quants, written in Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/pmorissette/ffn) (👨‍💻 69 · 🔀 390 · 📦 660 · 📋 150 - 4% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ranaroussi/quantstats) (👨‍💻 36 · 🔀 1.3K · 📦 1.6K · 📋 360 - 6% open · ⏱️ 02.11.2026):
 
 	```
-	git clone https://github.com/pmorissette/ffn
+	git clone https://github.com/ranaroussi/quantstats
 	```
-- [PyPi](https://pypi.org/project/ffn) (📥 110K / month):
+- [PyPi](https://pypi.org/project/quantstats) (📥 280K / month):
 	```
-	pip install ffn
-	```
-- [Conda](https://anaconda.org/conda-forge/ffn) (📥 38K · ⏱️ 10.10.2026):
-	```
-	conda install -c conda-forge ffn
+	pip install quantstats
 	```
 </details>
 <details><summary><b><a href="https://github.com/bukosabino/ta">ta</a></b> (🥉30 ·  ⭐ 5.3K · 💤) - Technical Analysis Library using Pandas and Numpy. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -4070,51 +4088,51 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	```
 	git clone https://github.com/bukosabino/ta
 	```
-- [PyPi](https://pypi.org/project/ta) (📥 850K / month):
+- [PyPi](https://pypi.org/project/ta) (📥 770K / month):
 	```
 	pip install ta
 	```
-- [Conda](https://anaconda.org/conda-forge/ta) (📥 50K · ⏱️ 22.04.2025):
+- [Conda](https://anaconda.org/conda-forge/ta) (📥 51K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge ta
 	```
 </details>
-<details><summary><b><a href="https://github.com/stefan-jansen/pyfolio-reloaded">pyfolio-reloaded</a></b> (🥉30 ·  ⭐ 640) - Portfolio and risk analytics in Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/stefan-jansen/pyfolio-reloaded">pyfolio-reloaded</a></b> (🥉30 ·  ⭐ 650) - Portfolio and risk analytics in Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/stefan-jansen/pyfolio-reloaded) (👨‍💻 69 · 🔀 190 · 📦 270 · 📋 50 - 4% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/stefan-jansen/pyfolio-reloaded) (👨‍💻 71 · 🔀 190 · 📦 270 · 📋 53 - 1% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/stefan-jansen/pyfolio-reloaded
 	```
-- [PyPi](https://pypi.org/project/pyfolio-reloaded) (📥 37K / month):
+- [PyPi](https://pypi.org/project/pyfolio-reloaded) (📥 36K / month):
 	```
 	pip install pyfolio-reloaded
 	```
-- [Conda](https://anaconda.org/conda-forge/pyfolio-reloaded) (📥 9K · ⏱️ 22.04.2025):
+- [Conda](https://anaconda.org/conda-forge/pyfolio-reloaded) (📥 9.1K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge pyfolio-reloaded
 	```
 </details>
-<details><summary><b><a href="https://github.com/jealous/stockstats">stockstats</a></b> (🥉27 ·  ⭐ 1.5K) - Supply a wrapper ``StockDataFrame`` based on the.. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/jealous/stockstats">stockstats</a></b> (🥉29 ·  ⭐ 1.5K · 📈) - Supply a wrapper ``StockDataFrame`` based on the.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/jealous/stockstats) (👨‍💻 18 · 🔀 320 · 📦 1.5K · 📋 140 - 2% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/jealous/stockstats) (👨‍💻 28 · 🔀 330 · 📦 1.5K · 📋 140 - 2% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/jealous/stockstats
 	```
-- [PyPi](https://pypi.org/project/stockstats) (📥 160K / month):
+- [PyPi](https://pypi.org/project/stockstats) (📥 180K / month):
 	```
 	pip install stockstats
 	```
 </details>
 <details><summary><b><a href="https://github.com/tensortrade-org/tensortrade">TensorTrade</a></b> (🥉26 ·  ⭐ 7.4K · 💤) - An open source reinforcement learning framework for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/tensortrade-org/tensortrade) (👨‍💻 62 · 🔀 1.3K · 📦 76 · 📋 260 - 15% open · ⏱️ 09.02.2026):
+- [GitHub](https://github.com/tensortrade-org/tensortrade) (👨‍💻 62 · 🔀 1.3K · 📦 77 · 📋 260 - 15% open · ⏱️ 09.02.2026):
 
 	```
 	git clone https://github.com/tensortrade-org/tensortrade
 	```
-- [PyPi](https://pypi.org/project/tensortrade) (📥 740 / month):
+- [PyPi](https://pypi.org/project/tensortrade) (📥 630 / month):
 	```
 	pip install tensortrade
 	```
@@ -4123,14 +4141,14 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	conda install -c conda-forge tensortrade
 	```
 </details>
-<details><summary><b><a href="https://github.com/stefan-jansen/alphalens-reloaded">Alphalens-reloaded</a></b> (🥉26 ·  ⭐ 720) - Performance analysis of predictive (alpha) stock factors. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/stefan-jansen/alphalens-reloaded">Alphalens-reloaded</a></b> (🥉26 ·  ⭐ 730) - Performance analysis of predictive (alpha) stock factors. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/stefan-jansen/alphalens-reloaded) (👨‍💻 36 · 🔀 160 · 📥 18 · 📦 78 · 📋 26 - 7% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/stefan-jansen/alphalens-reloaded) (👨‍💻 36 · 🔀 170 · 📥 18 · 📦 79 · 📋 29 - 10% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/stefan-jansen/alphalens-reloaded
 	```
-- [PyPi](https://pypi.org/project/alphalens-reloaded) (📥 49K / month):
+- [PyPi](https://pypi.org/project/alphalens-reloaded) (📥 50K / month):
 	```
 	pip install alphalens-reloaded
 	```
@@ -4146,7 +4164,7 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	```
 	git clone https://github.com/RomelTorres/alpha_vantage
 	```
-- [PyPi](https://pypi.org/project/alpha_vantage) (📥 100K / month):
+- [PyPi](https://pypi.org/project/alpha_vantage) (📥 93K / month):
 	```
 	pip install alpha_vantage
 	```
@@ -4155,14 +4173,14 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	conda install -c conda-forge alpha_vantage
 	```
 </details>
-<details><summary><b><a href="https://github.com/kernc/backtesting.py">Backtesting.py</a></b> (🥉23 ·  ⭐ 9.5K) - Backtest trading strategies in Python. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/kernc/backtesting.py">Backtesting.py</a></b> (🥉23 ·  ⭐ 9.6K) - Backtest trading strategies in Python. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/kernc/backtesting.py) (👨‍💻 46 · 🔀 1.6K · 📋 590 - 8% open · ⏱️ 05.08.2026):
+- [GitHub](https://github.com/kernc/backtesting.py) (👨‍💻 46 · 🔀 1.6K · 📋 590 - 9% open · ⏱️ 05.08.2026):
 
 	```
 	git clone https://github.com/kernc/backtesting.py
 	```
-- [PyPi](https://pypi.org/project/backtesting) (📥 320K / month):
+- [PyPi](https://pypi.org/project/backtesting) (📥 340K / month):
 	```
 	pip install backtesting
 	```
@@ -4174,7 +4192,7 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	```
 	git clone https://github.com/google/tf-quant-finance
 	```
-- [PyPi](https://pypi.org/project/tf-quant-finance) (📥 1.6K / month):
+- [PyPi](https://pypi.org/project/tf-quant-finance) (📥 1.3K / month):
 	```
 	pip install tf-quant-finance
 	```
@@ -4186,7 +4204,7 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 	```
 	git clone https://github.com/cuemacro/finmarketpy
 	```
-- [PyPi](https://pypi.org/project/finmarketpy) (📥 290 / month):
+- [PyPi](https://pypi.org/project/finmarketpy) (📥 360 / month):
 	```
 	pip install finmarketpy
 	```
@@ -4195,7 +4213,7 @@ _Libraries for algorithmic stock/crypto trading, risk analytics, backtesting, te
 
 - <b><a href="https://github.com/mementum/backtrader">backtrader</a></b> (🥉28 ·  ⭐ 24K · 💀) - Python Backtesting library for trading strategies. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code>
 - <b><a href="https://github.com/fmilthaler/FinQuant">FinQuant</a></b> (🥉21 ·  ⭐ 1.9K · 💀) - A program for financial portfolio management, analysis and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/ml4t/backtest">backtest</a></b> (🥉19 ·  ⭐ 59) - Event-driven backtesting for quantitative strategies with configurable.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ml4t/backtest">backtest</a></b> (🥉19 ·  ⭐ 61) - Event-driven backtesting for quantitative strategies with configurable.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 </details>
 <br>
 
@@ -4207,12 +4225,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 
 <details><summary><b><a href="https://github.com/sktime/sktime">sktime</a></b> (🥇41 ·  ⭐ 10K) - A unified framework for machine learning with time series. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/sktime/sktime) (👨‍💻 760 · 🔀 2.7K · 📦 5K · 📋 3.8K - 40% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/sktime/sktime) (👨‍💻 760 · 🔀 2.8K · 📦 5K · 📋 3.8K - 41% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/alan-turing-institute/sktime
 	```
-- [PyPi](https://pypi.org/project/sktime) (📥 710K / month):
+- [PyPi](https://pypi.org/project/sktime) (📥 690K / month):
 	```
 	pip install sktime
 	```
@@ -4221,14 +4239,14 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	conda install -c conda-forge sktime-all-extras
 	```
 </details>
-<details><summary><b><a href="https://github.com/blue-yonder/tsfresh">tsfresh</a></b> (🥇35 ·  ⭐ 9.5K · 📈) - Automatic extraction of relevant features from time series:. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/blue-yonder/tsfresh">tsfresh</a></b> (🥇35 ·  ⭐ 9.5K) - Automatic extraction of relevant features from time series:. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/blue-yonder/tsfresh) (👨‍💻 120 · 🔀 1.3K · 📦 2.7K · 📋 540 - 11% open · ⏱️ 20.12.2026):
 
 	```
 	git clone https://github.com/blue-yonder/tsfresh
 	```
-- [PyPi](https://pypi.org/project/tsfresh) (📥 220K / month):
+- [PyPi](https://pypi.org/project/tsfresh) (📥 250K / month):
 	```
 	pip install tsfresh
 	```
@@ -4237,14 +4255,14 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	conda install -c conda-forge tsfresh
 	```
 </details>
-<details><summary><b><a href="https://github.com/Nixtla/statsforecast">StatsForecast</a></b> (🥇35 ·  ⭐ 5K) - Lightning fast forecasting with statistical and econometric.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/Nixtla/statsforecast">StatsForecast</a></b> (🥇35 ·  ⭐ 5.1K) - Lightning fast forecasting with statistical and econometric.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Nixtla/statsforecast) (👨‍💻 85 · 🔀 470 · 📦 2.4K · 📋 440 - 31% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/Nixtla/statsforecast) (👨‍💻 85 · 🔀 480 · 📦 2.4K · 📋 440 - 31% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Nixtla/statsforecast
 	```
-- [PyPi](https://pypi.org/project/statsforecast) (📥 2.1M / month):
+- [PyPi](https://pypi.org/project/statsforecast) (📥 2M / month):
 	```
 	pip install statsforecast
 	```
@@ -4255,12 +4273,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 </details>
 <details><summary><b><a href="https://github.com/skforecast/skforecast">skforecast</a></b> (🥇35 ·  ⭐ 1.6K) - Python library for time series forecasting using scikit-learn.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/skforecast/skforecast) (👨‍💻 44 · 🔀 210 · 📦 510 · 📋 260 - 5% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/skforecast/skforecast) (👨‍💻 44 · 🔀 210 · 📦 510 · 📋 260 - 4% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/JoaquinAmatRodrigo/skforecast
 	```
-- [PyPi](https://pypi.org/project/skforecast) (📥 99K / month):
+- [PyPi](https://pypi.org/project/skforecast) (📥 98K / month):
 	```
 	pip install skforecast
 	```
@@ -4272,7 +4290,7 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	git clone https://github.com/facebook/prophet
 	```
-- [PyPi](https://pypi.org/project/fbprophet) (📥 40K / month):
+- [PyPi](https://pypi.org/project/fbprophet) (📥 73K / month):
 	```
 	pip install fbprophet
 	```
@@ -4283,12 +4301,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 </details>
 <details><summary><b><a href="https://github.com/tslearn-team/tslearn">tslearn</a></b> (🥈34 ·  ⭐ 3.2K) - The machine learning toolkit for time series analysis in Python. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/tslearn-team/tslearn) (👨‍💻 82 · 🔀 430 · 📦 2K · 📋 390 - 17% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/tslearn-team/tslearn) (👨‍💻 81 · 🔀 440 · 📦 2K · 📋 390 - 18% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/tslearn-team/tslearn
 	```
-- [PyPi](https://pypi.org/project/tslearn) (📥 210K / month):
+- [PyPi](https://pypi.org/project/tslearn) (📥 200K / month):
 	```
 	pip install tslearn
 	```
@@ -4299,12 +4317,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 </details>
 <details><summary><b><a href="https://github.com/stumpy-dev/stumpy">STUMPY</a></b> (🥈33 ·  ⭐ 4.2K) - STUMPY is a powerful and scalable Python library for modern time series.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/stumpy-dev/stumpy) (👨‍💻 59 · 🔀 390 · 📦 1.7K · 📋 590 - 11% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/stumpy-dev/stumpy) (👨‍💻 59 · 🔀 400 · 📦 1.7K · 📋 600 - 11% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/TDAmeritrade/stumpy
 	```
-- [PyPi](https://pypi.org/project/stumpy) (📥 310K / month):
+- [PyPi](https://pypi.org/project/stumpy) (📥 320K / month):
 	```
 	pip install stumpy
 	```
@@ -4315,12 +4333,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 </details>
 <details><summary><b><a href="https://github.com/unit8co/darts">Darts</a></b> (🥈32 ·  ⭐ 9.6K) - A python library for user-friendly forecasting and anomaly detection.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/unit8co/darts) (👨‍💻 210 · 🔀 1.1K · 📋 1.9K - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/unit8co/darts) (👨‍💻 210 · 🔀 1.1K · 📋 1.9K - 10% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/unit8co/darts
 	```
-- [PyPi](https://pypi.org/project/u8darts) (📥 52K / month):
+- [PyPi](https://pypi.org/project/u8darts) (📥 47K / month):
 	```
 	pip install u8darts
 	```
@@ -4328,30 +4346,30 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	conda install -c conda-forge u8darts-all
 	```
-- [Docker Hub](https://hub.docker.com/r/unit8/darts) (📥 7.1K · ⏱️ 04.09.2026):
+- [Docker Hub](https://hub.docker.com/r/unit8/darts) (📥 7.2K · ⏱️ 04.09.2026):
 	```
 	docker pull unit8/darts
 	```
 </details>
 <details><summary><b><a href="https://github.com/awslabs/gluonts">GluonTS</a></b> (🥈32 ·  ⭐ 5.3K) - Probabilistic time series modeling in Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/awslabs/gluonts) (👨‍💻 120 · 🔀 820 · 📦 1.7K · 📋 990 - 35% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/awslabs/gluonts) (👨‍💻 120 · 🔀 840 · 📦 1.7K · 📋 990 - 35% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/awslabs/gluon-ts
 	```
-- [PyPi](https://pypi.org/project/gluonts) (📥 330K / month):
+- [PyPi](https://pypi.org/project/gluonts) (📥 320K / month):
 	```
 	pip install gluonts
 	```
-- [Conda](https://anaconda.org/anaconda/gluonts) (📥 1.1K · ⏱️ 17.12.2026):
+- [Conda](https://anaconda.org/anaconda/gluonts) (📥 1.2K · ⏱️ 17.12.2026):
 	```
 	conda install -c anaconda gluonts
 	```
 </details>
 <details><summary><b><a href="https://github.com/sktime/pytorch-forecasting">pytorch-forecasting</a></b> (🥈32 ·  ⭐ 5K) - Time series forecasting with PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/sktime/pytorch-forecasting) (👨‍💻 130 · 🔀 980 · 📦 720 · 📋 1.1K - 59% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/sktime/pytorch-forecasting) (👨‍💻 140 · 🔀 1K · 📦 720 · 📋 1.1K - 59% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/jdb78/pytorch-forecasting
@@ -4367,12 +4385,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 </details>
 <details><summary><b><a href="https://github.com/Nixtla/mlforecast">mlforecast</a></b> (🥉31 ·  ⭐ 1.3K) - Scalable machine learning for time series forecasting. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Nixtla/mlforecast) (👨‍💻 34 · 🔀 170 · 📦 620 · 📋 240 - 9% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/Nixtla/mlforecast) (👨‍💻 34 · 🔀 180 · 📦 630 · 📋 240 - 9% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/Nixtla/mlforecast
 	```
-- [PyPi](https://pypi.org/project/mlforecast) (📥 410K / month):
+- [PyPi](https://pypi.org/project/mlforecast) (📥 400K / month):
 	```
 	pip install mlforecast
 	```
@@ -4383,12 +4401,12 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 </details>
 <details><summary><b><a href="https://github.com/Nixtla/neuralforecast">NeuralForecast</a></b> (🥉29 ·  ⭐ 4.4K) - Scalable and user friendly neural forecasting algorithms. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Nixtla/neuralforecast) (👨‍💻 100 · 🔀 560 · 📋 780 - 4% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/Nixtla/neuralforecast) (👨‍💻 100 · 🔀 570 · 📋 780 - 5% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/Nixtla/neuralforecast
 	```
-- [PyPi](https://pypi.org/project/neuralforecast) (📥 190K / month):
+- [PyPi](https://pypi.org/project/neuralforecast) (📥 170K / month):
 	```
 	pip install neuralforecast
 	```
@@ -4404,7 +4422,7 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	git clone https://github.com/timeseriesAI/tsai
 	```
-- [PyPi](https://pypi.org/project/tsai) (📥 5.3K / month):
+- [PyPi](https://pypi.org/project/tsai) (📥 5K / month):
 	```
 	pip install tsai
 	```
@@ -4413,14 +4431,14 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	conda install -c conda-forge tsai
 	```
 </details>
-<details><summary><b><a href="https://github.com/fraunhoferportugal/tsfel">TSFEL</a></b> (🥉26 ·  ⭐ 1.1K) - Time Series Feature Extraction Library (TSFEL): 60+ statistical, temporal,.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/fraunhoferportugal/tsfel">TSFEL</a></b> (🥉27 ·  ⭐ 1.1K) - Time Series Feature Extraction Library (TSFEL): 60+ statistical, temporal,.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/fraunhoferportugal/tsfel) (👨‍💻 21 · 🔀 140 · 📦 230 · 📋 95 - 6% open · ⏱️ 19.11.2026):
+- [GitHub](https://github.com/fraunhoferportugal/tsfel) (👨‍💻 21 · 🔀 150 · 📦 230 · 📋 96 - 7% open · ⏱️ 19.11.2026):
 
 	```
 	git clone https://github.com/fraunhoferportugal/tsfel
 	```
-- [PyPi](https://pypi.org/project/tsfel) (📥 7.6K / month):
+- [PyPi](https://pypi.org/project/tsfel) (📥 7.1K / month):
 	```
 	pip install tsfel
 	```
@@ -4432,7 +4450,7 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	git clone https://github.com/ourownstory/neural_prophet
 	```
-- [PyPi](https://pypi.org/project/neuralprophet) (📥 56K / month):
+- [PyPi](https://pypi.org/project/neuralprophet) (📥 54K / month):
 	```
 	pip install neuralprophet
 	```
@@ -4444,21 +4462,33 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	git clone https://github.com/sintel-dev/Orion
 	```
-- [PyPi](https://pypi.org/project/orion-ml) (📥 450 / month):
+- [PyPi](https://pypi.org/project/orion-ml) (📥 500 / month):
 	```
 	pip install orion-ml
 	```
 </details>
-<details><summary><b><a href="https://github.com/X-DataInitiative/tick">tick</a></b> (🥉22 ·  ⭐ 650) - Module for statistical learning, with a particular emphasis on time-.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/X-DataInitiative/tick">tick</a></b> (🥉22 ·  ⭐ 660) - Module for statistical learning, with a particular emphasis on time-.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/X-DataInitiative/tick) (👨‍💻 22 · 🔀 130 · 📥 650 · 📦 99 · 📋 250 - 27% open · ⏱️ 10.11.2026):
 
 	```
 	git clone https://github.com/X-DataInitiative/tick
 	```
-- [PyPi](https://pypi.org/project/tick) (📥 4K / month):
+- [PyPi](https://pypi.org/project/tick) (📥 4.2K / month):
 	```
 	pip install tick
+	```
+</details>
+<details><summary><b><a href="https://github.com/wwrechard/pydlm">pydlm</a></b> (🥉20 ·  ⭐ 500 · 📈) - A python library for Bayesian time series modeling. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/wwrechard/pydlm) (👨‍💻 7 · 🔀 99 · 📦 41 · 📋 50 - 70% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/wwrechard/pydlm
+	```
+- [PyPi](https://pypi.org/project/pydlm) (📥 25K / month):
+	```
+	pip install pydlm
 	```
 </details>
 <details><summary><b><a href="https://github.com/uber/orbit">orbit</a></b> (🥉19 ·  ⭐ 2.1K · 💤) - A Python package for Bayesian forecasting with object-oriented.. <code>❗Unlicensed</code></summary>
@@ -4468,7 +4498,7 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	git clone https://github.com/uber/orbit
 	```
-- [PyPi](https://pypi.org/project/orbit-ml) (📥 12K / month):
+- [PyPi](https://pypi.org/project/orbit-ml) (📥 13K / month):
 	```
 	pip install orbit-ml
 	```
@@ -4484,21 +4514,9 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 	```
 	git clone https://github.com/zillow/luminaire
 	```
-- [PyPi](https://pypi.org/project/luminaire) (📥 450 / month):
+- [PyPi](https://pypi.org/project/luminaire) (📥 420 / month):
 	```
 	pip install luminaire
-	```
-</details>
-<details><summary><b><a href="https://github.com/wwrechard/pydlm">pydlm</a></b> (🥉17 ·  ⭐ 500 · 📉) - A python library for Bayesian time series modeling. <code>❗Unlicensed</code></summary>
-
-- [GitHub](https://github.com/wwrechard/pydlm) (👨‍💻 7 · 🔀 99 · 📦 41 · 📋 50 - 70% open · ⏱️ 21.12.2026):
-
-	```
-	git clone https://github.com/wwrechard/pydlm
-	```
-- [PyPi](https://pypi.org/project/pydlm) (📥 32K / month):
-	```
-	pip install pydlm
 	```
 </details>
 <details><summary>Show 3 hidden projects...</summary>
@@ -4515,25 +4533,25 @@ _Libraries for forecasting, anomaly detection, feature extraction, and machine l
 
 _Libraries for processing tabular and structured data._
 
-<details><summary><b><a href="https://github.com/sdv-dev/SDV">SDV</a></b> (🥇32 ·  ⭐ 3.6K) - Synthetic data generation for tabular data. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/sdv-dev/SDV">SDV</a></b> (🥇31 ·  ⭐ 3.6K) - Synthetic data generation for tabular data. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/sdv-dev/SDV) (👨‍💻 51 · 🔀 420 · 📦 940 · 📋 1.6K - 9% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/sdv-dev/SDV) (👨‍💻 51 · 🔀 420 · 📦 950 · 📋 1.6K - 9% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/sdv-dev/SDV
 	```
-- [PyPi](https://pypi.org/project/sdv) (📥 56K / month):
+- [PyPi](https://pypi.org/project/sdv) (📥 54K / month):
 	```
 	pip install sdv
 	```
-- [Conda](https://anaconda.org/conda-forge/sdv) (📥 120K · ⏱️ 09.11.2026):
+- [Conda](https://anaconda.org/conda-forge/sdv) (📥 120K · ⏱️ 28.12.2026):
 	```
 	conda install -c conda-forge sdv
 	```
 </details>
 <details><summary><b><a href="https://github.com/soda-inria/tabicl">tabicl</a></b> (🥈26 ·  ⭐ 1.6K) - TabICLv2: An open tabular foundation model. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/soda-inria/tabicl) (👨‍💻 24 · 🔀 210 · 📥 280 · 📦 100 · 📋 100 - 33% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/soda-inria/tabicl) (👨‍💻 24 · 🔀 210 · 📥 290 · 📦 110 · 📋 100 - 33% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/soda-inria/tabicl
@@ -4557,12 +4575,12 @@ _Libraries for processing tabular and structured data._
 </details>
 <details><summary><b><a href="https://github.com/pyg-team/pytorch-frame">pytorch-frame</a></b> (🥈20 ·  ⭐ 800) - Tabular Deep Learning Library for PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pyg-team/pytorch-frame) (👨‍💻 31 · 🔀 76 · 📦 22 · 📋 72 - 22% open · ⏱️ 22.07.2026):
+- [GitHub](https://github.com/pyg-team/pytorch-frame) (👨‍💻 31 · 🔀 77 · 📦 22 · 📋 72 - 22% open · ⏱️ 22.07.2026):
 
 	```
 	git clone https://github.com/pyg-team/pytorch-frame
 	```
-- [PyPi](https://pypi.org/project/torch-points3d) (📥 180 / month):
+- [PyPi](https://pypi.org/project/torch-points3d) (📥 200 / month):
 	```
 	pip install torch-points3d
 	```
@@ -4574,7 +4592,7 @@ _Libraries for processing tabular and structured data._
 	```
 	git clone https://github.com/upgini/upgini
 	```
-- [PyPi](https://pypi.org/project/upgini) (📥 6.7K / month):
+- [PyPi](https://pypi.org/project/upgini) (📥 7.7K / month):
 	```
 	pip install upgini
 	```
@@ -4586,7 +4604,7 @@ _Libraries for processing tabular and structured data._
 	```
 	git clone https://github.com/Data-Centric-AI-Community/fg-data-synthetic
 	```
-- [PyPi](https://pypi.org/project/fg-data-synthetic) (📥 35 / month):
+- [PyPi](https://pypi.org/project/fg-data-synthetic) (📥 50 / month):
 	```
 	pip install fg-data-synthetic
 	```
@@ -4602,7 +4620,7 @@ _Libraries for processing tabular and structured data._
 	```
 	git clone https://github.com/jrzaurin/pytorch-widedeep
 	```
-- [PyPi](https://pypi.org/project/pytorch-widedeep) (📥 920 / month):
+- [PyPi](https://pypi.org/project/pytorch-widedeep) (📥 990 / month):
 	```
 	pip install pytorch-widedeep
 	```
@@ -4622,12 +4640,12 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 
 <details><summary><b><a href="https://github.com/Farama-Foundation/Gymnasium">Gymnasium</a></b> (🥇41 ·  ⭐ 13K) - A standard API for single-agent reinforcement learning environments,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Farama-Foundation/Gymnasium) (👨‍💻 670 · 🔀 1.6K · 📦 25K · 📋 650 - 8% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/Farama-Foundation/Gymnasium) (👨‍💻 680 · 🔀 1.6K · 📦 25K · 📋 650 - 8% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Farama-Foundation/Gymnasium
 	```
-- [PyPi](https://pypi.org/project/gymnasium) (📥 4.9M / month):
+- [PyPi](https://pypi.org/project/gymnasium) (📥 4.6M / month):
 	```
 	pip install gymnasium
 	```
@@ -4643,19 +4661,19 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 	```
 	git clone https://github.com/DLR-RM/stable-baselines3
 	```
-- [PyPi](https://pypi.org/project/stable-baselines3) (📥 720K / month):
+- [PyPi](https://pypi.org/project/stable-baselines3) (📥 680K / month):
 	```
 	pip install stable-baselines3
 	```
 </details>
 <details><summary><b><a href="https://github.com/huggingface/trl">trl</a></b> (🥈36 ·  ⭐ 20K) - Train transformer language models with reinforcement learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/huggingface/trl) (👨‍💻 550 · 🔀 3.2K · 📋 3.1K - 5% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/huggingface/trl) (👨‍💻 560 · 🔀 3.2K · 📋 3.2K - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/huggingface/trl
 	```
-- [PyPi](https://pypi.org/project/trl) (📥 2.5M / month):
+- [PyPi](https://pypi.org/project/trl) (📥 2.6M / month):
 	```
 	pip install trl
 	```
@@ -4667,7 +4685,7 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 	```
 	git clone https://github.com/thu-ml/tianshou
 	```
-- [PyPi](https://pypi.org/project/tianshou) (📥 36K / month):
+- [PyPi](https://pypi.org/project/tianshou) (📥 38K / month):
 	```
 	pip install tianshou
 	```
@@ -4676,26 +4694,26 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 	conda install -c conda-forge tianshou
 	```
 </details>
-<details><summary><b><a href="https://github.com/AI4Finance-Foundation/FinRL">FinRL</a></b> (🥈31 ·  ⭐ 17K) - FinRL: Financial Reinforcement Learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/AI4Finance-Foundation/FinRL">FinRL</a></b> (🥈33 ·  ⭐ 17K · 📈) - FinRL: Financial Reinforcement Learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/AI4Finance-Foundation/FinRL) (👨‍💻 140 · 🔀 3.6K · 📦 120 · 📋 800 - 34% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/AI4Finance-Foundation/FinRL) (👨‍💻 160 · 🔀 3.7K · 📦 120 · 📋 800 - 33% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/AI4Finance-Foundation/FinRL
 	```
-- [PyPi](https://pypi.org/project/finrl) (📥 2K / month):
+- [PyPi](https://pypi.org/project/finrl) (📥 2.2K / month):
 	```
 	pip install finrl
 	```
 </details>
 <details><summary><b><a href="https://github.com/pytorch/rl">rl</a></b> (🥈31 ·  ⭐ 3.7K) - A modular, primitive-first, python-first PyTorch library for Reinforcement.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pytorch/rl) (👨‍💻 260 · 🔀 570 · 📥 9K · 📋 1K - 25% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pytorch/rl) (👨‍💻 270 · 🔀 590 · 📥 9.1K · 📋 1.1K - 28% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pytorch/rl
 	```
-- [PyPi](https://pypi.org/project/torchrl) (📥 120K / month):
+- [PyPi](https://pypi.org/project/torchrl) (📥 130K / month):
 	```
 	pip install torchrl
 	```
@@ -4706,19 +4724,19 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 </details>
 <details><summary><b><a href="https://github.com/Farama-Foundation/ViZDoom">ViZDoom</a></b> (🥉30 ·  ⭐ 2.1K) - Reinforcement Learning environments based on the 1993 game Doom. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/Farama-Foundation/ViZDoom) (👨‍💻 66 · 🔀 440 · 📥 13K · 📦 380 · 📋 500 - 5% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/Farama-Foundation/ViZDoom) (👨‍💻 67 · 🔀 440 · 📥 13K · 📦 380 · 📋 500 - 5% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/mwydmuch/ViZDoom
 	```
-- [PyPi](https://pypi.org/project/vizdoom) (📥 29K / month):
+- [PyPi](https://pypi.org/project/vizdoom) (📥 33K / month):
 	```
 	pip install vizdoom
 	```
 </details>
 <details><summary><b><a href="https://github.com/google-deepmind/acme">Acme</a></b> (🥉28 ·  ⭐ 4.1K) - A library of reinforcement learning components and agents. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/google-deepmind/acme) (👨‍💻 95 · 🔀 550 · 📦 340 · 📋 280 - 26% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/google-deepmind/acme) (👨‍💻 95 · 🔀 560 · 📦 340 · 📋 280 - 26% open · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/deepmind/acme
@@ -4734,12 +4752,12 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 </details>
 <details><summary><b><a href="https://github.com/google/dopamine">Dopamine</a></b> (🥉27 ·  ⭐ 11K) - Dopamine is a research framework for fast prototyping of.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/google/dopamine) (👨‍💻 15 · 🔀 1.4K · 📦 24 · 📋 180 - 49% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/google/dopamine) (👨‍💻 15 · 🔀 1.4K · 📦 24 · 📋 180 - 49% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/google/dopamine
 	```
-- [PyPi](https://pypi.org/project/dopamine-rl) (📥 16K / month):
+- [PyPi](https://pypi.org/project/dopamine-rl) (📥 17K / month):
 	```
 	pip install dopamine-rl
 	```
@@ -4751,19 +4769,19 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 	```
 	git clone https://github.com/PaddlePaddle/PARL
 	```
-- [PyPi](https://pypi.org/project/parl) (📥 460 / month):
+- [PyPi](https://pypi.org/project/parl) (📥 490 / month):
 	```
 	pip install parl
 	```
 </details>
 <details><summary><b><a href="https://github.com/facebookresearch/Pearl">Pearl</a></b> (🥉20 ·  ⭐ 3K) - A Production-ready Reinforcement Learning AI Agent Library brought by the.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/facebookresearch/Pearl) (👨‍💻 55 · 🔀 210 · 📋 78 - 30% open · ⏱️ 08.12.2026):
+- [GitHub](https://github.com/facebookresearch/Pearl) (👨‍💻 55 · 🔀 210 · 📋 79 - 31% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/facebookresearch/Pearl
 	```
-- [PyPi](https://pypi.org/project/pearl) (📥 1.8K / month):
+- [PyPi](https://pypi.org/project/pearl) (📥 1.3K / month):
 	```
 	pip install pearl
 	```
@@ -4782,9 +4800,9 @@ _Libraries for building and evaluating reinforcement learning & agent-based syst
 
 _Libraries for building and evaluating recommendation systems._
 
-<details><summary><b><a href="https://github.com/recommenders-team/recommenders">Recommenders</a></b> (🥇35 ·  ⭐ 22K) - Best Practices on Recommendation Systems. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/recommenders-team/recommenders">Recommenders</a></b> (🥇36 ·  ⭐ 22K) - Best Practices on Recommendation Systems. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/recommenders-team/recommenders) (👨‍💻 160 · 🔀 3.3K · 📥 1.8K · 📦 180 · 📋 940 - 20% open · ⏱️ 05.11.2026):
+- [GitHub](https://github.com/recommenders-team/recommenders) (👨‍💻 180 · 🔀 3.3K · 📥 1.9K · 📦 180 · 📋 950 - 19% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/microsoft/recommenders
@@ -4796,24 +4814,24 @@ _Libraries for building and evaluating recommendation systems._
 </details>
 <details><summary><b><a href="https://github.com/meta-pytorch/torchrec">torchrec</a></b> (🥇34 ·  ⭐ 2.6K) - Pytorch domain library for recommendation systems. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/meta-pytorch/torchrec) (👨‍💻 580 · 🔀 770 · 📦 290 · 📋 270 - 29% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/meta-pytorch/torchrec) (👨‍💻 580 · 🔀 770 · 📦 290 · 📋 270 - 29% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pytorch/torchrec
 	```
-- [PyPi](https://pypi.org/project/torchrec) (📥 17K / month):
+- [PyPi](https://pypi.org/project/torchrec) (📥 15K / month):
 	```
 	pip install torchrec
 	```
 </details>
 <details><summary><b><a href="https://github.com/benfred/implicit">implicit</a></b> (🥈30 ·  ⭐ 3.9K · 💤) - Fast Python Collaborative Filtering for Implicit Feedback Datasets. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/benfred/implicit) (👨‍💻 37 · 🔀 620 · 📥 7.5K · 📦 2.1K · 📋 510 - 17% open · ⏱️ 08.05.2026):
+- [GitHub](https://github.com/benfred/implicit) (👨‍💻 37 · 🔀 630 · 📥 7.8K · 📦 2.1K · 📋 510 - 18% open · ⏱️ 08.05.2026):
 
 	```
 	git clone https://github.com/benfred/implicit
 	```
-- [PyPi](https://pypi.org/project/implicit) (📥 270K / month):
+- [PyPi](https://pypi.org/project/implicit) (📥 260K / month):
 	```
 	pip install implicit
 	```
@@ -4824,23 +4842,23 @@ _Libraries for building and evaluating recommendation systems._
 </details>
 <details><summary><b><a href="https://github.com/PreferredAI/cornac">Cornac</a></b> (🥈30 ·  ⭐ 1.1K) - A Comparative Framework for Multimodal Recommender Systems. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/PreferredAI/cornac) (👨‍💻 42 · 🔀 180 · 📦 310 · 📋 180 - 11% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/PreferredAI/cornac) (👨‍💻 45 · 🔀 190 · 📦 310 · 📋 180 - 11% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/PreferredAI/cornac
 	```
-- [PyPi](https://pypi.org/project/cornac) (📥 37K / month):
+- [PyPi](https://pypi.org/project/cornac) (📥 38K / month):
 	```
 	pip install cornac
 	```
-- [Conda](https://anaconda.org/conda-forge/cornac) (📥 1.2M · ⏱️ 11.12.2026):
+- [Conda](https://anaconda.org/conda-forge/cornac) (📥 1.2M · ⏱️ 31.12.2026):
 	```
 	conda install -c conda-forge cornac
 	```
 </details>
-<details><summary><b><a href="https://github.com/RUCAIBox/RecBole">RecBole</a></b> (🥉26 ·  ⭐ 4.6K) - A unified, comprehensive and efficient recommendation library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/RUCAIBox/RecBole">RecBole</a></b> (🥈27 ·  ⭐ 4.7K) - A unified, comprehensive and efficient recommendation library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/RUCAIBox/RecBole) (👨‍💻 91 · 🔀 760 · 📋 1.1K - 30% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/RUCAIBox/RecBole) (👨‍💻 100 · 🔀 780 · 📋 1.1K - 31% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/RUCAIBox/RecBole
@@ -4861,7 +4879,7 @@ _Libraries for building and evaluating recommendation systems._
 	```
 	git clone https://github.com/tensorflow/recommenders
 	```
-- [PyPi](https://pypi.org/project/tensorflow-recommenders) (📥 86K / month):
+- [PyPi](https://pypi.org/project/tensorflow-recommenders) (📥 83K / month):
 	```
 	pip install tensorflow-recommenders
 	```
@@ -4873,7 +4891,7 @@ _Libraries for building and evaluating recommendation systems._
 	```
 	git clone https://github.com/NicolasHug/Surprise
 	```
-- [PyPi](https://pypi.org/project/scikit-surprise) (📥 44K / month):
+- [PyPi](https://pypi.org/project/scikit-surprise) (📥 43K / month):
 	```
 	pip install scikit-surprise
 	```
@@ -4884,16 +4902,16 @@ _Libraries for building and evaluating recommendation systems._
 </details>
 <details><summary><b><a href="https://github.com/lenskit/lkpy">lkpy</a></b> (🥉24 ·  ⭐ 320) - Python recommendation toolkit. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/lenskit/lkpy) (👨‍💻 35 · 🔀 82 · 📋 420 - 30% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/lenskit/lkpy) (👨‍💻 36 · 🔀 85 · 📋 420 - 30% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/lenskit/lkpy
 	```
-- [PyPi](https://pypi.org/project/lenskit) (📥 5K / month):
+- [PyPi](https://pypi.org/project/lenskit) (📥 5.2K / month):
 	```
 	pip install lenskit
 	```
-- [Conda](https://anaconda.org/conda-forge/lenskit) (📥 86K · ⏱️ 20.11.2026):
+- [Conda](https://anaconda.org/conda-forge/lenskit) (📥 86K · ⏱️ 29.12.2026):
 	```
 	conda install -c conda-forge lenskit
 	```
@@ -4915,12 +4933,12 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 
 <details><summary><b><a href="https://github.com/flwrlabs/flower">Flower</a></b> (🥇36 ·  ⭐ 7.3K) - Flower: A Friendly Federated AI Framework. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/flwrlabs/flower) (👨‍💻 180 · 🔀 1.2K · 📥 2K · 📦 2.7K · 📋 700 - 8% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/flwrlabs/flower) (👨‍💻 180 · 🔀 1.2K · 📥 2.2K · 📦 2.7K · 📋 700 - 8% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/flwrlabs/flower
 	```
-- [PyPi](https://pypi.org/project/flwr) (📥 89K / month):
+- [PyPi](https://pypi.org/project/flwr) (📥 87K / month):
 	```
 	pip install flwr
 	```
@@ -4932,33 +4950,33 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	```
 	git clone https://github.com/OpenMined/PySyft
 	```
-- [PyPi](https://pypi.org/project/syft) (📥 5.8K / month):
+- [PyPi](https://pypi.org/project/syft) (📥 5.4K / month):
 	```
 	pip install syft
 	```
 </details>
-<details><summary><b><a href="https://github.com/google/differential-privacy">differential-privacy</a></b> (🥈30 ·  ⭐ 3.4K) - Googles differential privacy libraries. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/NVIDIA/NVFlare">NVFlare</a></b> (🥈31 ·  ⭐ 1.1K) - NVIDIA Federated Learning Application Runtime Environment. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/google/differential-privacy) (👨‍💻 45 · 🔀 440 · 📦 190 · 📋 120 - 21% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/google/differential-privacy
-	```
-- [PyPi](https://pypi.org/project/dp-accounting) (📥 78K / month):
-	```
-	pip install dp-accounting
-	```
-</details>
-<details><summary><b><a href="https://github.com/NVIDIA/NVFlare">NVFlare</a></b> (🥈30 ·  ⭐ 1K) - NVIDIA Federated Learning Application Runtime Environment. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/NVIDIA/NVFlare) (👨‍💻 94 · 🔀 320 · 📦 180 · 📋 610 - 11% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/NVIDIA/NVFlare) (👨‍💻 98 · 🔀 340 · 📦 180 · 📋 620 - 10% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/NVIDIA/NVFlare
 	```
-- [PyPi](https://pypi.org/project/nvflare) (📥 34K / month):
+- [PyPi](https://pypi.org/project/nvflare) (📥 29K / month):
 	```
 	pip install nvflare
+	```
+</details>
+<details><summary><b><a href="https://github.com/google/differential-privacy">differential-privacy</a></b> (🥈30 ·  ⭐ 3.4K) - Googles differential privacy libraries. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/google/differential-privacy) (👨‍💻 46 · 🔀 440 · 📦 190 · 📋 120 - 21% open · ⏱️ 29.12.2026):
+
+	```
+	git clone https://github.com/google/differential-privacy
+	```
+- [PyPi](https://pypi.org/project/dp-accounting) (📥 64K / month):
+	```
+	pip install dp-accounting
 	```
 </details>
 <details><summary><b><a href="https://github.com/meta-pytorch/opacus">Opacus</a></b> (🥈29 ·  ⭐ 2K) - Training PyTorch models with differential privacy. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
@@ -4968,7 +4986,7 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	```
 	git clone https://github.com/pytorch/opacus
 	```
-- [PyPi](https://pypi.org/project/opacus) (📥 110K / month):
+- [PyPi](https://pypi.org/project/opacus) (📥 100K / month):
 	```
 	pip install opacus
 	```
@@ -4984,7 +5002,7 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	```
 	git clone https://github.com/OpenMined/TenSEAL
 	```
-- [PyPi](https://pypi.org/project/tenseal) (📥 54K / month):
+- [PyPi](https://pypi.org/project/tenseal) (📥 58K / month):
 	```
 	pip install tenseal
 	```
@@ -4996,7 +5014,7 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	```
 	git clone https://github.com/IBM/differential-privacy-library
 	```
-- [PyPi](https://pypi.org/project/diffprivlib) (📥 10K / month):
+- [PyPi](https://pypi.org/project/diffprivlib) (📥 11K / month):
 	```
 	pip install diffprivlib
 	```
@@ -5013,9 +5031,21 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	pip install ETAF
 	```
 </details>
+<details><summary><b><a href="https://github.com/tensorflow/privacy">TensorFlow Privacy</a></b> (🥉24 ·  ⭐ 2K) - Library for training machine learning models with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/tensorflow/privacy) (👨‍💻 63 · 🔀 460 · 📥 230 · 📋 190 - 51% open · ⏱️ 10.12.2026):
+
+	```
+	git clone https://github.com/tensorflow/privacy
+	```
+- [PyPi](https://pypi.org/project/tensorflow-privacy) (📥 9.9K / month):
+	```
+	pip install tensorflow-privacy
+	```
+</details>
 <details><summary><b><a href="https://github.com/zama-ai/concrete-ml">Concrete ML</a></b> (🥉24 ·  ⭐ 1.5K · 💤) - Concrete ML: Privacy Preserving ML framework using.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/zama-ai/concrete-ml) (👨‍💻 27 · 🔀 200 · 📥 1.5K · 📦 110 · 📋 120 - 15% open · ⏱️ 19.01.2026):
+- [GitHub](https://github.com/zama-ai/concrete-ml) (👨‍💻 27 · 🔀 200 · 📥 1.6K · 📦 110 · 📋 120 - 15% open · ⏱️ 19.01.2026):
 
 	```
 	git clone https://github.com/zama-ai/concrete-ml
@@ -5037,18 +5067,6 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	pip install secretflow
 	```
 </details>
-<details><summary><b><a href="https://github.com/tensorflow/privacy">TensorFlow Privacy</a></b> (🥉23 ·  ⭐ 2K) - Library for training machine learning models with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/tensorflow/privacy) (👨‍💻 63 · 🔀 460 · 📥 230 · 📋 190 - 51% open · ⏱️ 10.12.2026):
-
-	```
-	git clone https://github.com/tensorflow/privacy
-	```
-- [PyPi](https://pypi.org/project/tensorflow-privacy) (📥 7.7K / month):
-	```
-	pip install tensorflow-privacy
-	```
-</details>
 <details><summary><b><a href="https://github.com/OpenMined/PyDP">PyDP</a></b> (🥉20 ·  ⭐ 550 · 💤) - The Python Differential Privacy Library. Built on top of:.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/OpenMined/PyDP) (👨‍💻 58 · 🔀 140 · 📥 30 · 📦 14 · 📋 160 - 27% open · ⏱️ 11.05.2026):
@@ -5056,7 +5074,7 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	```
 	git clone https://github.com/OpenMined/PyDP
 	```
-- [PyPi](https://pypi.org/project/python-dp) (📥 6.4K / month):
+- [PyPi](https://pypi.org/project/python-dp) (📥 6.6K / month):
 	```
 	pip install python-dp
 	```
@@ -5068,19 +5086,19 @@ _Libraries for encrypted and privacy-preserving machine learning using methods l
 	```
 	git clone https://github.com/OpenMined/PipelineDP
 	```
-- [PyPi](https://pypi.org/project/pipeline-dp) (📥 1.9K / month):
+- [PyPi](https://pypi.org/project/pipeline-dp) (📥 1.8K / month):
 	```
 	pip install pipeline-dp
 	```
 </details>
 <details><summary><b><a href="https://github.com/openfheorg/openfhe-python">OpenFHE</a></b> (🥉19 ·  ⭐ 170) - Official Python wrapper for OpenFHE. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/openfheorg/openfhe-python) (👨‍💻 21 · 🔀 46 · 📋 120 - 6% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/openfheorg/openfhe-python) (👨‍💻 21 · 🔀 46 · 📋 120 - 5% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/openfheorg/openfhe-python
 	```
-- [PyPi](https://pypi.org/project/openfhe) (📥 6.2K / month):
+- [PyPi](https://pypi.org/project/openfhe) (📥 6.3K / month):
 	```
 	pip install openfhe
 	```
@@ -5095,40 +5113,28 @@ _Libraries for hyperparameter optimization and neural architecture search._
 
 <details><summary><b><a href="https://github.com/optuna/optuna">Optuna</a></b> (🥇44 ·  ⭐ 15K) - A hyperparameter optimization framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/optuna/optuna) (👨‍💻 430 · 🔀 1.5K · 📦 35K · 📋 1.9K - 1% open · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/optuna/optuna) (👨‍💻 430 · 🔀 1.6K · 📦 35K · 📋 1.9K - 1% open · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/optuna/optuna
 	```
-- [PyPi](https://pypi.org/project/optuna) (📥 15M / month):
+- [PyPi](https://pypi.org/project/optuna) (📥 14M / month):
 	```
 	pip install optuna
 	```
-- [Conda](https://anaconda.org/conda-forge/optuna) (📥 5.7M · ⏱️ 17.11.2026):
+- [Conda](https://anaconda.org/conda-forge/optuna) (📥 5.8M · ⏱️ 17.11.2026):
 	```
 	conda install -c conda-forge optuna
 	```
 </details>
-<details><summary><b><a href="https://github.com/bayesian-optimization/BayesianOptimization">Bayesian Optimization</a></b> (🥇36 ·  ⭐ 8.7K) - A Python implementation of global optimization with.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/meta-pytorch/botorch">BoTorch</a></b> (🥇36 ·  ⭐ 3.7K) - Bayesian optimization in PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/bayesian-optimization/BayesianOptimization) (👨‍💻 65 · 🔀 1.6K · 📥 220 · 📦 4.3K · 📋 400 - 1% open · ⏱️ 21.12.2026):
-
-	```
-	git clone https://github.com/fmfn/BayesianOptimization
-	```
-- [PyPi](https://pypi.org/project/bayesian-optimization) (📥 1.5M / month):
-	```
-	pip install bayesian-optimization
-	```
-</details>
-<details><summary><b><a href="https://github.com/meta-pytorch/botorch">BoTorch</a></b> (🥇36 ·  ⭐ 3.7K · 📈) - Bayesian optimization in PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/meta-pytorch/botorch) (👨‍💻 180 · 🔀 520 · 📦 2K · 📋 650 - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/meta-pytorch/botorch) (👨‍💻 180 · 🔀 530 · 📦 2K · 📋 650 - 10% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/pytorch/botorch
 	```
-- [PyPi](https://pypi.org/project/botorch) (📥 550K / month):
+- [PyPi](https://pypi.org/project/botorch) (📥 510K / month):
 	```
 	pip install botorch
 	```
@@ -5137,30 +5143,42 @@ _Libraries for hyperparameter optimization and neural architecture search._
 	conda install -c conda-forge botorch
 	```
 </details>
-<details><summary><b><a href="https://github.com/meta/Ax">Ax</a></b> (🥈35 ·  ⭐ 2.9K · 📈) - Adaptive Experimentation Platform. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/bayesian-optimization/BayesianOptimization">Bayesian Optimization</a></b> (🥈35 ·  ⭐ 8.8K · 📉) - A Python implementation of global optimization with.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/bayesian-optimization/BayesianOptimization) (👨‍💻 65 · 🔀 1.6K · 📥 220 · 📦 4.3K · 📋 410 - 2% open · ⏱️ 21.12.2026):
+
+	```
+	git clone https://github.com/fmfn/BayesianOptimization
+	```
+- [PyPi](https://pypi.org/project/bayesian-optimization) (📥 980K / month):
+	```
+	pip install bayesian-optimization
+	```
+</details>
+<details><summary><b><a href="https://github.com/meta/Ax">Ax</a></b> (🥈35 ·  ⭐ 2.9K) - Adaptive Experimentation Platform. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
 - [GitHub](https://github.com/meta/Ax) (👨‍💻 230 · 🔀 400 · 📦 1.4K · 📋 900 - 3% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/facebook/Ax
 	```
-- [PyPi](https://pypi.org/project/ax-platform) (📥 180K / month):
+- [PyPi](https://pypi.org/project/ax-platform) (📥 170K / month):
 	```
 	pip install ax-platform
 	```
-- [Conda](https://anaconda.org/conda-forge/ax-platform) (📥 79K · ⏱️ 17.06.2026):
+- [Conda](https://anaconda.org/conda-forge/ax-platform) (📥 79K · ⏱️ 25.12.2026):
 	```
 	conda install -c conda-forge ax-platform
 	```
 </details>
 <details><summary><b><a href="https://github.com/hyperopt/hyperopt">Hyperopt</a></b> (🥈33 ·  ⭐ 7.6K) - Distributed Asynchronous Hyperparameter Optimization in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/hyperopt/hyperopt) (👨‍💻 110 · 🔀 950 · 📥 720 · 📦 23K · 📋 670 - 0% open · ⏱️ 15.07.2026):
+- [GitHub](https://github.com/hyperopt/hyperopt) (👨‍💻 110 · 🔀 960 · 📥 760 · 📦 23K · 📋 670 - 0% open · ⏱️ 15.07.2026):
 
 	```
 	git clone https://github.com/hyperopt/hyperopt
 	```
-- [PyPi](https://pypi.org/project/hyperopt) (📥 1.7M / month):
+- [PyPi](https://pypi.org/project/hyperopt) (📥 1.6M / month):
 	```
 	pip install hyperopt
 	```
@@ -5171,12 +5189,12 @@ _Libraries for hyperparameter optimization and neural architecture search._
 </details>
 <details><summary><b><a href="https://github.com/facebookresearch/nevergrad">nevergrad</a></b> (🥈33 ·  ⭐ 4.2K) - A Python toolbox for performing gradient-free optimization. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/facebookresearch/nevergrad) (👨‍💻 68 · 🔀 390 · 📦 1.3K · 📋 290 - 31% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/facebookresearch/nevergrad) (👨‍💻 68 · 🔀 400 · 📦 1.3K · 📋 290 - 31% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/facebookresearch/nevergrad
 	```
-- [PyPi](https://pypi.org/project/nevergrad) (📥 1.2M / month):
+- [PyPi](https://pypi.org/project/nevergrad) (📥 680K / month):
 	```
 	pip install nevergrad
 	```
@@ -5187,12 +5205,12 @@ _Libraries for hyperparameter optimization and neural architecture search._
 </details>
 <details><summary><b><a href="https://github.com/mljar/mljar-supervised">mljar-supervised</a></b> (🥉31 ·  ⭐ 3.3K) - Python package for AutoML on Tabular Data with Feature.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/mljar/mljar-supervised) (👨‍💻 31 · 🔀 450 · 📥 64 · 📦 180 · 📋 690 - 9% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/mljar/mljar-supervised) (👨‍💻 31 · 🔀 460 · 📥 65 · 📦 180 · 📋 690 - 9% open · ⏱️ 15.12.2026):
 
 	```
 	git clone https://github.com/mljar/mljar-supervised
 	```
-- [PyPi](https://pypi.org/project/mljar-supervised) (📥 7.9K / month):
+- [PyPi](https://pypi.org/project/mljar-supervised) (📥 7.2K / month):
 	```
 	pip install mljar-supervised
 	```
@@ -5201,26 +5219,26 @@ _Libraries for hyperparameter optimization and neural architecture search._
 	conda install -c conda-forge mljar-supervised
 	```
 </details>
-<details><summary><b><a href="https://github.com/autonomio/talos">Talos</a></b> (🥉29 ·  ⭐ 1.6K) - Hyperparameter experiments with Keras, TensorFlow and PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/autonomio/talos">Talos</a></b> (🥉28 ·  ⭐ 1.6K) - Hyperparameter experiments with Keras, TensorFlow and PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/autonomio/talos) (👨‍💻 24 · 🔀 260 · 📥 170 · 📦 210 · ⏱️ 13.11.2026):
+- [GitHub](https://github.com/autonomio/talos) (👨‍💻 24 · 🔀 260 · 📥 180 · 📦 210 · ⏱️ 13.11.2026):
 
 	```
 	git clone https://github.com/autonomio/talos
 	```
-- [PyPi](https://pypi.org/project/talos) (📥 550 / month):
+- [PyPi](https://pypi.org/project/talos) (📥 630 / month):
 	```
 	pip install talos
 	```
 </details>
-<details><summary><b><a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt">Sklearn-genetic-opt</a></b> (🥉27 ·  ⭐ 400) - Genetic-algorithm hyperparameter tuning and feature.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt">Sklearn-genetic-opt</a></b> (🥉28 ·  ⭐ 400) - Genetic-algorithm hyperparameter tuning and feature.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) (👨‍💻 64 · 🔀 150 · 📦 76 · 📋 130 - 3% open · ⏱️ 13.12.2026):
+- [GitHub](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) (👨‍💻 68 · 🔀 150 · 📦 76 · 📋 130 - 3% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/rodrigo-arenas/Sklearn-genetic-opt
 	```
-- [PyPi](https://pypi.org/project/sklearn-genetic-opt) (📥 5.4K / month):
+- [PyPi](https://pypi.org/project/sklearn-genetic-opt) (📥 4.3K / month):
 	```
 	pip install sklearn-genetic-opt
 	```
@@ -5232,7 +5250,7 @@ _Libraries for hyperparameter optimization and neural architecture search._
 	```
 	git clone https://github.com/automl/SMAC3
 	```
-- [PyPi](https://pypi.org/project/smac) (📥 25K / month):
+- [PyPi](https://pypi.org/project/smac) (📥 26K / month):
 	```
 	pip install smac
 	```
@@ -5243,12 +5261,12 @@ _Libraries for hyperparameter optimization and neural architecture search._
 </details>
 <details><summary><b><a href="https://github.com/hyperactive-project/Hyperactive">Hyperactive</a></b> (🥉22 ·  ⭐ 550) - A unified interface for optimization algorithms and experiments. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/hyperactive-project/Hyperactive) (👨‍💻 16 · 🔀 73 · 📥 740 · 📦 58 · 📋 110 - 20% open · ⏱️ 15.07.2026):
+- [GitHub](https://github.com/hyperactive-project/Hyperactive) (👨‍💻 16 · 🔀 73 · 📥 750 · 📦 58 · 📋 110 - 20% open · ⏱️ 15.07.2026):
 
 	```
 	git clone https://github.com/SimonBlanke/Hyperactive
 	```
-- [PyPi](https://pypi.org/project/hyperactive) (📥 4.7K / month):
+- [PyPi](https://pypi.org/project/hyperactive) (📥 4.1K / month):
 	```
 	pip install hyperactive
 	```
@@ -5257,7 +5275,7 @@ _Libraries for hyperparameter optimization and neural architecture search._
 
 - <b><a href="https://github.com/keras-team/keras-tuner">Keras Tuner</a></b> (🥉30 ·  ⭐ 2.9K · 💀) - A Hyperparameter Tuning Library for Keras. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/Neuraxio/Neuraxle">Neuraxle</a></b> (🥉21 ·  ⭐ 610 · 💀) - The worlds cleanest AutoML library - Do hyperparameter tuning.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/recogna-lab/opytimizer">opytimizer</a></b> (🥉17 ·  ⭐ 26) - Opytimizer is a Python library consisting of meta-heuristic.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/recogna-lab/opytimizer">opytimizer</a></b> (🥉19 ·  ⭐ 26) - Opytimizer is a Python library consisting of meta-heuristic.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 </details>
 <br>
 
@@ -5269,28 +5287,28 @@ _Libraries for automated machine learning._
 
 <details><summary><b><a href="https://github.com/autogluon/autogluon">AutoGluon</a></b> (🥇37 ·  ⭐ 11K) - Fast and Accurate ML in 3 Lines of Code. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/autogluon/autogluon) (👨‍💻 190 · 🔀 1.2K · 📦 1.3K · 📋 1.8K - 20% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/autogluon/autogluon) (👨‍💻 190 · 🔀 1.2K · 📦 1.3K · 📋 1.8K - 20% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/autogluon/autogluon
 	```
-- [PyPi](https://pypi.org/project/autogluon) (📥 37K / month):
+- [PyPi](https://pypi.org/project/autogluon) (📥 36K / month):
 	```
 	pip install autogluon
 	```
-- [Docker Hub](https://hub.docker.com/r/autogluon/autogluon) (📥 32K · ⭐ 20 · ⏱️ 16.06.2025):
+- [Docker Hub](https://hub.docker.com/r/autogluon/autogluon) (📥 33K · ⭐ 20 · ⏱️ 16.06.2025):
 	```
 	docker pull autogluon/autogluon
 	```
 </details>
-<details><summary><b><a href="https://github.com/microsoft/FLAML">FLAML</a></b> (🥈33 ·  ⭐ 4.4K) - A fast library for AutoML and tuning. Join our Discord:.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/microsoft/FLAML">FLAML</a></b> (🥈34 ·  ⭐ 4.4K) - A fast library for AutoML and tuning. Join our Discord:.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/microsoft/FLAML) (👨‍💻 130 · 🔀 600 · 📦 3.6K · 📋 580 - 13% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/microsoft/FLAML) (👨‍💻 150 · 🔀 630 · 📦 3.6K · 📋 590 - 13% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/microsoft/FLAML
 	```
-- [PyPi](https://pypi.org/project/flaml) (📥 430K / month):
+- [PyPi](https://pypi.org/project/flaml) (📥 400K / month):
 	```
 	pip install flaml
 	```
@@ -5329,12 +5347,12 @@ _Libraries for automated machine learning._
 </details>
 <details><summary><b><a href="https://github.com/shankarpandala/lazypredict">lazypredict</a></b> (🥈32 ·  ⭐ 3.4K) - Python AutoML toolkit for benchmarking classification,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/shankarpandala/lazypredict) (👨‍💻 24 · 🔀 370 · 📥 25 · 📦 1.4K · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/shankarpandala/lazypredict) (👨‍💻 24 · 🔀 370 · 📥 28 · 📦 1.4K · 📋 220 - 0% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/shankarpandala/lazypredict
 	```
-- [PyPi](https://pypi.org/project/lazypredict) (📥 11K / month):
+- [PyPi](https://pypi.org/project/lazypredict) (📥 12K / month):
 	```
 	pip install lazypredict
 	```
@@ -5343,14 +5361,14 @@ _Libraries for automated machine learning._
 	conda install -c conda-forge lazypredict
 	```
 </details>
-<details><summary><b><a href="https://github.com/aimclub/FEDOT">FEDOT</a></b> (🥉23 ·  ⭐ 720) - Automated modeling and machine learning framework FEDOT. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/aimclub/FEDOT">FEDOT</a></b> (🥉24 ·  ⭐ 730) - Automated modeling and machine learning framework FEDOT. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/aimclub/FEDOT) (👨‍💻 46 · 🔀 100 · 📦 66 · 📋 580 - 12% open · ⏱️ 07.12.2026):
+- [GitHub](https://github.com/aimclub/FEDOT) (👨‍💻 46 · 🔀 100 · 📦 66 · 📋 590 - 12% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/nccr-itmo/FEDOT
 	```
-- [PyPi](https://pypi.org/project/fedot) (📥 1.1K / month):
+- [PyPi](https://pypi.org/project/fedot) (📥 1.2K / month):
 	```
 	pip install fedot
 	```
@@ -5362,7 +5380,7 @@ _Libraries for automated machine learning._
 	```
 	git clone https://github.com/ScottfreeLLC/AlphaPy
 	```
-- [PyPi](https://pypi.org/project/alphapy) (📥 160 / month):
+- [PyPi](https://pypi.org/project/alphapy) (📥 180 / month):
 	```
 	pip install alphapy
 	```
@@ -5374,7 +5392,7 @@ _Libraries for automated machine learning._
 	```
 	git clone https://github.com/mindsdb/lightwood
 	```
-- [PyPi](https://pypi.org/project/lightwood) (📥 6.2K / month):
+- [PyPi](https://pypi.org/project/lightwood) (📥 7.1K / month):
 	```
 	pip install lightwood
 	```
@@ -5394,30 +5412,18 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 
 <details><summary><b><a href="https://github.com/shap/shap">shap</a></b> (🥇43 ·  ⭐ 26K) - A game theoretic approach to explain the output of any machine learning model. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/shap/shap) (👨‍💻 340 · 🔀 3.8K · 📦 39K · 📋 2.9K - 18% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/shap/shap) (👨‍💻 350 · 🔀 3.8K · 📦 39K · 📋 2.9K - 18% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/slundberg/shap
 	```
-- [PyPi](https://pypi.org/project/shap) (📥 9.9M / month):
+- [PyPi](https://pypi.org/project/shap) (📥 9.7M / month):
 	```
 	pip install shap
 	```
 - [Conda](https://anaconda.org/conda-forge/shap) (📥 12M · ⏱️ 03.12.2026):
 	```
 	conda install -c conda-forge shap
-	```
-</details>
-<details><summary><b><a href="https://github.com/lutzroeder/netron">Netron</a></b> (🥇36 ·  ⭐ 34K) - Visualizer for neural network, deep learning and machine learning.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/lutzroeder/netron) (🔀 3.2K · 📥 480K · 📦 24 · 📋 1.3K - 1% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/lutzroeder/netron
-	```
-- [PyPi](https://pypi.org/project/netron) (📥 87K / month):
-	```
-	pip install netron
 	```
 </details>
 <details><summary><b><a href="https://github.com/arviz-devs/arviz">arviz</a></b> (🥇36 ·  ⭐ 1.9K) - Exploratory analysis of Bayesian models with Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
@@ -5427,7 +5433,7 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/arviz-devs/arviz
 	```
-- [PyPi](https://pypi.org/project/arviz) (📥 2.5M / month):
+- [PyPi](https://pypi.org/project/arviz) (📥 2.4M / month):
 	```
 	pip install arviz
 	```
@@ -5436,14 +5442,26 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	conda install -c conda-forge arviz
 	```
 </details>
+<details><summary><b><a href="https://github.com/lutzroeder/netron">Netron</a></b> (🥇35 ·  ⭐ 34K · 📉) - Visualizer for neural network, deep learning and machine.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/lutzroeder/netron) (🔀 3.2K · 📥 500K · 📦 24 · 📋 1.3K - 1% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/lutzroeder/netron
+	```
+- [PyPi](https://pypi.org/project/netron) (📥 82K / month):
+	```
+	pip install netron
+	```
+</details>
 <details><summary><b><a href="https://github.com/meta-pytorch/captum">Captum</a></b> (🥇35 ·  ⭐ 5.7K) - Model interpretability and understanding for PyTorch. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/meta-pytorch/captum) (👨‍💻 160 · 🔀 580 · 📦 3.8K · 📋 590 - 7% open · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/meta-pytorch/captum) (👨‍💻 160 · 🔀 590 · 📦 3.9K · 📋 600 - 7% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pytorch/captum
 	```
-- [PyPi](https://pypi.org/project/captum) (📥 360K / month):
+- [PyPi](https://pypi.org/project/captum) (📥 320K / month):
 	```
 	pip install captum
 	```
@@ -5454,12 +5472,12 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 </details>
 <details><summary><b><a href="https://github.com/py-why/dowhy">DoWhy</a></b> (🥈32 ·  ⭐ 8.5K) - DoWhy is a Python library for causal inference that supports explicit.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/py-why/dowhy) (👨‍💻 130 · 🔀 1.1K · 📥 57 · 📦 830 · 📋 640 - 23% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/py-why/dowhy) (👨‍💻 130 · 🔀 1.1K · 📥 57 · 📦 830 · 📋 640 - 23% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/py-why/dowhy
 	```
-- [PyPi](https://pypi.org/project/dowhy) (📥 160K / month):
+- [PyPi](https://pypi.org/project/dowhy) (📥 140K / month):
 	```
 	pip install dowhy
 	```
@@ -5475,14 +5493,14 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/interpretml/interpret
 	```
-- [PyPi](https://pypi.org/project/interpret) (📥 180K / month):
+- [PyPi](https://pypi.org/project/interpret) (📥 150K / month):
 	```
 	pip install interpret
 	```
 </details>
 <details><summary><b><a href="https://github.com/huggingface/evaluate">evaluate</a></b> (🥈32 ·  ⭐ 2.5K) - Evaluate: A library for easily evaluating machine learning models.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/huggingface/evaluate) (👨‍💻 140 · 🔀 400 · 📦 27K · 📋 360 - 58% open · ⏱️ 06.10.2026):
+- [GitHub](https://github.com/huggingface/evaluate) (👨‍💻 140 · 🔀 420 · 📦 27K · 📋 370 - 58% open · ⏱️ 06.10.2026):
 
 	```
 	git clone https://github.com/huggingface/evaluate
@@ -5492,19 +5510,7 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	pip install evaluate
 	```
 </details>
-<details><summary><b><a href="https://github.com/MAIF/shapash">shapash</a></b> (🥈31 ·  ⭐ 3.3K) - Shapash: User-friendly Explainability and Interpretability to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/MAIF/shapash) (👨‍💻 54 · 🔀 390 · 📦 200 · 📋 310 - 9% open · ⏱️ 11.12.2026):
-
-	```
-	git clone https://github.com/MAIF/shapash
-	```
-- [PyPi](https://pypi.org/project/shapash) (📥 4.5K / month):
-	```
-	pip install shapash
-	```
-</details>
-<details><summary><b><a href="https://github.com/ndif-team/nnsight">nnsight</a></b> (🥈31 ·  ⭐ 1.2K) - The nnsight package enables interpreting and manipulating the internals.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ndif-team/nnsight">nnsight</a></b> (🥈32 ·  ⭐ 1.2K) - The nnsight package enables interpreting and manipulating the internals.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/ndif-team/nnsight) (👨‍💻 50 · 🔀 150 · 📦 340 · 📋 280 - 4% open · ⏱️ 23.11.2026):
 
@@ -5516,14 +5522,26 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	pip install nnsight
 	```
 </details>
+<details><summary><b><a href="https://github.com/MAIF/shapash">shapash</a></b> (🥈31 ·  ⭐ 3.3K) - Shapash: User-friendly Explainability and Interpretability to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/MAIF/shapash) (👨‍💻 54 · 🔀 390 · 📦 200 · 📋 310 - 9% open · ⏱️ 11.12.2026):
+
+	```
+	git clone https://github.com/MAIF/shapash
+	```
+- [PyPi](https://pypi.org/project/shapash) (📥 4.1K / month):
+	```
+	pip install shapash
+	```
+</details>
 <details><summary><b><a href="https://github.com/fairlearn/fairlearn">fairlearn</a></b> (🥈30 ·  ⭐ 2.3K) - A Python package to assess and improve fairness of machine.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/fairlearn/fairlearn) (👨‍💻 140 · 🔀 570 · 📦 3 · 📋 560 - 17% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/fairlearn/fairlearn) (👨‍💻 140 · 🔀 580 · 📦 3 · 📋 560 - 18% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/fairlearn/fairlearn
 	```
-- [PyPi](https://pypi.org/project/fairlearn) (📥 150K / month):
+- [PyPi](https://pypi.org/project/fairlearn) (📥 160K / month):
 	```
 	pip install fairlearn
 	```
@@ -5539,7 +5557,7 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/bmabey/pyLDAvis
 	```
-- [PyPi](https://pypi.org/project/pyldavis) (📥 91K / month):
+- [PyPi](https://pypi.org/project/pyldavis) (📥 76K / month):
 	```
 	pip install pyldavis
 	```
@@ -5550,24 +5568,24 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 </details>
 <details><summary><b><a href="https://github.com/csinva/imodels">imodels</a></b> (🥈29 ·  ⭐ 1.6K) - Interpretable ML package for concise, transparent, and accurate.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/csinva/imodels) (👨‍💻 41 · 🔀 150 · 📥 25 · 📦 170 · 📋 110 - 4% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/csinva/imodels) (👨‍💻 45 · 🔀 160 · 📥 31 · 📦 170 · 📋 110 - 4% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/csinva/imodels
 	```
-- [PyPi](https://pypi.org/project/imodels) (📥 26K / month):
+- [PyPi](https://pypi.org/project/imodels) (📥 25K / month):
 	```
 	pip install imodels
 	```
 </details>
 <details><summary><b><a href="https://github.com/parrt/dtreeviz">dtreeviz</a></b> (🥈27 ·  ⭐ 3.2K · 💤) - A python library for decision tree visualization and model.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/parrt/dtreeviz) (👨‍💻 29 · 🔀 330 · 📦 1.6K · 📋 210 - 34% open · ⏱️ 02.01.2026):
+- [GitHub](https://github.com/parrt/dtreeviz) (👨‍💻 29 · 🔀 340 · 📦 1.6K · 📋 210 - 34% open · ⏱️ 02.01.2026):
 
 	```
 	git clone https://github.com/parrt/dtreeviz
 	```
-- [PyPi](https://pypi.org/project/dtreeviz) (📥 56K / month):
+- [PyPi](https://pypi.org/project/dtreeviz) (📥 51K / month):
 	```
 	pip install dtreeviz
 	```
@@ -5583,11 +5601,11 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/oegedijk/explainerdashboard
 	```
-- [PyPi](https://pypi.org/project/explainerdashboard) (📥 57K / month):
+- [PyPi](https://pypi.org/project/explainerdashboard) (📥 55K / month):
 	```
 	pip install explainerdashboard
 	```
-- [Conda](https://anaconda.org/conda-forge/explainerdashboard) (📥 98K · ⏱️ 09.02.2026):
+- [Conda](https://anaconda.org/conda-forge/explainerdashboard) (📥 99K · ⏱️ 09.02.2026):
 	```
 	conda install -c conda-forge explainerdashboard
 	```
@@ -5648,22 +5666,6 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	pip install tensorflow-model-analysis
 	```
 </details>
-<details><summary><b><a href="https://github.com/PAIR-code/lit">LIT</a></b> (🥉24 ·  ⭐ 3.7K) - The Learning Interpretability Tool: Interactively analyze ML models to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/PAIR-code/lit) (👨‍💻 45 · 🔀 360 · 📋 140 - 37% open · ⏱️ 18.12.2026):
-
-	```
-	git clone https://github.com/PAIR-code/lit
-	```
-- [PyPi](https://pypi.org/project/lit-nlp) (📥 5.1K / month):
-	```
-	pip install lit-nlp
-	```
-- [Conda](https://anaconda.org/conda-forge/lit-nlp) (📥 170K · ⏱️ 22.04.2025):
-	```
-	conda install -c conda-forge lit-nlp
-	```
-</details>
 <details><summary><b><a href="https://github.com/Trusted-AI/AIX360">Explainability 360</a></b> (🥉24 ·  ⭐ 1.8K) - Interpretability and explainability of data and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/Trusted-AI/AIX360) (👨‍💻 43 · 🔀 320 · 📦 180 · 📋 79 - 56% open · ⏱️ 05.09.2026):
@@ -5671,9 +5673,25 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/Trusted-AI/AIX360
 	```
-- [PyPi](https://pypi.org/project/aix360) (📥 2.2K / month):
+- [PyPi](https://pypi.org/project/aix360) (📥 2.1K / month):
 	```
 	pip install aix360
+	```
+</details>
+<details><summary><b><a href="https://github.com/PAIR-code/lit">LIT</a></b> (🥉23 ·  ⭐ 3.7K) - The Learning Interpretability Tool: Interactively analyze ML models to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/PAIR-code/lit) (👨‍💻 45 · 🔀 360 · 📋 140 - 37% open · ⏱️ 18.12.2026):
+
+	```
+	git clone https://github.com/PAIR-code/lit
+	```
+- [PyPi](https://pypi.org/project/lit-nlp) (📥 4.4K / month):
+	```
+	pip install lit-nlp
+	```
+- [Conda](https://anaconda.org/conda-forge/lit-nlp) (📥 170K · ⏱️ 22.04.2025):
+	```
+	conda install -c conda-forge lit-nlp
 	```
 </details>
 <details><summary><b><a href="https://github.com/TeamHG-Memex/eli5">eli5</a></b> (🥉22 ·  ⭐ 2.9K · 💤) - A library for debugging/inspecting machine learning classifiers and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -5683,7 +5701,7 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/TeamHG-Memex/eli5
 	```
-- [PyPi](https://pypi.org/project/eli5) (📥 80K / month):
+- [PyPi](https://pypi.org/project/eli5) (📥 79K / month):
 	```
 	pip install eli5
 	```
@@ -5706,12 +5724,12 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 </details>
 <details><summary><b><a href="https://github.com/PAIR-code/what-if-tool">What-If Tool</a></b> (🥉21 ·  ⭐ 1K) - Source code/webpage/demos for the What-If Tool. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/PAIR-code/what-if-tool) (👨‍💻 21 · 🔀 180 · 📦 2 · 📋 130 - 55% open · ⏱️ 21.09.2026):
+- [GitHub](https://github.com/PAIR-code/what-if-tool) (👨‍💻 21 · 🔀 180 · 📦 2 · 📋 130 - 56% open · ⏱️ 21.09.2026):
 
 	```
 	git clone https://github.com/PAIR-code/what-if-tool
 	```
-- [PyPi](https://pypi.org/project/witwidget) (📥 7.2K / month):
+- [PyPi](https://pypi.org/project/witwidget) (📥 6.8K / month):
 	```
 	pip install witwidget
 	```
@@ -5719,19 +5737,19 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	conda install -c conda-forge tensorboard-plugin-wit
 	```
-- [npm](https://www.npmjs.com/package/wit-widget) (📥 540 / month):
+- [npm](https://www.npmjs.com/package/wit-widget) (📥 700 / month):
 	```
 	npm install wit-widget
 	```
 </details>
 <details><summary><b><a href="https://github.com/understandable-machine-intelligence-lab/Quantus">Quantus</a></b> (🥉21 ·  ⭐ 680) - [JMLR 2023] Quantus is an eXplainable AI toolkit for responsible.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/understandable-machine-intelligence-lab/Quantus) (👨‍💻 28 · 🔀 96 · 📥 480 · 📦 82 · 📋 150 - 39% open · ⏱️ 27.11.2026):
+- [GitHub](https://github.com/understandable-machine-intelligence-lab/Quantus) (👨‍💻 28 · 🔀 97 · 📥 480 · 📦 82 · 📋 150 - 39% open · ⏱️ 27.11.2026):
 
 	```
 	git clone https://github.com/understandable-machine-intelligence-lab/quantus
 	```
-- [PyPi](https://pypi.org/project/quantus) (📥 1.7K / month):
+- [PyPi](https://pypi.org/project/quantus) (📥 1.5K / month):
 	```
 	pip install quantus
 	```
@@ -5743,19 +5761,19 @@ _Libraries to visualize, explain, debug, evaluate, and interpret machine learnin
 	```
 	git clone https://github.com/tensorflow/fairness-indicators
 	```
-- [PyPi](https://pypi.org/project/fairness-indicators) (📥 370 / month):
+- [PyPi](https://pypi.org/project/fairness-indicators) (📥 440 / month):
 	```
 	pip install fairness-indicators
 	```
 </details>
 <details><summary><b><a href="https://github.com/explainX/explainx">ExplainX.ai</a></b> (🥉16 ·  ⭐ 460) - Explain & debug any blackbox machine learning model with a single.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/explainX/explainx) (👨‍💻 6 · 🔀 59 · 📥 33 · 📦 7 · 📋 31 - 6% open · ⏱️ 13.07.2026):
+- [GitHub](https://github.com/explainX/explainx) (👨‍💻 6 · 🔀 60 · 📥 33 · 📦 7 · 📋 31 - 6% open · ⏱️ 13.07.2026):
 
 	```
 	git clone https://github.com/explainX/explainx
 	```
-- [PyPi](https://pypi.org/project/explainx) (📥 200 / month):
+- [PyPi](https://pypi.org/project/explainx) (📥 180 / month):
 	```
 	pip install explainx
 	```
@@ -5783,24 +5801,24 @@ _Libraries for identifying and estimating causal relationships in data._
 
 <details><summary><b><a href="https://github.com/pgmpy/pgmpy">pgmpy</a></b> (🥇36 ·  ⭐ 3.4K) - Python Toolkit for Causal and Probabilistic Reasoning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/pgmpy/pgmpy) (👨‍💻 260 · 🔀 1.2K · 📥 1.3K · 📦 1.9K · 📋 1.6K - 29% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pgmpy/pgmpy) (👨‍💻 270 · 🔀 1.3K · 📥 1.4K · 📦 1.9K · 📋 1.6K - 29% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/pgmpy/pgmpy
 	```
-- [PyPi](https://pypi.org/project/pgmpy) (📥 280K / month):
+- [PyPi](https://pypi.org/project/pgmpy) (📥 310K / month):
 	```
 	pip install pgmpy
 	```
 </details>
-<details><summary><b><a href="https://github.com/uber/causalml">causalml</a></b> (🥈30 ·  ⭐ 6.1K) - Uplift modeling and causal inference with machine learning.. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/uber/causalml">causalml</a></b> (🥈31 ·  ⭐ 6.1K) - Uplift modeling and causal inference with machine learning.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/uber/causalml) (👨‍💻 110 · 🔀 920 · 📦 350 · 📋 520 - 3% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/uber/causalml) (👨‍💻 130 · 🔀 940 · 📦 350 · 📋 670 - 2% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/uber/causalml
 	```
-- [PyPi](https://pypi.org/project/causalml) (📥 78K / month):
+- [PyPi](https://pypi.org/project/causalml) (📥 64K / month):
 	```
 	pip install causalml
 	```
@@ -5819,7 +5837,7 @@ _Libraries for identifying and estimating causal relationships in data._
 </details>
 <details><summary><b><a href="https://github.com/pymc-labs/CausalPy">CausalPy</a></b> (🥈30 ·  ⭐ 1.2K) - A Python package for causal inference in quasi-experimental settings. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/pymc-labs/CausalPy) (👨‍💻 58 · 🔀 130 · 📦 29 · 📋 600 - 24% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pymc-labs/CausalPy) (👨‍💻 58 · 🔀 140 · 📦 29 · 📋 610 - 24% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pymc-labs/CausalPy
@@ -5829,50 +5847,50 @@ _Libraries for identifying and estimating causal relationships in data._
 	pip install causalpy
 	```
 </details>
-<details><summary><b><a href="https://github.com/jakobrunge/tigramite">tigramite</a></b> (🥉27 ·  ⭐ 1.8K · 📈) - Tigramite is a python package for causal inference with a.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/jakobrunge/tigramite">tigramite</a></b> (🥉27 ·  ⭐ 1.8K) - Tigramite is a python package for causal inference with a focus.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/jakobrunge/tigramite) (👨‍💻 22 · 🔀 320 · 📦 170 · 📋 230 - 0% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/jakobrunge/tigramite) (👨‍💻 22 · 🔀 320 · 📦 170 · 📋 230 - 0% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/jakobrunge/tigramite
 	```
-- [PyPi](https://pypi.org/project/tigramite) (📥 38K / month):
+- [PyPi](https://pypi.org/project/tigramite) (📥 37K / month):
 	```
 	pip install tigramite
 	```
 </details>
 <details><summary><b><a href="https://github.com/cdt15/lingam">lingam</a></b> (🥉25 ·  ⭐ 520) - Python package for causal discovery based on LiNGAM. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/cdt15/lingam) (👨‍💻 19 · 🔀 79 · 📥 640 · 📦 210 · 📋 71 - 53% open · ⏱️ 28.11.2026):
+- [GitHub](https://github.com/cdt15/lingam) (👨‍💻 19 · 🔀 80 · 📥 650 · 📦 210 · 📋 71 - 53% open · ⏱️ 28.11.2026):
 
 	```
 	git clone https://github.com/cdt15/lingam
 	```
-- [PyPi](https://pypi.org/project/lingam) (📥 41K / month):
+- [PyPi](https://pypi.org/project/lingam) (📥 40K / month):
 	```
 	pip install lingam
 	```
 </details>
 <details><summary><b><a href="https://github.com/py-why/causal-learn">causal-learn</a></b> (🥉24 ·  ⭐ 1.8K) - Causal Discovery in Python. Learning causality from data. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/py-why/causal-learn) (👨‍💻 64 · 🔀 280 · 📋 140 - 41% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/py-why/causal-learn) (👨‍💻 64 · 🔀 290 · 📋 140 - 42% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/py-why/causal-learn
 	```
-- [PyPi](https://pypi.org/project/causal-learn) (📥 280K / month):
+- [PyPi](https://pypi.org/project/causal-learn) (📥 250K / month):
 	```
 	pip install causal-learn
 	```
 </details>
-<details><summary><b><a href="https://github.com/DoubleML/doubleml-for-py">DoubleML</a></b> (🥉24 ·  ⭐ 810) - DoubleML - Double Machine Learning in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/DoubleML/doubleml-for-py">DoubleML</a></b> (🥉24 ·  ⭐ 820) - DoubleML - Double Machine Learning in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/DoubleML/doubleml-for-py) (👨‍💻 30 · 🔀 140 · 📥 710 · 📋 130 - 14% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/DoubleML/doubleml-for-py) (👨‍💻 31 · 🔀 150 · 📥 720 · 📋 130 - 18% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/DoubleML/doubleml-for-py
 	```
-- [PyPi](https://pypi.org/project/doubleml) (📥 51K / month):
+- [PyPi](https://pypi.org/project/doubleml) (📥 47K / month):
 	```
 	pip install doubleml
 	```
@@ -5884,7 +5902,7 @@ _Libraries for identifying and estimating causal relationships in data._
 	```
 	git clone https://github.com/BiomedSciAI/causallib
 	```
-- [PyPi](https://pypi.org/project/causallib) (📥 900K / month):
+- [PyPi](https://pypi.org/project/causallib) (📥 780K / month):
 	```
 	pip install causallib
 	```
@@ -5897,14 +5915,14 @@ _Libraries for identifying and estimating causal relationships in data._
 
 _Libraries to track, manage, and reproduce machine learning experiments._
 
-<details><summary><b><a href="https://github.com/mlflow/mlflow">mlflow</a></b> (🥇47 ·  ⭐ 30K · 📉) - The open source AI engineering platform for agents, LLMs, and ML.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/mlflow/mlflow">mlflow</a></b> (🥇47 ·  ⭐ 31K) - The open source AI engineering platform for agents, LLMs, and ML.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/mlflow/mlflow) (👨‍💻 1.3K · 🔀 6.7K · 📥 3.4K · 📦 71K · 📋 6.4K - 15% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/mlflow/mlflow) (👨‍💻 1.3K · 🔀 6.7K · 📥 2.9K · 📦 71K · 📋 6.5K - 15% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/mlflow/mlflow
 	```
-- [PyPi](https://pypi.org/project/mlflow) (📥 22M / month):
+- [PyPi](https://pypi.org/project/mlflow) (📥 21M / month):
 	```
 	pip install mlflow
 	```
@@ -5915,12 +5933,12 @@ _Libraries to track, manage, and reproduce machine learning experiments._
 </details>
 <details><summary><b><a href="https://github.com/wandb/wandb">wandb client</a></b> (🥇44 ·  ⭐ 11K) - The AI developer platform. Use Weights & Biases to train and fine-.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/wandb/wandb) (👨‍💻 270 · 🔀 940 · 📥 2.4K · 📦 92K · 📋 3.9K - 13% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/wandb/wandb) (👨‍💻 270 · 🔀 940 · 📥 2.4K · 📦 92K · 📋 4K - 13% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/wandb/client
 	```
-- [PyPi](https://pypi.org/project/wandb) (📥 17M / month):
+- [PyPi](https://pypi.org/project/wandb) (📥 16M / month):
 	```
 	pip install wandb
 	```
@@ -5936,23 +5954,23 @@ _Libraries to track, manage, and reproduce machine learning experiments._
 	```
 	git clone https://github.com/tensorflow/tensorboard
 	```
-- [PyPi](https://pypi.org/project/tensorboard) (📥 17M / month):
+- [PyPi](https://pypi.org/project/tensorboard) (📥 16M / month):
 	```
 	pip install tensorboard
 	```
-- [Conda](https://anaconda.org/conda-forge/tensorboard) (📥 9.2M · ⏱️ 02.10.2026):
+- [Conda](https://anaconda.org/conda-forge/tensorboard) (📥 9.3M · ⏱️ 02.10.2026):
 	```
 	conda install -c conda-forge tensorboard
 	```
 </details>
 <details><summary><b><a href="https://github.com/clearml/clearml">ClearML</a></b> (🥈35 ·  ⭐ 7K) - ClearML - Auto-Magical CI/CD to streamline your AI workload... <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/clearml/clearml) (👨‍💻 130 · 🔀 820 · 📥 4.3K · 📦 2K · 📋 1.2K - 34% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/clearml/clearml) (👨‍💻 130 · 🔀 830 · 📥 4.3K · 📦 2K · 📋 1.3K - 34% open · ⏱️ 15.12.2026):
 
 	```
 	git clone https://github.com/allegroai/clearml
 	```
-- [PyPi](https://pypi.org/project/clearml) (📥 660K / month):
+- [PyPi](https://pypi.org/project/clearml) (📥 630K / month):
 	```
 	pip install clearml
 	```
@@ -5968,7 +5986,7 @@ _Libraries to track, manage, and reproduce machine learning experiments._
 	```
 	git clone https://github.com/lanpa/tensorboardX
 	```
-- [PyPi](https://pypi.org/project/tensorboardX) (📥 6.7M / month):
+- [PyPi](https://pypi.org/project/tensorboardX) (📥 6.5M / month):
 	```
 	pip install tensorboardX
 	```
@@ -5984,25 +6002,13 @@ _Libraries to track, manage, and reproduce machine learning experiments._
 	```
 	git clone https://github.com/aimhubio/aim
 	```
-- [PyPi](https://pypi.org/project/aim) (📥 74K / month):
+- [PyPi](https://pypi.org/project/aim) (📥 66K / month):
 	```
 	pip install aim
 	```
 - [Conda](https://anaconda.org/conda-forge/aim) (📥 200K · ⏱️ 17.12.2026):
 	```
 	conda install -c conda-forge aim
-	```
-</details>
-<details><summary><b><a href="https://github.com/stared/livelossplot">livelossplot</a></b> (🥉27 ·  ⭐ 1.3K) - Live training loss plot in Jupyter Notebook for Keras,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/stared/livelossplot) (👨‍💻 20 · 🔀 140 · 📥 36 · 📦 1.9K · ⏱️ 07.12.2026):
-
-	```
-	git clone https://github.com/stared/livelossplot
-	```
-- [PyPi](https://pypi.org/project/livelossplot) (📥 10K / month):
-	```
-	pip install livelossplot
 	```
 </details>
 <details><summary><b><a href="https://github.com/google/ml-metadata">ml-metadata</a></b> (🥉27 ·  ⭐ 690) - For recording and retrieving metadata associated with ML.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
@@ -6015,6 +6021,18 @@ _Libraries to track, manage, and reproduce machine learning experiments._
 - [PyPi](https://pypi.org/project/ml-metadata) (📥 32K / month):
 	```
 	pip install ml-metadata
+	```
+</details>
+<details><summary><b><a href="https://github.com/stared/livelossplot">livelossplot</a></b> (🥉26 ·  ⭐ 1.3K) - Live training loss plot in Jupyter Notebook for Keras,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1E" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/stared/livelossplot) (👨‍💻 20 · 🔀 140 · 📥 37 · 📦 1.9K · ⏱️ 07.12.2026):
+
+	```
+	git clone https://github.com/stared/livelossplot
+	```
+- [PyPi](https://pypi.org/project/livelossplot) (📥 6.9K / month):
+	```
+	pip install livelossplot
 	```
 </details>
 <details><summary>Show 5 hidden projects...</summary>
@@ -6033,30 +6051,30 @@ _Libraries to track, manage, and reproduce machine learning experiments._
 
 _Libraries to orchestrate, automate, and manage machine learning workflows and pipelines._
 
-<details><summary><b><a href="https://github.com/treeverse/dvc">DVC</a></b> (🥇40 ·  ⭐ 16K) - Data Versioning and ML Experiments. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/treeverse/dvc">DVC</a></b> (🥇41 ·  ⭐ 16K) - Data Versioning and ML Experiments. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/treeverse/dvc) (👨‍💻 340 · 🔀 1.4K · 📦 25K · 📋 4.9K - 4% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/treeverse/dvc) (👨‍💻 340 · 🔀 1.4K · 📦 25K · 📋 4.9K - 4% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/iterative/dvc
 	```
-- [PyPi](https://pypi.org/project/dvc) (📥 1.9M / month):
+- [PyPi](https://pypi.org/project/dvc) (📥 1.8M / month):
 	```
 	pip install dvc
 	```
-- [Conda](https://anaconda.org/conda-forge/dvc) (📥 4M · ⏱️ 31.03.2026):
+- [Conda](https://anaconda.org/conda-forge/dvc) (📥 4M · ⏱️ 25.12.2026):
 	```
 	conda install -c conda-forge dvc
 	```
 </details>
 <details><summary><b><a href="https://github.com/kubeflow/pipelines">Kubeflow Pipelines</a></b> (🥈39 ·  ⭐ 4.3K) - Machine Learning Pipelines for Kubeflow. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/kubeflow/pipelines) (👨‍💻 600 · 🔀 2.2K · 📦 27 · 📋 4.9K - 7% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/kubeflow/pipelines) (👨‍💻 600 · 🔀 2.2K · 📦 27 · 📋 4.9K - 7% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/kubeflow/pipelines
 	```
-- [PyPi](https://pypi.org/project/kfp) (📥 13M / month):
+- [PyPi](https://pypi.org/project/kfp) (📥 12M / month):
 	```
 	pip install kfp
 	```
@@ -6067,12 +6085,12 @@ _Libraries to orchestrate, automate, and manage machine learning workflows and p
 </details>
 <details><summary><b><a href="https://github.com/Netflix/metaflow">Metaflow</a></b> (🥈38 ·  ⭐ 10K) - Build, Manage and Deploy AI/ML Systems. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Netflix/metaflow) (👨‍💻 160 · 🔀 1.4K · 📦 1K · 📋 970 - 38% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/Netflix/metaflow) (👨‍💻 160 · 🔀 1.4K · 📦 1K · 📋 990 - 40% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/Netflix/metaflow
 	```
-- [PyPi](https://pypi.org/project/metaflow) (📥 530K / month):
+- [PyPi](https://pypi.org/project/metaflow) (📥 510K / month):
 	```
 	pip install metaflow
 	```
@@ -6083,12 +6101,12 @@ _Libraries to orchestrate, automate, and manage machine learning workflows and p
 </details>
 <details><summary><b><a href="https://github.com/zenml-io/zenml">zenml</a></b> (🥉36 ·  ⭐ 5.7K) - ZenML : One AI Platform from Pipelines to Agents. https://zenml.io. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/zenml-io/zenml) (👨‍💻 160 · 🔀 680 · 📦 1.5K · 📋 730 - 19% open · ⏱️ 17.12.2026):
+- [GitHub](https://github.com/zenml-io/zenml) (👨‍💻 160 · 🔀 690 · 📦 1.5K · 📋 730 - 19% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/zenml-io/zenml
 	```
-- [PyPi](https://pypi.org/project/zenml) (📥 210K / month):
+- [PyPi](https://pypi.org/project/zenml) (📥 170K / month):
 	```
 	pip install zenml
 	```
@@ -6099,7 +6117,7 @@ _Libraries to orchestrate, automate, and manage machine learning workflows and p
 </details>
 <details><summary><b><a href="https://github.com/snakemake/snakemake">snakemake</a></b> (🥉35 ·  ⭐ 2.9K) - This is the development home of the workflow management system.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/snakemake/snakemake) (👨‍💻 420 · 🔀 670 · 📦 2.8K · 📋 2.2K - 45% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/snakemake/snakemake) (👨‍💻 420 · 🔀 680 · 📦 2.8K · 📋 2.2K - 45% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/snakemake/snakemake
@@ -6115,28 +6133,28 @@ _Libraries to orchestrate, automate, and manage machine learning workflows and p
 </details>
 <details><summary><b><a href="https://github.com/flyteorg/flyte">flyte</a></b> (🥉34 ·  ⭐ 7.8K) - Type-safe, distributed orchestration of agents, ML pipelines, and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/flyteorg/flyte) (👨‍💻 370 · 🔀 930 · 📥 710K · 📦 5 · 📋 3.9K - 4% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/flyteorg/flyte) (👨‍💻 380 · 🔀 940 · 📥 710K · 📦 5 · 📋 3.9K - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/flyteorg/flyte
 	```
-- [PyPi](https://pypi.org/project/flyte) (📥 410K / month):
+- [PyPi](https://pypi.org/project/flyte) (📥 380K / month):
 	```
 	pip install flyte
 	```
-- [Conda](https://anaconda.org/conda-forge/flyte) (📥 330 · ⏱️ 14.12.2026):
+- [Conda](https://anaconda.org/conda-forge/flyte) (📥 420 · ⏱️ 14.12.2026):
 	```
 	conda install -c conda-forge flyte
 	```
 </details>
 <details><summary><b><a href="https://github.com/m3dev/gokart">gokart</a></b> (🥉28 ·  ⭐ 340) - Gokart solves reproducibility, task dependencies, constraints of good code,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/m3dev/gokart) (👨‍💻 50 · 🔀 64 · 📦 85 · 📋 130 - 6% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/m3dev/gokart) (👨‍💻 52 · 🔀 66 · 📦 85 · 📋 140 - 7% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/m3dev/gokart
 	```
-- [PyPi](https://pypi.org/project/gokart) (📥 12K / month):
+- [PyPi](https://pypi.org/project/gokart) (📥 10K / month):
 	```
 	pip install gokart
 	```
@@ -6155,7 +6173,7 @@ _Libraries to serialize models to files, convert between a variety of model form
 
 <details><summary><b><a href="https://github.com/streamlit/streamlit">Streamlit</a></b> (🥇48 ·  ⭐ 47K) - Streamlit The agent-native framework for data apps and dashboards. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/streamlit/streamlit) (👨‍💻 340 · 🔀 4.5K · 📦 1M · 📋 6.3K - 15% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/streamlit/streamlit) (👨‍💻 340 · 🔀 4.5K · 📦 1M · 📋 6.3K - 15% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/streamlit/streamlit
@@ -6167,7 +6185,7 @@ _Libraries to serialize models to files, convert between a variety of model form
 </details>
 <details><summary><b><a href="https://github.com/onnx/onnx">onnx</a></b> (🥇44 ·  ⭐ 22K) - Open standard for machine learning interoperability. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/onnx/onnx) (👨‍💻 490 · 🔀 4.1K · 📥 37K · 📦 57K · 📋 3.3K - 5% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/onnx/onnx) (👨‍💻 500 · 🔀 4.1K · 📥 37K · 📦 58K · 📋 3.3K - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/onnx/onnx
@@ -6176,7 +6194,7 @@ _Libraries to serialize models to files, convert between a variety of model form
 	```
 	pip install onnx
 	```
-- [Conda](https://anaconda.org/conda-forge/onnx) (📥 4M · ⏱️ 21.12.2026):
+- [Conda](https://anaconda.org/conda-forge/onnx) (📥 4.1M · ⏱️ 21.12.2026):
 	```
 	conda install -c conda-forge onnx
 	```
@@ -6188,26 +6206,26 @@ _Libraries to serialize models to files, convert between a variety of model form
 	```
 	git clone https://github.com/gradio-app/gradio
 	```
-- [PyPi](https://pypi.org/project/gradio) (📥 6.4M / month):
+- [PyPi](https://pypi.org/project/gradio) (📥 6.8M / month):
 	```
 	pip install gradio
 	```
 </details>
-<details><summary><b><a href="https://github.com/bentoml/BentoML">BentoML</a></b> (🥈34 ·  ⭐ 9K) - The easiest way to serve AI apps and models - Build Model Inference.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/bentoml/BentoML">BentoML</a></b> (🥈35 ·  ⭐ 9K) - The easiest way to serve AI apps and models - Build Model Inference.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/bentoml/BentoML) (👨‍💻 240 · 🔀 1.1K · 📦 2.9K · 📋 1.2K - 14% open · ⏱️ 17.11.2026):
 
 	```
 	git clone https://github.com/bentoml/BentoML
 	```
-- [PyPi](https://pypi.org/project/bentoml) (📥 160K / month):
+- [PyPi](https://pypi.org/project/bentoml) (📥 150K / month):
 	```
 	pip install bentoml
 	```
 </details>
-<details><summary><b><a href="https://github.com/apple/coremltools">Core ML Tools</a></b> (🥈33 ·  ⭐ 5.5K) - Core ML tools contain supporting tools for Core ML model.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/apple/coremltools">Core ML Tools</a></b> (🥈34 ·  ⭐ 5.5K) - Core ML tools contain supporting tools for Core ML model.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/apple/coremltools) (👨‍💻 240 · 🔀 880 · 📥 24K · 📦 5.9K · 📋 1.7K - 25% open · ⏱️ 30.09.2026):
+- [GitHub](https://github.com/apple/coremltools) (👨‍💻 240 · 🔀 890 · 📥 24K · 📦 6K · 📋 1.7K - 25% open · ⏱️ 30.09.2026):
 
 	```
 	git clone https://github.com/apple/coremltools
@@ -6216,19 +6234,19 @@ _Libraries to serialize models to files, convert between a variety of model form
 	```
 	pip install coremltools
 	```
-- [Conda](https://anaconda.org/conda-forge/coremltools) (📥 180K · ⏱️ 30.10.2026):
+- [Conda](https://anaconda.org/conda-forge/coremltools) (📥 190K · ⏱️ 30.10.2026):
 	```
 	conda install -c conda-forge coremltools
 	```
 </details>
 <details><summary><b><a href="https://github.com/fastmachinelearning/hls4ml">hls4ml</a></b> (🥉30 ·  ⭐ 2.3K) - Machine learning on FPGAs using HLS. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/fastmachinelearning/hls4ml) (👨‍💻 120 · 🔀 560 · 📦 66 · 📋 530 - 8% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/fastmachinelearning/hls4ml) (👨‍💻 120 · 🔀 570 · 📦 66 · 📋 540 - 9% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/fastmachinelearning/hls4ml
 	```
-- [PyPi](https://pypi.org/project/hls4ml) (📥 4.4K / month):
+- [PyPi](https://pypi.org/project/hls4ml) (📥 4.5K / month):
 	```
 	pip install hls4ml
 	```
@@ -6239,12 +6257,12 @@ _Libraries to serialize models to files, convert between a variety of model form
 </details>
 <details><summary><b><a href="https://github.com/microsoft/hummingbird">Hummingbird</a></b> (🥉24 ·  ⭐ 3.6K) - Hummingbird compiles trained ML models into tensor computation for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/microsoft/hummingbird) (👨‍💻 45 · 🔀 300 · 📥 1.6K · 📋 330 - 19% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/microsoft/hummingbird) (👨‍💻 45 · 🔀 300 · 📥 1.6K · 📋 330 - 20% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/microsoft/hummingbird
 	```
-- [PyPi](https://pypi.org/project/hummingbird-ml) (📥 20K / month):
+- [PyPi](https://pypi.org/project/hummingbird-ml) (📥 18K / month):
 	```
 	pip install hummingbird-ml
 	```
@@ -6260,7 +6278,7 @@ _Libraries to serialize models to files, convert between a variety of model form
 	```
 	git clone https://github.com/larq/compute-engine
 	```
-- [PyPi](https://pypi.org/project/larq-compute-engine) (📥 650 / month):
+- [PyPi](https://pypi.org/project/larq-compute-engine) (📥 970 / month):
 	```
 	pip install larq-compute-engine
 	```
@@ -6304,24 +6322,24 @@ _Libraries that provide capabilities to distribute and parallelize machine learn
 
 <details><summary><b><a href="https://github.com/ray-project/ray">Ray</a></b> (🥇48 ·  ⭐ 45K) - Ray is an AI compute engine. Ray consists of a core distributed runtime.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/ray-project/ray) (👨‍💻 1.8K · 🔀 8.3K · 📥 300 · 📦 30K · 📋 24K - 12% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/ray-project/ray) (👨‍💻 1.8K · 🔀 8.4K · 📥 300 · 📦 31K · 📋 24K - 12% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/ray-project/ray
 	```
-- [PyPi](https://pypi.org/project/ray) (📥 17M / month):
+- [PyPi](https://pypi.org/project/ray) (📥 15M / month):
 	```
 	pip install ray
 	```
 </details>
 <details><summary><b><a href="https://github.com/dask/dask">dask</a></b> (🥈46 ·  ⭐ 14K) - Parallel computing with task scheduling. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/dask/dask) (👨‍💻 660 · 🔀 2.1K · 📦 82K · 📋 5.6K - 19% open · ⏱️ 12.12.2026):
+- [GitHub](https://github.com/dask/dask) (👨‍💻 660 · 🔀 2.1K · 📦 82K · 📋 5.6K - 19% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/dask/dask
 	```
-- [PyPi](https://pypi.org/project/dask) (📥 45M / month):
+- [PyPi](https://pypi.org/project/dask) (📥 43M / month):
 	```
 	pip install dask
 	```
@@ -6332,28 +6350,28 @@ _Libraries that provide capabilities to distribute and parallelize machine learn
 </details>
 <details><summary><b><a href="https://github.com/mpi4py/mpi4py">mpi4py</a></b> (🥈32 ·  ⭐ 940) - Python bindings for MPI. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/mpi4py/mpi4py) (👨‍💻 32 · 🔀 140 · 📥 60K · 📦 13K · 📋 250 - 1% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/mpi4py/mpi4py) (👨‍💻 32 · 🔀 140 · 📥 60K · 📦 13K · 📋 250 - 1% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/mpi4py/mpi4py
 	```
-- [PyPi](https://pypi.org/project/mpi4py) (📥 680K / month):
+- [PyPi](https://pypi.org/project/mpi4py) (📥 700K / month):
 	```
 	pip install mpi4py
 	```
-- [Conda](https://anaconda.org/conda-forge/mpi4py) (📥 7.9M · ⏱️ 07.12.2026):
+- [Conda](https://anaconda.org/conda-forge/mpi4py) (📥 8M · ⏱️ 07.12.2026):
 	```
 	conda install -c conda-forge mpi4py
 	```
 </details>
 <details><summary><b><a href="https://github.com/microsoft/SynapseML">SynapseML</a></b> (🥉29 ·  ⭐ 5.3K) - Simple and Distributed Machine Learning Python Library porting ML.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/microsoft/SynapseML) (👨‍💻 140 · 🔀 850 · 📋 840 - 16% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/microsoft/SynapseML) (👨‍💻 140 · 🔀 850 · 📋 840 - 17% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/microsoft/SynapseML
 	```
-- [PyPi](https://pypi.org/project/synapseml) (📥 1.3M / month):
+- [PyPi](https://pypi.org/project/synapseml) (📥 1.2M / month):
 	```
 	pip install synapseml
 	```
@@ -6365,7 +6383,7 @@ _Libraries that provide capabilities to distribute and parallelize machine learn
 	```
 	git clone https://github.com/ipython/ipyparallel
 	```
-- [PyPi](https://pypi.org/project/ipyparallel) (📥 97K / month):
+- [PyPi](https://pypi.org/project/ipyparallel) (📥 91K / month):
 	```
 	pip install ipyparallel
 	```
@@ -6388,7 +6406,7 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 
 <details><summary><b><a href="https://github.com/huggingface/accelerate">accelerate</a></b> (🥇44 ·  ⭐ 10K) - A simple way to launch, train, and use PyTorch models on almost.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/huggingface/accelerate) (👨‍💻 460 · 🔀 1.6K · 📦 120K · 📋 2.1K - 0% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/huggingface/accelerate) (👨‍💻 480 · 🔀 1.7K · 📦 120K · 📋 2.1K - 0% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/huggingface/accelerate
@@ -6400,23 +6418,23 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 </details>
 <details><summary><b><a href="https://github.com/deepspeedai/DeepSpeed">DeepSpeed</a></b> (🥈42 ·  ⭐ 44K) - DeepSpeed is a deep learning optimization library that makes.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/deepspeedai/DeepSpeed) (👨‍💻 570 · 🔀 5K · 📦 16K · 📋 3.6K - 34% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/deepspeedai/DeepSpeed) (👨‍💻 580 · 🔀 5K · 📦 16K · 📋 3.6K - 33% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/microsoft/DeepSpeed
 	```
-- [PyPi](https://pypi.org/project/deepspeed) (📥 870K / month):
+- [PyPi](https://pypi.org/project/deepspeed) (📥 800K / month):
 	```
 	pip install deepspeed
 	```
-- [Docker Hub](https://hub.docker.com/r/deepspeed/deepspeed) (📥 42K · ⭐ 5 · ⏱️ 02.09.2022):
+- [Docker Hub](https://hub.docker.com/r/deepspeed/deepspeed) (📥 44K · ⭐ 5 · ⏱️ 02.09.2022):
 	```
 	docker pull deepspeed/deepspeed
 	```
 </details>
 <details><summary><b><a href="https://github.com/dask/distributed">dask.distributed</a></b> (🥈40 ·  ⭐ 1.7K) - A distributed task scheduler for Dask. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/dask/distributed) (👨‍💻 360 · 🔀 790 · 📦 43K · 📋 3.8K - 33% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/dask/distributed) (👨‍💻 360 · 🔀 800 · 📦 43K · 📋 3.8K - 33% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/dask/distributed
@@ -6432,7 +6450,7 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 </details>
 <details><summary><b><a href="https://github.com/hpcaitech/ColossalAI">ColossalAI</a></b> (🥈38 ·  ⭐ 41K) - Making large AI models cheaper, faster and more accessible. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/hpcaitech/ColossalAI) (👨‍💻 210 · 🔀 4.5K · 📦 570 · 📋 1.8K - 16% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/hpcaitech/ColossalAI) (👨‍💻 210 · 🔀 4.5K · 📦 570 · 📋 1.8K - 16% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/hpcaitech/colossalai
@@ -6444,19 +6462,19 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 </details>
 <details><summary><b><a href="https://github.com/NVIDIA/Megatron-LM">Megatron-LM</a></b> (🥉35 ·  ⭐ 19K) - Framework for distributed pre-training and post-training of.. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/NVIDIA/Megatron-LM) (👨‍💻 500 · 🔀 4K · 📥 840K · 📋 2.2K - 28% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/NVIDIA/Megatron-LM) (👨‍💻 500 · 🔀 4K · 📥 850K · 📋 2.2K - 28% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/NVIDIA/Megatron-LM
 	```
-- [PyPi](https://pypi.org/project/megatron-core) (📥 640K / month):
+- [PyPi](https://pypi.org/project/megatron-core) (📥 620K / month):
 	```
 	pip install megatron-core
 	```
 </details>
-<details><summary><b><a href="https://github.com/pytorch/torchtitan">torchtitan</a></b> (🥉33 ·  ⭐ 6.1K) - A PyTorch native platform for training generative AI models. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/pytorch/torchtitan">torchtitan</a></b> (🥉32 ·  ⭐ 6.1K) - A PyTorch native platform for training generative AI models. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/pytorch/torchtitan) (👨‍💻 280 · 🔀 1.1K · 📋 940 - 13% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/pytorch/torchtitan) (👨‍💻 290 · 🔀 1.1K · 📋 950 - 13% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pytorch/torchtitan
@@ -6466,18 +6484,18 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 	pip install torchtitan
 	```
 </details>
-<details><summary><b><a href="https://github.com/facebookincubator/submitit">Submit it</a></b> (🥉32 ·  ⭐ 1.6K) - Python 3.8+ toolbox for submitting jobs to Slurm. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/facebookincubator/submitit">Submit it</a></b> (🥉32 ·  ⭐ 1.7K) - Python 3.8+ toolbox for submitting jobs to Slurm. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/facebookincubator/submitit) (👨‍💻 34 · 🔀 160 · 📦 5.4K · 📋 140 - 32% open · ⏱️ 19.11.2026):
 
 	```
 	git clone https://github.com/facebookincubator/submitit
 	```
-- [PyPi](https://pypi.org/project/submitit) (📥 2.7M / month):
+- [PyPi](https://pypi.org/project/submitit) (📥 2.8M / month):
 	```
 	pip install submitit
 	```
-- [Conda](https://anaconda.org/conda-forge/submitit) (📥 88K · ⏱️ 18.12.2025):
+- [Conda](https://anaconda.org/conda-forge/submitit) (📥 89K · ⏱️ 18.12.2025):
 	```
 	conda install -c conda-forge submitit
 	```
@@ -6489,7 +6507,7 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 	```
 	git clone https://github.com/uber/petastorm
 	```
-- [PyPi](https://pypi.org/project/petastorm) (📥 110K / month):
+- [PyPi](https://pypi.org/project/petastorm) (📥 100K / month):
 	```
 	pip install petastorm
 	```
@@ -6501,7 +6519,7 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 	```
 	git clone https://github.com/apache/singa
 	```
-- [Conda](https://anaconda.org/nusdbsystem/singa) (📥 1.6K · ⏱️ 25.03.2025):
+- [Conda](https://anaconda.org/nusdbsystem/singa) (📥 1.7K · ⏱️ 25.03.2025):
 	```
 	conda install -c nusdbsystem singa
 	```
@@ -6517,7 +6535,7 @@ _Libraries that provide capabilities to distribute and parallelize deep learning
 	```
 	git clone https://github.com/learning-at-home/hivemind
 	```
-- [PyPi](https://pypi.org/project/hivemind) (📥 3.5K / month):
+- [PyPi](https://pypi.org/project/hivemind) (📥 4.9K / month):
 	```
 	pip install hivemind
 	```
@@ -6532,7 +6550,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 
 <details><summary><b><a href="https://github.com/pymc-devs/pymc">pymc</a></b> (🥇40 ·  ⭐ 9.9K) - Bayesian Modeling and Probabilistic Programming in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/pymc-devs/pymc) (👨‍💻 590 · 🔀 2.4K · 📦 8.3K · 📋 3.6K - 8% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pymc-devs/pymc) (👨‍💻 590 · 🔀 2.4K · 📦 8.4K · 📋 3.6K - 8% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pymc-devs/pymc
@@ -6548,12 +6566,12 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 </details>
 <details><summary><b><a href="https://github.com/pyro-ppl/numpyro">Numpyro</a></b> (🥇36 ·  ⭐ 2.8K) - Probabilistic programming with NumPy powered by JAX for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://jax.readthedocs.io/en/latest/_static/favicon.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pyro-ppl/numpyro) (👨‍💻 180 · 🔀 360 · 📦 2.1K · 📋 930 - 6% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/pyro-ppl/numpyro) (👨‍💻 190 · 🔀 360 · 📦 2.2K · 📋 940 - 6% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pyro-ppl/numpyro
 	```
-- [PyPi](https://pypi.org/project/numpyro) (📥 760K / month):
+- [PyPi](https://pypi.org/project/numpyro) (📥 750K / month):
 	```
 	pip install numpyro
 	```
@@ -6564,28 +6582,28 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 </details>
 <details><summary><b><a href="https://github.com/cornellius-gp/gpytorch">GPyTorch</a></b> (🥈33 ·  ⭐ 4K) - A highly efficient implementation of Gaussian Processes in PyTorch. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/cornellius-gp/gpytorch) (👨‍💻 150 · 🔀 610 · 📦 3.6K · 📋 1.4K - 26% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/cornellius-gp/gpytorch) (👨‍💻 160 · 🔀 610 · 📦 3.6K · 📋 1.4K - 26% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/cornellius-gp/gpytorch
 	```
-- [PyPi](https://pypi.org/project/gpytorch) (📥 870K / month):
+- [PyPi](https://pypi.org/project/gpytorch) (📥 750K / month):
 	```
 	pip install gpytorch
 	```
-- [Conda](https://anaconda.org/conda-forge/gpytorch) (📥 320K · ⏱️ 28.02.2026):
+- [Conda](https://anaconda.org/conda-forge/gpytorch) (📥 320K · ⏱️ 30.12.2026):
 	```
 	conda install -c conda-forge gpytorch
 	```
 </details>
 <details><summary><b><a href="https://github.com/raphaelvallat/pingouin">pingouin</a></b> (🥈33 ·  ⭐ 2K) - Statistical package in Python based on Pandas. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/raphaelvallat/pingouin) (👨‍💻 57 · 🔀 190 · 📥 31 · 📦 3.7K · 📋 340 - 5% open · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/raphaelvallat/pingouin) (👨‍💻 63 · 🔀 200 · 📥 31 · 📦 3.7K · 📋 350 - 3% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/raphaelvallat/pingouin
 	```
-- [PyPi](https://pypi.org/project/pingouin) (📥 490K / month):
+- [PyPi](https://pypi.org/project/pingouin) (📥 540K / month):
 	```
 	pip install pingouin
 	```
@@ -6596,44 +6614,44 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 </details>
 <details><summary><b><a href="https://github.com/pyro-ppl/pyro">Pyro</a></b> (🥈32 ·  ⭐ 9.1K) - Deep universal probabilistic programming with Python and PyTorch. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/pyro-ppl/pyro) (👨‍💻 180 · 🔀 1K · 📋 1.1K - 21% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/pyro-ppl/pyro) (👨‍💻 180 · 🔀 1K · 📋 1.1K - 21% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/pyro-ppl/pyro
 	```
-- [PyPi](https://pypi.org/project/pyro-ppl) (📥 650K / month):
+- [PyPi](https://pypi.org/project/pyro-ppl) (📥 600K / month):
 	```
 	pip install pyro-ppl
 	```
-- [Conda](https://anaconda.org/conda-forge/pyro-ppl) (📥 420K · ⏱️ 04.10.2026):
+- [Conda](https://anaconda.org/conda-forge/pyro-ppl) (📥 420K · ⏱️ 30.12.2026):
 	```
 	conda install -c conda-forge pyro-ppl
 	```
 </details>
 <details><summary><b><a href="https://github.com/bambinos/bambi">bambi</a></b> (🥈32 ·  ⭐ 1.3K) - BAyesian Model-Building Interface (Bambi) in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/bambinos/bambi) (👨‍💻 72 · 🔀 170 · 📦 270 · 📋 540 - 18% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/bambinos/bambi) (👨‍💻 72 · 🔀 170 · 📦 280 · 📋 540 - 18% open · ⏱️ 20.12.2026):
 
 	```
 	git clone https://github.com/bambinos/bambi
 	```
-- [PyPi](https://pypi.org/project/bambi) (📥 77K / month):
+- [PyPi](https://pypi.org/project/bambi) (📥 76K / month):
 	```
 	pip install bambi
 	```
-- [Conda](https://anaconda.org/conda-forge/bambi) (📥 97K · ⏱️ 28.11.2026):
+- [Conda](https://anaconda.org/conda-forge/bambi) (📥 98K · ⏱️ 28.11.2026):
 	```
 	conda install -c conda-forge bambi
 	```
 </details>
 <details><summary><b><a href="https://github.com/SALib/SALib">SALib</a></b> (🥈32 ·  ⭐ 1K) - Sensitivity Analysis Library in Python. Contains Sobol, Morris, FAST, and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/SALib/SALib) (👨‍💻 72 · 🔀 290 · 📦 1.9K · 📋 370 - 14% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/SALib/SALib) (👨‍💻 73 · 🔀 300 · 📦 1.9K · 📋 380 - 14% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/SALib/SALib
 	```
-- [PyPi](https://pypi.org/project/salib) (📥 750K / month):
+- [PyPi](https://pypi.org/project/salib) (📥 710K / month):
 	```
 	pip install salib
 	```
@@ -6649,7 +6667,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/tensorflow/probability
 	```
-- [PyPi](https://pypi.org/project/tensorflow-probability) (📥 970K / month):
+- [PyPi](https://pypi.org/project/tensorflow-probability) (📥 930K / month):
 	```
 	pip install tensorflow-probability
 	```
@@ -6665,11 +6683,11 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/GPflow/GPflow
 	```
-- [PyPi](https://pypi.org/project/gpflow) (📥 64K / month):
+- [PyPi](https://pypi.org/project/gpflow) (📥 66K / month):
 	```
 	pip install gpflow
 	```
-- [Conda](https://anaconda.org/conda-forge/gpflow) (📥 70K · ⏱️ 14.12.2026):
+- [Conda](https://anaconda.org/conda-forge/gpflow) (📥 71K · ⏱️ 14.12.2026):
 	```
 	conda install -c conda-forge gpflow
 	```
@@ -6681,7 +6699,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/dfm/emcee
 	```
-- [PyPi](https://pypi.org/project/emcee) (📥 880K / month):
+- [PyPi](https://pypi.org/project/emcee) (📥 860K / month):
 	```
 	pip install emcee
 	```
@@ -6692,12 +6710,12 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 </details>
 <details><summary><b><a href="https://github.com/maximtrp/scikit-posthocs">scikit-posthocs</a></b> (🥉29 ·  ⭐ 390) - Multiple Pairwise Comparisons (Post Hoc) Tests in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/maximtrp/scikit-posthocs) (👨‍💻 30 · 🔀 57 · 📥 120 · 📦 1.3K · 📋 84 - 2% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/maximtrp/scikit-posthocs) (👨‍💻 31 · 🔀 64 · 📥 120 · 📦 1.3K · 📋 85 - 1% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/maximtrp/scikit-posthocs
 	```
-- [PyPi](https://pypi.org/project/scikit-posthocs) (📥 130K / month):
+- [PyPi](https://pypi.org/project/scikit-posthocs) (📥 140K / month):
 	```
 	pip install scikit-posthocs
 	```
@@ -6713,7 +6731,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/stan-dev/pystan
 	```
-- [PyPi](https://pypi.org/project/pystan) (📥 650K / month):
+- [PyPi](https://pypi.org/project/pystan) (📥 680K / month):
 	```
 	pip install pystan
 	```
@@ -6724,7 +6742,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 </details>
 <details><summary><b><a href="https://github.com/matthewwardrop/formulaic">formulaic</a></b> (🥉23 ·  ⭐ 470) - A high-performance implementation of Wilkinson formulas for Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/matthewwardrop/formulaic) (👨‍💻 15 · 🔀 39 · 📋 140 - 15% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/matthewwardrop/formulaic) (👨‍💻 15 · 🔀 43 · 📋 140 - 15% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/matthewwardrop/formulaic
@@ -6741,7 +6759,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/baal-org/baal
 	```
-- [PyPi](https://pypi.org/project/baal) (📥 1.6K / month):
+- [PyPi](https://pypi.org/project/baal) (📥 1.7K / month):
 	```
 	pip install baal
 	```
@@ -6757,7 +6775,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/dfm/tinygp
 	```
-- [PyPi](https://pypi.org/project/tinygp) (📥 14K / month):
+- [PyPi](https://pypi.org/project/tinygp) (📥 11K / month):
 	```
 	pip install tinygp
 	```
@@ -6773,7 +6791,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/pyro-ppl/funsor
 	```
-- [PyPi](https://pypi.org/project/funsor) (📥 16K / month):
+- [PyPi](https://pypi.org/project/funsor) (📥 14K / month):
 	```
 	pip install funsor
 	```
@@ -6785,7 +6803,7 @@ _Libraries providing capabilities for probabilistic programming/reasoning, bayes
 	```
 	git clone https://github.com/ENSTA-U2IS-AI/torch-uncertainty
 	```
-- [PyPi](https://pypi.org/project/torch-uncertainty) (📥 1.8K / month):
+- [PyPi](https://pypi.org/project/torch-uncertainty) (📥 1.3K / month):
 	```
 	pip install torch-uncertainty
 	```
@@ -6805,7 +6823,7 @@ _Libraries for testing the robustness of machine learning models against attacks
 
 <details><summary><b><a href="https://github.com/Trusted-AI/adversarial-robustness-toolbox">ART</a></b> (🥇35 ·  ⭐ 6.4K) - Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Trusted-AI/adversarial-robustness-toolbox) (👨‍💻 150 · 🔀 1.3K · 📦 840 · 📋 910 - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/Trusted-AI/adversarial-robustness-toolbox) (👨‍💻 150 · 🔀 1.3K · 📦 840 · 📋 920 - 1% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/Trusted-AI/adversarial-robustness-toolbox
@@ -6821,12 +6839,12 @@ _Libraries for testing the robustness of machine learning models against attacks
 </details>
 <details><summary><b><a href="https://github.com/QData/TextAttack">TextAttack</a></b> (🥈28 ·  ⭐ 3.5K) - TextAttack is a Python framework for adversarial attacks, data.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/QData/TextAttack) (👨‍💻 74 · 🔀 440 · 📦 440 · 📋 290 - 6% open · ⏱️ 15.08.2026):
+- [GitHub](https://github.com/QData/TextAttack) (👨‍💻 73 · 🔀 440 · 📦 440 · 📋 290 - 6% open · ⏱️ 15.08.2026):
 
 	```
 	git clone https://github.com/QData/TextAttack
 	```
-- [PyPi](https://pypi.org/project/textattack) (📥 2.3K / month):
+- [PyPi](https://pypi.org/project/textattack) (📥 2.2K / month):
 	```
 	pip install textattack
 	```
@@ -6850,12 +6868,12 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 
 <details><summary><b><a href="https://github.com/cupy/cupy">CuPy</a></b> (🥇41 ·  ⭐ 12K) - NumPy & SciPy for GPU. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/cupy/cupy) (👨‍💻 510 · 🔀 1.2K · 📥 49K · 📦 8.6K · 📋 2.8K - 18% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/cupy/cupy) (👨‍💻 510 · 🔀 1.2K · 📥 49K · 📦 8.7K · 📋 2.8K - 18% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/cupy/cupy
 	```
-- [PyPi](https://pypi.org/project/cupy) (📥 28K / month):
+- [PyPi](https://pypi.org/project/cupy) (📥 37K / month):
 	```
 	pip install cupy
 	```
@@ -6870,12 +6888,12 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 </details>
 <details><summary><b><a href="https://github.com/NVIDIA/cudf">cuDF</a></b> (🥇36 ·  ⭐ 9.8K) - cuDF - GPU DataFrame Library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/NVIDIA/cudf) (👨‍💻 410 · 🔀 1.2K · 📦 77 · 📋 8.6K - 15% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/NVIDIA/cudf) (👨‍💻 420 · 🔀 1.2K · 📦 77 · 📋 8.6K - 15% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/rapidsai/cudf
 	```
-- [PyPi](https://pypi.org/project/cudf) (📥 2.3K / month):
+- [PyPi](https://pypi.org/project/cudf) (📥 3.3K / month):
 	```
 	pip install cudf
 	```
@@ -6896,9 +6914,21 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 	conda install -c conda-forge optimum
 	```
 </details>
-<details><summary><b><a href="https://github.com/wookayin/gpustat">gpustat</a></b> (🥈32 ·  ⭐ 4.4K) - A simple command-line utility for querying and monitoring GPU status. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/NVIDIA/apex">Apex</a></b> (🥈31 ·  ⭐ 9K) - A PyTorch Extension: Tools for easy mixed precision and distributed.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/wookayin/gpustat) (👨‍💻 25 · 🔀 270 · 📦 8.4K · 📋 130 - 18% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/NVIDIA/apex) (👨‍💻 140 · 🔀 1.5K · 📦 3.4K · 📋 1.2K - 55% open · ⏱️ 08.12.2026):
+
+	```
+	git clone https://github.com/NVIDIA/apex
+	```
+- [Conda](https://anaconda.org/conda-forge/nvidia-apex) (📥 820K · ⏱️ 02.09.2026):
+	```
+	conda install -c conda-forge nvidia-apex
+	```
+</details>
+<details><summary><b><a href="https://github.com/wookayin/gpustat">gpustat</a></b> (🥈31 ·  ⭐ 4.4K) - A simple command-line utility for querying and monitoring GPU status. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/wookayin/gpustat) (👨‍💻 25 · 🔀 270 · 📦 8.4K · 📋 130 - 19% open · ⏱️ 15.12.2026):
 
 	```
 	git clone https://github.com/wookayin/gpustat
@@ -6912,18 +6942,6 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 	conda install -c conda-forge gpustat
 	```
 </details>
-<details><summary><b><a href="https://github.com/NVIDIA/apex">Apex</a></b> (🥈31 ·  ⭐ 9K) - A PyTorch Extension: Tools for easy mixed precision and distributed.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/NVIDIA/apex) (👨‍💻 140 · 🔀 1.5K · 📦 3.4K · 📋 1.2K - 55% open · ⏱️ 08.12.2026):
-
-	```
-	git clone https://github.com/NVIDIA/apex
-	```
-- [Conda](https://anaconda.org/conda-forge/nvidia-apex) (📥 820K · ⏱️ 02.09.2026):
-	```
-	conda install -c conda-forge nvidia-apex
-	```
-</details>
 <details><summary><b><a href="https://github.com/inducer/pycuda">PyCUDA</a></b> (🥉30 ·  ⭐ 2.1K) - CUDA integration for Python, plus shiny features. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/inducer/pycuda) (👨‍💻 84 · 🔀 300 · 📦 4.2K · 📋 280 - 25% open · ⏱️ 18.12.2026):
@@ -6931,7 +6949,7 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 	```
 	git clone https://github.com/inducer/pycuda
 	```
-- [PyPi](https://pypi.org/project/pycuda) (📥 86K / month):
+- [PyPi](https://pypi.org/project/pycuda) (📥 85K / month):
 	```
 	pip install pycuda
 	```
@@ -6940,21 +6958,21 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 	conda install -c conda-forge pycuda
 	```
 </details>
-<details><summary><b><a href="https://github.com/NVIDIA/cuml">cuML</a></b> (🥉29 ·  ⭐ 5.3K) - NVIDIA cuML: GPU-Accelerated Machine Learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/NVIDIA/cuml">cuML</a></b> (🥉28 ·  ⭐ 5.3K) - NVIDIA cuML: GPU-Accelerated Machine Learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/NVIDIA/cuml) (👨‍💻 220 · 🔀 690 · 📋 3.4K - 21% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/NVIDIA/cuml) (👨‍💻 220 · 🔀 690 · 📋 3.4K - 21% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/rapidsai/cuml
 	```
-- [PyPi](https://pypi.org/project/cuml) (📥 810 / month):
+- [PyPi](https://pypi.org/project/cuml) (📥 780 / month):
 	```
 	pip install cuml
 	```
 </details>
 <details><summary><b><a href="https://github.com/arrayfire/arrayfire">ArrayFire</a></b> (🥉27 ·  ⭐ 4.9K) - ArrayFire: a general purpose GPU library. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/arrayfire/arrayfire) (👨‍💻 97 · 🔀 550 · 📥 16K · 📋 1.7K - 17% open · ⏱️ 06.11.2026):
+- [GitHub](https://github.com/arrayfire/arrayfire) (👨‍💻 99 · 🔀 550 · 📥 17K · 📋 1.8K - 19% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/arrayfire/arrayfire
@@ -6966,12 +6984,12 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 </details>
 <details><summary><b><a href="https://github.com/rapidsai/cugraph">cuGraph</a></b> (🥉27 ·  ⭐ 2.3K) - cuGraph - CUDA-X Graph Analytics Library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/rapidsai/cugraph) (👨‍💻 140 · 🔀 370 · 📋 1.9K - 5% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/rapidsai/cugraph) (👨‍💻 140 · 🔀 380 · 📋 1.9K - 5% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/rapidsai/cugraph
 	```
-- [PyPi](https://pypi.org/project/cugraph) (📥 120 / month):
+- [PyPi](https://pypi.org/project/cugraph) (📥 110 / month):
 	```
 	pip install cugraph
 	```
@@ -6982,7 +7000,7 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 </details>
 <details><summary><b><a href="https://github.com/NVIDIA/DALI">DALI</a></b> (🥉25 ·  ⭐ 5.8K) - A GPU-accelerated library containing highly optimized building blocks.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/NVIDIA/DALI) (👨‍💻 120 · 🔀 680 · 📋 1.7K - 10% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/NVIDIA/DALI) (👨‍💻 120 · 🔀 690 · 📋 1.7K - 10% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/NVIDIA/DALI
@@ -6995,7 +7013,7 @@ _Libraries that require and make use of CUDA/GPU or other accelerator hardware c
 	```
 	git clone https://github.com/NVIDIA-Merlin/Merlin
 	```
-- [PyPi](https://pypi.org/project/merlin-core) (📥 21K / month):
+- [PyPi](https://pypi.org/project/merlin-core) (📥 36K / month):
 	```
 	pip install merlin-core
 	```
@@ -7010,12 +7028,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 
 <details><summary><b><a href="https://github.com/scikit-learn-contrib/category_encoders">category_encoders</a></b> (🥇36 ·  ⭐ 2.5K) - A library of sklearn compatible categorical variable.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scikit-learn-contrib/category_encoders) (👨‍💻 140 · 🔀 460 · 📦 4.3K · 📋 330 - 0% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/scikit-learn-contrib/category_encoders) (👨‍💻 140 · 🔀 490 · 📦 4.3K · 📋 330 - 1% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/scikit-learn-contrib/category_encoders
 	```
-- [PyPi](https://pypi.org/project/category_encoders) (📥 1.6M / month):
+- [PyPi](https://pypi.org/project/category_encoders) (📥 1.5M / month):
 	```
 	pip install category_encoders
 	```
@@ -7026,12 +7044,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/uxlfoundation/scikit-learn-intelex">scikit-learn-intelex</a></b> (🥇35 ·  ⭐ 1.4K) - Extension for Scikit-learn is a seamless way to speed.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/uxlfoundation/scikit-learn-intelex) (👨‍💻 91 · 🔀 200 · 📦 14K · 📋 280 - 15% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/uxlfoundation/scikit-learn-intelex) (👨‍💻 91 · 🔀 200 · 📦 14K · 📋 280 - 16% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/intel/scikit-learn-intelex
 	```
-- [PyPi](https://pypi.org/project/scikit-learn-intelex) (📥 95K / month):
+- [PyPi](https://pypi.org/project/scikit-learn-intelex) (📥 97K / month):
 	```
 	pip install scikit-learn-intelex
 	```
@@ -7042,12 +7060,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/rasbt/mlxtend">MLxtend</a></b> (🥈32 ·  ⭐ 5.2K) - A library of extension and helper modules for Pythons data.. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/rasbt/mlxtend) (👨‍💻 130 · 🔀 950 · 📦 21K · 📋 540 - 28% open · ⏱️ 29.09.2026):
+- [GitHub](https://github.com/rasbt/mlxtend) (👨‍💻 130 · 🔀 960 · 📦 21K · 📋 540 - 29% open · ⏱️ 29.09.2026):
 
 	```
 	git clone https://github.com/rasbt/mlxtend
 	```
-- [PyPi](https://pypi.org/project/mlxtend) (📥 630K / month):
+- [PyPi](https://pypi.org/project/mlxtend) (📥 590K / month):
 	```
 	pip install mlxtend
 	```
@@ -7058,12 +7076,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/skrub-data/skrub">skrub</a></b> (🥈32 ·  ⭐ 1.7K) - Machine learning with dataframes. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/skrub-data/skrub) (👨‍💻 160 · 🔀 300 · 📦 180 · 📋 760 - 16% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/skrub-data/skrub) (👨‍💻 160 · 🔀 300 · 📦 180 · 📋 770 - 16% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/skrub-data/skrub
 	```
-- [PyPi](https://pypi.org/project/skrub) (📥 320K / month):
+- [PyPi](https://pypi.org/project/skrub) (📥 310K / month):
 	```
 	pip install skrub
 	```
@@ -7074,12 +7092,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/sebp/scikit-survival">scikit-survival</a></b> (🥈32 ·  ⭐ 1.3K) - Survival analysis built on top of scikit-learn. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/sebp/scikit-survival) (👨‍💻 29 · 🔀 240 · 📦 1.1K · 📋 260 - 9% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/sebp/scikit-survival) (👨‍💻 29 · 🔀 240 · 📦 1.1K · 📋 260 - 10% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/sebp/scikit-survival
 	```
-- [PyPi](https://pypi.org/project/scikit-survival) (📥 410K / month):
+- [PyPi](https://pypi.org/project/scikit-survival) (📥 380K / month):
 	```
 	pip install scikit-survival
 	```
@@ -7090,12 +7108,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/feature-engine/feature_engine">Feature Engine</a></b> (🥈31 ·  ⭐ 2.3K) - Feature engineering and selection open-source Python library.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/feature-engine/feature_engine) (👨‍💻 69 · 🔀 380 · 📦 4K · 📋 380 - 18% open · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/feature-engine/feature_engine) (👨‍💻 69 · 🔀 390 · 📦 4K · 📋 380 - 18% open · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/feature-engine/feature_engine
 	```
-- [PyPi](https://pypi.org/project/feature_engine) (📥 180K / month):
+- [PyPi](https://pypi.org/project/feature_engine) (📥 160K / month):
 	```
 	pip install feature_engine
 	```
@@ -7111,7 +7129,7 @@ _Libraries that extend scikit-learn with additional capabilities._
 	```
 	git clone https://github.com/MaxHalford/prince
 	```
-- [PyPi](https://pypi.org/project/prince) (📥 110K / month):
+- [PyPi](https://pypi.org/project/prince) (📥 100K / month):
 	```
 	pip install prince
 	```
@@ -7122,12 +7140,12 @@ _Libraries that extend scikit-learn with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/koaning/scikit-lego">scikit-lego</a></b> (🥈29 ·  ⭐ 1.4K) - Extra blocks for scikit-learn pipelines. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/koaning/scikit-lego) (👨‍💻 78 · 🔀 150 · 📦 190 · 📋 340 - 7% open · ⏱️ 02.11.2026):
+- [GitHub](https://github.com/koaning/scikit-lego) (👨‍💻 79 · 🔀 160 · 📦 190 · 📋 340 - 7% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/koaning/scikit-lego
 	```
-- [PyPi](https://pypi.org/project/scikit-lego) (📥 63K / month):
+- [PyPi](https://pypi.org/project/scikit-lego) (📥 60K / month):
 	```
 	pip install scikit-lego
 	```
@@ -7136,14 +7154,14 @@ _Libraries that extend scikit-learn with additional capabilities._
 	conda install -c conda-forge scikit-lego
 	```
 </details>
-<details><summary><b><a href="https://github.com/scikit-learn-contrib/imbalanced-learn">imbalanced-learn</a></b> (🥉27 ·  ⭐ 7.1K) - A Python Package to Tackle the Curse of Imbalanced.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
+<details><summary><b><a href="https://github.com/scikit-learn-contrib/imbalanced-learn">imbalanced-learn</a></b> (🥉27 ·  ⭐ 7.2K) - A Python Package to Tackle the Curse of Imbalanced.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scikit-learn-contrib/imbalanced-learn) (👨‍💻 90 · 🔀 1.4K · 📋 620 - 6% open · ⏱️ 07.06.2026):
+- [GitHub](https://github.com/scikit-learn-contrib/imbalanced-learn) (👨‍💻 90 · 🔀 1.4K · 📋 620 - 6% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/scikit-learn-contrib/imbalanced-learn
 	```
-- [PyPi](https://pypi.org/project/imbalanced-learn) (📥 4.4M / month):
+- [PyPi](https://pypi.org/project/imbalanced-learn) (📥 4.2M / month):
 	```
 	pip install imbalanced-learn
 	```
@@ -7159,7 +7177,7 @@ _Libraries that extend scikit-learn with additional capabilities._
 	```
 	git clone https://github.com/trevorstephens/gplearn
 	```
-- [PyPi](https://pypi.org/project/gplearn) (📥 260K / month):
+- [PyPi](https://pypi.org/project/gplearn) (📥 220K / month):
 	```
 	pip install gplearn
 	```
@@ -7191,19 +7209,19 @@ _Libraries that extend scikit-learn with additional capabilities._
 	```
 	git clone https://github.com/guofei9987/scikit-opt
 	```
-- [PyPi](https://pypi.org/project/scikit-opt) (📥 4.8K / month):
+- [PyPi](https://pypi.org/project/scikit-opt) (📥 4.4K / month):
 	```
 	pip install scikit-opt
 	```
 </details>
 <details><summary><b><a href="https://github.com/scikit-learn-contrib/metric-learn">metric-learn</a></b> (🥉25 ·  ⭐ 1.4K · 💤) - Metric learning algorithms in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scikit-learn-contrib/metric-learn) (👨‍💻 25 · 🔀 220 · 📦 510 · 📋 170 - 25% open · ⏱️ 19.03.2026):
+- [GitHub](https://github.com/scikit-learn-contrib/metric-learn) (👨‍💻 25 · 🔀 230 · 📦 510 · 📋 170 - 25% open · ⏱️ 19.03.2026):
 
 	```
 	git clone https://github.com/scikit-learn-contrib/metric-learn
 	```
-- [PyPi](https://pypi.org/project/metric-learn) (📥 3.2K / month):
+- [PyPi](https://pypi.org/project/metric-learn) (📥 3.3K / month):
 	```
 	pip install metric-learn
 	```
@@ -7219,26 +7237,26 @@ _Libraries that extend scikit-learn with additional capabilities._
 	```
 	git clone https://github.com/yzhao062/combo
 	```
-- [PyPi](https://pypi.org/project/combo) (📥 31K / month):
+- [PyPi](https://pypi.org/project/combo) (📥 39K / month):
 	```
 	pip install combo
 	```
 </details>
 <details><summary><b><a href="https://github.com/scikit-tda/scikit-tda">scikit-tda</a></b> (🥉15 ·  ⭐ 580) - Topological Data Analysis for Python. <code>❗Unlicensed</code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scikit-tda/scikit-tda) (👨‍💻 7 · 🔀 55 · 📦 99 · 📋 22 - 13% open · ⏱️ 03.08.2026):
+- [GitHub](https://github.com/scikit-tda/scikit-tda) (👨‍💻 7 · 🔀 55 · 📦 100 · 📋 22 - 13% open · ⏱️ 03.08.2026):
 
 	```
 	git clone https://github.com/scikit-tda/scikit-tda
 	```
-- [PyPi](https://pypi.org/project/scikit-tda) (📥 800 / month):
+- [PyPi](https://pypi.org/project/scikit-tda) (📥 740 / month):
 	```
 	pip install scikit-tda
 	```
 </details>
 <details><summary><b><a href="https://github.com/scikit-learn-contrib/DESlib">DESlib</a></b> (🥉15 ·  ⭐ 510 · 💤) - A Python library for dynamic classifier and ensemble selection. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1F" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/scikit-learn-contrib/DESlib) (👨‍💻 18 · 🔀 84 · 📋 150 - 9% open · ⏱️ 20.01.2026):
+- [GitHub](https://github.com/scikit-learn-contrib/DESlib) (👨‍💻 18 · 🔀 85 · 📋 150 - 9% open · ⏱️ 20.01.2026):
 
 	```
 	git clone https://github.com/scikit-learn-contrib/DESlib
@@ -7258,7 +7276,7 @@ _Libraries that extend Pytorch with additional capabilities._
 
 <details><summary><b><a href="https://github.com/KevinMusgrave/pytorch-metric-learning">PML</a></b> (🥇36 ·  ⭐ 6.3K) - Train and evaluate embeddings for similarity search with PyTorch... <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/KevinMusgrave/pytorch-metric-learning) (👨‍💻 51 · 🔀 650 · 📥 150 · 📦 3.6K · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/KevinMusgrave/pytorch-metric-learning) (👨‍💻 54 · 🔀 650 · 📥 170 · 📦 3.6K · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/KevinMusgrave/pytorch-metric-learning
@@ -7274,12 +7292,12 @@ _Libraries that extend Pytorch with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/Lightning-AI/torchmetrics">metrics</a></b> (🥇36 ·  ⭐ 2.5K) - Machine learning metrics for distributed, scalable PyTorch.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/Lightning-AI/torchmetrics) (👨‍💻 320 · 🔀 650 · 📥 8.2K · 📦 50K · 📋 1.1K - 16% open · ⏱️ 07.12.2026):
+- [GitHub](https://github.com/Lightning-AI/torchmetrics) (👨‍💻 320 · 🔀 670 · 📥 8.3K · 📦 50K · 📋 1.2K - 18% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/Lightning-AI/metrics
 	```
-- [PyPi](https://pypi.org/project/metrics) (📥 10K / month):
+- [PyPi](https://pypi.org/project/metrics) (📥 9.8K / month):
 	```
 	pip install metrics
 	```
@@ -7288,34 +7306,34 @@ _Libraries that extend Pytorch with additional capabilities._
 	conda install -c conda-forge torchmetrics
 	```
 </details>
+<details><summary><b><a href="https://github.com/TylerYep/torchinfo">torchinfo</a></b> (🥈32 ·  ⭐ 3K) - View model summaries in PyTorch!. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
+
+- [GitHub](https://github.com/TylerYep/torchinfo) (👨‍💻 41 · 🔀 160 · 📥 370 · 📦 8.4K · 📋 180 - 22% open · ⏱️ 31.12.2026):
+
+	```
+	git clone https://github.com/TylerYep/torchinfo
+	```
+- [PyPi](https://pypi.org/project/torchinfo) (📥 500K / month):
+	```
+	pip install torchinfo
+	```
+</details>
 <details><summary><b><a href="https://github.com/tinygrad/tinygrad">tinygrad</a></b> (🥈31 ·  ⭐ 34K) - You like pytorch? You like micrograd? You love tinygrad!. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/tinygrad/tinygrad) (👨‍💻 520 · 🔀 4.4K · 📦 23 · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/tinygrad/tinygrad) (👨‍💻 520 · 🔀 4.4K · 📦 23 · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/geohot/tinygrad
 	```
 </details>
-<details><summary><b><a href="https://github.com/TylerYep/torchinfo">torchinfo</a></b> (🥈31 ·  ⭐ 3K) - View model summaries in PyTorch!. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
-
-- [GitHub](https://github.com/TylerYep/torchinfo) (👨‍💻 35 · 🔀 150 · 📥 370 · 📦 8.4K · 📋 180 - 22% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/TylerYep/torchinfo
-	```
-- [PyPi](https://pypi.org/project/torchinfo) (📥 550K / month):
-	```
-	pip install torchinfo
-	```
-</details>
 <details><summary><b><a href="https://github.com/rusty1s/pytorch_scatter">torch-scatter</a></b> (🥈24 ·  ⭐ 1.7K) - PyTorch Extension Library of Optimized Scatter Operations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1Q" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/rusty1s/pytorch_scatter) (👨‍💻 35 · 🔀 210 · 📋 420 - 2% open · ⏱️ 03.06.2026):
+- [GitHub](https://github.com/rusty1s/pytorch_scatter) (👨‍💻 35 · 🔀 200 · 📋 420 - 2% open · ⏱️ 03.06.2026):
 
 	```
 	git clone https://github.com/rusty1s/pytorch_scatter
 	```
-- [PyPi](https://pypi.org/project/torch-scatter) (📥 55K / month):
+- [PyPi](https://pypi.org/project/torch-scatter) (📥 58K / month):
 	```
 	pip install torch-scatter
 	```
@@ -7331,7 +7349,7 @@ _Libraries that extend Pytorch with additional capabilities._
 	```
 	git clone https://github.com/pytorch/tnt
 	```
-- [PyPi](https://pypi.org/project/torchtnt) (📥 90K / month):
+- [PyPi](https://pypi.org/project/torchtnt) (📥 76K / month):
 	```
 	pip install torchtnt
 	```
@@ -7343,7 +7361,7 @@ _Libraries that extend Pytorch with additional capabilities._
 	```
 	git clone https://github.com/rusty1s/pytorch_sparse
 	```
-- [PyPi](https://pypi.org/project/torch-sparse) (📥 26K / month):
+- [PyPi](https://pypi.org/project/torch-sparse) (📥 27K / month):
 	```
 	pip install torch-sparse
 	```
@@ -7359,7 +7377,7 @@ _Libraries that extend Pytorch with additional capabilities._
 	```
 	git clone https://github.com/GRAAL-Research/poutyne
 	```
-- [PyPi](https://pypi.org/project/poutyne) (📥 390K / month):
+- [PyPi](https://pypi.org/project/poutyne) (📥 300K / month):
 	```
 	pip install poutyne
 	```
@@ -7393,7 +7411,7 @@ _Libraries that extend TensorFlow with additional capabilities._
 	```
 	git clone https://github.com/tensorflow/datasets
 	```
-- [PyPi](https://pypi.org/project/tensorflow-datasets) (📥 590K / month):
+- [PyPi](https://pypi.org/project/tensorflow-datasets) (📥 640K / month):
 	```
 	pip install tensorflow-datasets
 	```
@@ -7409,7 +7427,7 @@ _Libraries that extend TensorFlow with additional capabilities._
 	```
 	git clone https://github.com/tensorflow/tfx
 	```
-- [PyPi](https://pypi.org/project/tfx) (📥 14K / month):
+- [PyPi](https://pypi.org/project/tfx) (📥 13K / month):
 	```
 	pip install tfx
 	```
@@ -7421,7 +7439,7 @@ _Libraries that extend TensorFlow with additional capabilities._
 	```
 	git clone https://github.com/tensorflow/model-optimization
 	```
-- [PyPi](https://pypi.org/project/tensorflow-model-optimization) (📥 75K / month):
+- [PyPi](https://pypi.org/project/tensorflow-model-optimization) (📥 84K / month):
 	```
 	pip install tensorflow-model-optimization
 	```
@@ -7433,7 +7451,7 @@ _Libraries that extend TensorFlow with additional capabilities._
 	```
 	git clone https://github.com/tensorflow/neural-structured-learning
 	```
-- [PyPi](https://pypi.org/project/neural-structured-learning) (📥 16K / month):
+- [PyPi](https://pypi.org/project/neural-structured-learning) (📥 24K / month):
 	```
 	pip install neural-structured-learning
 	```
@@ -7445,7 +7463,7 @@ _Libraries that extend TensorFlow with additional capabilities._
 	```
 	git clone https://github.com/tensorflow/transform
 	```
-- [PyPi](https://pypi.org/project/tensorflow-transform) (📥 84K / month):
+- [PyPi](https://pypi.org/project/tensorflow-transform) (📥 82K / month):
 	```
 	pip install tensorflow-transform
 	```
@@ -7469,19 +7487,19 @@ _Libraries that extend TensorFlow with additional capabilities._
 	```
 	git clone https://github.com/tensorflow/cloud
 	```
-- [PyPi](https://pypi.org/project/tensorflow-cloud) (📥 9.8K / month):
+- [PyPi](https://pypi.org/project/tensorflow-cloud) (📥 10K / month):
 	```
 	pip install tensorflow-cloud
 	```
 </details>
 <details><summary><b><a href="https://github.com/tensorflow/compression">TF Compression</a></b> (🥉20 ·  ⭐ 920 · 💤) - Data compression in TensorFlow. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/tensorflow/compression) (👨‍💻 26 · 🔀 260 · 📋 100 - 9% open · ⏱️ 17.04.2026):
+- [GitHub](https://github.com/tensorflow/compression) (👨‍💻 26 · 🔀 250 · 📋 100 - 9% open · ⏱️ 17.04.2026):
 
 	```
 	git clone https://github.com/tensorflow/compression
 	```
-- [PyPi](https://pypi.org/project/tensorflow-compression) (📥 2.6K / month):
+- [PyPi](https://pypi.org/project/tensorflow-compression) (📥 3.4K / month):
 	```
 	pip install tensorflow-compression
 	```
@@ -7496,7 +7514,7 @@ _Libraries that extend Jax with additional capabilities._
 
 <details><summary><b><a href="https://github.com/patrick-kidger/equinox">equinox</a></b> (🥇32 ·  ⭐ 3K) - Elegant easy-to-use neural networks + scientific computing in.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://jax.readthedocs.io/en/latest/_static/favicon.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/patrick-kidger/equinox) (👨‍💻 110 · 🔀 240 · 📦 2.2K · 📋 670 - 34% open · ⏱️ 25.10.2026):
+- [GitHub](https://github.com/patrick-kidger/equinox) (👨‍💻 110 · 🔀 240 · 📦 2.3K · 📋 670 - 34% open · ⏱️ 25.10.2026):
 
 	```
 	git clone https://github.com/patrick-kidger/equinox
@@ -7522,28 +7540,28 @@ _Libraries that extend Jax with additional capabilities._
 
 <details><summary><b><a href="https://github.com/sympy/sympy">SymPy</a></b> (🥇49 ·  ⭐ 15K) - A computer algebra system written in pure Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/sympy/sympy) (👨‍💻 1.6K · 🔀 5.9K · 📥 590K · 📦 320K · 📋 15K - 32% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/sympy/sympy) (👨‍💻 1.6K · 🔀 6K · 📥 590K · 📦 320K · 📋 15K - 32% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/sympy/sympy
 	```
-- [PyPi](https://pypi.org/project/sympy) (📥 190M / month):
+- [PyPi](https://pypi.org/project/sympy) (📥 180M / month):
 	```
 	pip install sympy
 	```
-- [Conda](https://anaconda.org/conda-forge/sympy) (📥 20M · ⏱️ 24.02.2026):
+- [Conda](https://anaconda.org/conda-forge/sympy) (📥 21M · ⏱️ 24.02.2026):
 	```
 	conda install -c conda-forge sympy
 	```
 </details>
 <details><summary><b><a href="https://github.com/simonw/datasette">Datasette</a></b> (🥇37 ·  ⭐ 12K) - An open source multi-tool for exploring and publishing data. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/simonw/datasette) (👨‍💻 130 · 🔀 1K · 📦 1.9K · 📋 2.1K - 23% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/simonw/datasette) (👨‍💻 130 · 🔀 1.1K · 📦 1.9K · 📋 2.1K - 23% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/simonw/datasette
 	```
-- [PyPi](https://pypi.org/project/datasette) (📥 240K / month):
+- [PyPi](https://pypi.org/project/datasette) (📥 220K / month):
 	```
 	pip install datasette
 	```
@@ -7554,7 +7572,7 @@ _Libraries that extend Jax with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/huggingface/huggingface_hub">huggingface_hub</a></b> (🥇37 ·  ⭐ 4.2K) - The official CLI and Python client for the Hugging Face Hub. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/huggingface/huggingface_hub) (👨‍💻 460 · 🔀 1.4K · 📋 1.9K - 5% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/huggingface/huggingface_hub) (👨‍💻 460 · 🔀 1.4K · 📋 1.9K - 5% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/huggingface/huggingface_hub
@@ -7563,14 +7581,14 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	pip install huggingface_hub
 	```
-- [Conda](https://anaconda.org/conda-forge/huggingface_hub) (📥 9.9M · ⏱️ 17.12.2026):
+- [Conda](https://anaconda.org/conda-forge/huggingface_hub) (📥 10M · ⏱️ 30.12.2026):
 	```
 	conda install -c conda-forge huggingface_hub
 	```
 </details>
 <details><summary><b><a href="https://github.com/PennyLaneAI/pennylane">PennyLane</a></b> (🥇36 ·  ⭐ 3.6K) - PennyLane is an open-source quantum software platform for quantum.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/PennyLaneAI/pennylane) (👨‍💻 240 · 🔀 930 · 📥 290 · 📦 2.3K · 📋 1.8K - 19% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/PennyLaneAI/pennylane) (👨‍💻 240 · 🔀 940 · 📥 290 · 📦 2.3K · 📋 1.8K - 19% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/PennyLaneAI/PennyLane
@@ -7586,44 +7604,28 @@ _Libraries that extend Jax with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/online-ml/river">River</a></b> (🥈35 ·  ⭐ 6.2K) - Online machine learning in Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/online-ml/river) (👨‍💻 160 · 🔀 820 · 📦 1K · 📋 690 - 8% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/online-ml/river) (👨‍💻 160 · 🔀 820 · 📦 1K · 📋 690 - 8% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/online-ml/river
 	```
-- [PyPi](https://pypi.org/project/river) (📥 200K / month):
+- [PyPi](https://pypi.org/project/river) (📥 220K / month):
 	```
 	pip install river
 	```
-- [Conda](https://anaconda.org/conda-forge/river) (📥 200K · ⏱️ 14.11.2026):
+- [Conda](https://anaconda.org/conda-forge/river) (📥 200K · ⏱️ 31.12.2026):
 	```
 	conda install -c conda-forge river
 	```
 </details>
-<details><summary><b><a href="https://github.com/aws/sagemaker-python-sdk">SageMaker SDK</a></b> (🥈34 ·  ⭐ 2.3K) - A library for training and deploying machine learning models.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/pyjanitor-devs/pyjanitor">pyjanitor</a></b> (🥈35 ·  ⭐ 1.5K) - Clean APIs for data cleaning. Python implementation of R package.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/aws/sagemaker-python-sdk) (👨‍💻 560 · 🔀 1.3K · 📋 1.8K - 9% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/aws/sagemaker-python-sdk
-	```
-- [PyPi](https://pypi.org/project/sagemaker) (📥 17M / month):
-	```
-	pip install sagemaker
-	```
-- [Conda](https://anaconda.org/conda-forge/sagemaker-python-sdk) (📥 2.4M · ⏱️ 17.12.2026):
-	```
-	conda install -c conda-forge sagemaker-python-sdk
-	```
-</details>
-<details><summary><b><a href="https://github.com/pyjanitor-devs/pyjanitor">pyjanitor</a></b> (🥈34 ·  ⭐ 1.5K) - Clean APIs for data cleaning. Python implementation of R package.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/pyjanitor-devs/pyjanitor) (👨‍💻 140 · 🔀 240 · 📦 1K · 📋 720 - 6% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/pyjanitor-devs/pyjanitor) (👨‍💻 150 · 🔀 240 · 📦 1K · 📋 720 - 6% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/pyjanitor-devs/pyjanitor
 	```
-- [PyPi](https://pypi.org/project/pyjanitor) (📥 210K / month):
+- [PyPi](https://pypi.org/project/pyjanitor) (📥 200K / month):
 	```
 	pip install pyjanitor
 	```
@@ -7632,18 +7634,34 @@ _Libraries that extend Jax with additional capabilities._
 	conda install -c conda-forge pyjanitor
 	```
 </details>
+<details><summary><b><a href="https://github.com/aws/sagemaker-python-sdk">SageMaker SDK</a></b> (🥈34 ·  ⭐ 2.3K) - A library for training and deploying machine learning models.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/aws/sagemaker-python-sdk) (👨‍💻 560 · 🔀 1.3K · 📋 1.8K - 9% open · ⏱️ 30.12.2026):
+
+	```
+	git clone https://github.com/aws/sagemaker-python-sdk
+	```
+- [PyPi](https://pypi.org/project/sagemaker) (📥 16M / month):
+	```
+	pip install sagemaker
+	```
+- [Conda](https://anaconda.org/conda-forge/sagemaker-python-sdk) (📥 2.4M · ⏱️ 17.12.2026):
+	```
+	conda install -c conda-forge sagemaker-python-sdk
+	```
+</details>
 <details><summary><b><a href="https://github.com/wireservice/agate">agate</a></b> (🥈34 ·  ⭐ 1.2K) - A Python data analysis library that is optimized for humans instead of.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/wireservice/agate) (👨‍💻 67 · 🔀 180 · 📦 6.4K · 📋 660 - 1% open · ⏱️ 09.11.2026):
+- [GitHub](https://github.com/wireservice/agate) (👨‍💻 70 · 🔀 190 · 📦 6.4K · 📋 660 - 1% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/wireservice/agate
 	```
-- [PyPi](https://pypi.org/project/agate) (📥 24M / month):
+- [PyPi](https://pypi.org/project/agate) (📥 23M / month):
 	```
 	pip install agate
 	```
-- [Conda](https://anaconda.org/conda-forge/agate) (📥 780K · ⏱️ 06.09.2026):
+- [Conda](https://anaconda.org/conda-forge/agate) (📥 790K · ⏱️ 06.09.2026):
 	```
 	conda install -c conda-forge agate
 	```
@@ -7655,14 +7673,14 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/carla-simulator/carla
 	```
-- [PyPi](https://pypi.org/project/carla) (📥 30K / month):
+- [PyPi](https://pypi.org/project/carla) (📥 32K / month):
 	```
 	pip install carla
 	```
 </details>
 <details><summary><b><a href="https://github.com/Kaggle/kaggle-cli">kaggle</a></b> (🥈33 ·  ⭐ 7.8K) - Official Kaggle CLI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Kaggle/kaggle-cli) (👨‍💻 90 · 🔀 1.5K · 📦 24 · 📋 610 - 22% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/Kaggle/kaggle-cli) (👨‍💻 90 · 🔀 1.5K · 📦 24 · 📋 610 - 22% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/Kaggle/kaggle-api
@@ -7678,24 +7696,24 @@ _Libraries that extend Jax with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/dbt-labs/metricflow">metricflow</a></b> (🥈33 ·  ⭐ 2K) - MetricFlow allows you to define, build, and maintain metrics in.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/dbt-labs/metricflow) (👨‍💻 66 · 🔀 230 · 📥 900 · 📦 590 · 📋 420 - 25% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/dbt-labs/metricflow) (👨‍💻 66 · 🔀 240 · 📥 960 · 📦 620 · 📋 420 - 25% open · ⏱️ 02.12.2026):
 
 	```
 	git clone https://github.com/transform-data/metricflow
 	```
-- [PyPi](https://pypi.org/project/metricflow) (📥 12M / month):
+- [PyPi](https://pypi.org/project/metricflow) (📥 11M / month):
 	```
 	pip install metricflow
 	```
 </details>
 <details><summary><b><a href="https://github.com/deepchem/deepchem">DeepChem</a></b> (🥈32 ·  ⭐ 7.2K) - Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1A" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/deepchem/deepchem) (👨‍💻 260 · 🔀 2.4K · 📦 680 · 📋 1.9K - 31% open · ⏱️ 20.08.2026):
+- [GitHub](https://github.com/deepchem/deepchem) (👨‍💻 260 · 🔀 2.5K · 📦 680 · 📋 1.9K - 31% open · ⏱️ 20.08.2026):
 
 	```
 	git clone https://github.com/deepchem/deepchem
 	```
-- [PyPi](https://pypi.org/project/deepchem) (📥 53K / month):
+- [PyPi](https://pypi.org/project/deepchem) (📥 46K / month):
 	```
 	pip install deepchem
 	```
@@ -7706,18 +7724,34 @@ _Libraries that extend Jax with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/tensorly/tensorly">tensorly</a></b> (🥈32 ·  ⭐ 1.7K) - TensorLy: Tensor Learning in Python. <code>❗Unlicensed</code></summary>
 
-- [GitHub](https://github.com/tensorly/tensorly) (👨‍💻 99 · 🔀 330 · 📦 1.3K · 📋 320 - 17% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/tensorly/tensorly) (👨‍💻 99 · 🔀 330 · 📦 1.3K · 📋 320 - 18% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/tensorly/tensorly
 	```
-- [PyPi](https://pypi.org/project/tensorly) (📥 130K / month):
+- [PyPi](https://pypi.org/project/tensorly) (📥 150K / month):
 	```
 	pip install tensorly
 	```
 - [Conda](https://anaconda.org/conda-forge/tensorly) (📥 420K · ⏱️ 22.04.2025):
 	```
 	conda install -c conda-forge tensorly
+	```
+</details>
+<details><summary><b><a href="https://github.com/datalad/datalad">datalad</a></b> (🥈32 ·  ⭐ 690) - Keep code, data, containers under control with git and git-annex. <code>❗Unlicensed</code></summary>
+
+- [GitHub](https://github.com/datalad/datalad) (👨‍💻 74 · 🔀 140 · 📦 610 · 📋 4K - 13% open · ⏱️ 27.12.2026):
+
+	```
+	git clone https://github.com/datalad/datalad
+	```
+- [PyPi](https://pypi.org/project/datalad) (📥 44K / month):
+	```
+	pip install datalad
+	```
+- [Conda](https://anaconda.org/conda-forge/datalad) (📥 1.3M · ⏱️ 28.12.2026):
+	```
+	conda install -c conda-forge datalad
 	```
 </details>
 <details><summary><b><a href="https://github.com/DEAP/deap">DEAP</a></b> (🥈31 ·  ⭐ 6.5K · 💤) - Distributed Evolutionary Algorithms in Python. <code><a href="http://bit.ly/37RvQcA">❗️LGPL-3.0</a></code></summary>
@@ -7727,7 +7761,7 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/deap/deap
 	```
-- [PyPi](https://pypi.org/project/deap) (📥 380K / month):
+- [PyPi](https://pypi.org/project/deap) (📥 360K / month):
 	```
 	pip install deap
 	```
@@ -7738,40 +7772,24 @@ _Libraries that extend Jax with additional capabilities._
 </details>
 <details><summary><b><a href="https://github.com/dstackai/dstack">dstack</a></b> (🥈31 ·  ⭐ 2.4K) - A unified orchestration layer for AI workloads on heterogeneous.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/dstackai/dstack) (👨‍💻 87 · 🔀 300 · 📦 30 · 📋 1.9K - 3% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/dstackai/dstack) (👨‍💻 87 · 🔀 300 · 📦 31 · 📋 2K - 4% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/dstackai/dstack
 	```
-- [PyPi](https://pypi.org/project/dstack) (📥 17K / month):
+- [PyPi](https://pypi.org/project/dstack) (📥 18K / month):
 	```
 	pip install dstack
 	```
 </details>
-<details><summary><b><a href="https://github.com/datalad/datalad">datalad</a></b> (🥈31 ·  ⭐ 690) - Keep code, data, containers under control with git and git-annex. <code>❗Unlicensed</code></summary>
-
-- [GitHub](https://github.com/datalad/datalad) (👨‍💻 74 · 🔀 130 · 📦 610 · 📋 4K - 13% open · ⏱️ 24.12.2026):
-
-	```
-	git clone https://github.com/datalad/datalad
-	```
-- [PyPi](https://pypi.org/project/datalad) (📥 43K / month):
-	```
-	pip install datalad
-	```
-- [Conda](https://anaconda.org/conda-forge/datalad) (📥 1.3M · ⏱️ 03.11.2026):
-	```
-	conda install -c conda-forge datalad
-	```
-</details>
 <details><summary><b><a href="https://github.com/cleanlab/cleanlab">cleanlab</a></b> (🥉29 ·  ⭐ 12K · 💤) - Cleanlabs open-source library is the standard data-centric AI.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/cleanlab/cleanlab) (👨‍💻 56 · 🔀 940 · 📦 570 · 📋 410 - 24% open · ⏱️ 13.01.2026):
+- [GitHub](https://github.com/cleanlab/cleanlab) (👨‍💻 56 · 🔀 950 · 📦 570 · 📋 410 - 24% open · ⏱️ 13.01.2026):
 
 	```
 	git clone https://github.com/cleanlab/cleanlab
 	```
-- [PyPi](https://pypi.org/project/cleanlab) (📥 51K / month):
+- [PyPi](https://pypi.org/project/cleanlab) (📥 52K / month):
 	```
 	pip install cleanlab
 	```
@@ -7787,9 +7805,21 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/JustGlowing/minisom
 	```
-- [PyPi](https://pypi.org/project/minisom) (📥 67K / month):
+- [PyPi](https://pypi.org/project/minisom) (📥 60K / month):
 	```
 	pip install minisom
+	```
+</details>
+<details><summary><b><a href="https://github.com/sepandhaghighi/pycm">pycm</a></b> (🥉28 ·  ⭐ 1.5K) - Multi-class confusion matrix library in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/sepandhaghighi/pycm) (👨‍💻 23 · 🔀 140 · 📦 420 · 📋 210 - 7% open · ⏱️ 29.12.2026):
+
+	```
+	git clone https://github.com/sepandhaghighi/pycm
+	```
+- [PyPi](https://pypi.org/project/pycm) (📥 15K / month):
+	```
+	pip install pycm
 	```
 </details>
 <details><summary><b><a href="https://github.com/nicodv/kmodes">kmodes</a></b> (🥉28 ·  ⭐ 1.3K) - Python implementations of the k-modes and k-prototypes clustering.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
@@ -7799,7 +7829,7 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/nicodv/kmodes
 	```
-- [PyPi](https://pypi.org/project/kmodes) (📥 290K / month):
+- [PyPi](https://pypi.org/project/kmodes) (📥 270K / month):
 	```
 	pip install kmodes
 	```
@@ -7815,25 +7845,13 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/tableau/TabPy
 	```
-- [PyPi](https://pypi.org/project/tabpy) (📥 2K / month):
+- [PyPi](https://pypi.org/project/tabpy) (📥 1.9K / month):
 	```
 	pip install tabpy
 	```
-- [Conda](https://anaconda.org/anaconda/tabpy-client) (📥 2.5K · ⏱️ 18.12.2026):
+- [Conda](https://anaconda.org/anaconda/tabpy-client) (📥 2.6K · ⏱️ 18.12.2026):
 	```
 	conda install -c anaconda tabpy-client
-	```
-</details>
-<details><summary><b><a href="https://github.com/sepandhaghighi/pycm">pycm</a></b> (🥉26 ·  ⭐ 1.5K · 💤) - Multi-class confusion matrix library in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/sepandhaghighi/pycm) (👨‍💻 19 · 🔀 140 · 📦 420 · 📋 210 - 6% open · ⏱️ 09.03.2026):
-
-	```
-	git clone https://github.com/sepandhaghighi/pycm
-	```
-- [PyPi](https://pypi.org/project/pycm) (📥 15K / month):
-	```
-	pip install pycm
 	```
 </details>
 <details><summary><b><a href="https://github.com/SeldonIO/alibi-detect">alibi-detect</a></b> (🥉25 ·  ⭐ 2.6K · 💤) - Algorithms for outlier, adversarial and drift.. <code>❗Unlicensed</code></summary>
@@ -7843,26 +7861,26 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/SeldonIO/alibi-detect
 	```
-- [PyPi](https://pypi.org/project/alibi-detect) (📥 19K / month):
+- [PyPi](https://pypi.org/project/alibi-detect) (📥 17K / month):
 	```
 	pip install alibi-detect
 	```
 </details>
-<details><summary><b><a href="https://github.com/infer-actively/pymdp">pymdp</a></b> (🥉25 ·  ⭐ 760) - A Python implementation of active inference for Markov Decision Processes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/infer-actively/pymdp">pymdp</a></b> (🥉25 ·  ⭐ 770) - A Python implementation of active inference for Markov Decision Processes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/infer-actively/pymdp) (👨‍💻 42 · 🔀 140 · 📥 61 · 📋 190 - 21% open · ⏱️ 24.12.2026):
+- [GitHub](https://github.com/infer-actively/pymdp) (👨‍💻 42 · 🔀 140 · 📥 61 · 📋 190 - 19% open · ⏱️ 31.12.2026):
 
 	```
 	git clone https://github.com/infer-actively/pymdp
 	```
-- [PyPi](https://pypi.org/project/inferactively-pymdp) (📥 11K / month):
+- [PyPi](https://pypi.org/project/inferactively-pymdp) (📥 13K / month):
 	```
 	pip install inferactively-pymdp
 	```
 </details>
 <details><summary><b><a href="https://github.com/BioPandas/biopandas">BioPandas</a></b> (🥉25 ·  ⭐ 760) - Working with molecular structures in pandas DataFrames. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/BioPandas/biopandas) (👨‍💻 25 · 🔀 130 · 📦 430 · 📋 69 - 34% open · ⏱️ 12.12.2026):
+- [GitHub](https://github.com/BioPandas/biopandas) (👨‍💻 27 · 🔀 130 · 📦 430 · 📋 69 - 28% open · ⏱️ 25.12.2026):
 
 	```
 	git clone https://github.com/rasbt/biopandas
@@ -7883,7 +7901,7 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/pykale/pykale
 	```
-- [PyPi](https://pypi.org/project/pykale) (📥 320 / month):
+- [PyPi](https://pypi.org/project/pykale) (📥 240 / month):
 	```
 	pip install pykale
 	```
@@ -7895,14 +7913,14 @@ _Libraries that extend Jax with additional capabilities._
 	```
 	git clone https://github.com/facebookresearch/AugLy
 	```
-- [PyPi](https://pypi.org/project/augly) (📥 7K / month):
+- [PyPi](https://pypi.org/project/augly) (📥 6.4K / month):
 	```
 	pip install augly
 	```
 </details>
 <details><summary><b><a href="https://github.com/Azure/azureml-examples">azureml-examples</a></b> (🥉23 ·  ⭐ 2K) - Official community-driven Azure Machine Learning examples,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Azure/azureml-examples) (👨‍💻 280 · 🔀 1.6K · 📋 310 - 51% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/Azure/azureml-examples) (👨‍💻 290 · 🔀 1.6K · 📋 310 - 51% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/Azure/azureml-examples
